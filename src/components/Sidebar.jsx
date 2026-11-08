@@ -37,6 +37,15 @@ export default function Sidebar({
   children,
 }) {
   const [showFilters, setShowFilters] = useState(false);
+  const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price))
+    + selectedAmenities.length + selectedTypes.length + Number(Boolean(showFavoritesOnly));
+  const clearActiveFilters = () => {
+    setNeighborhood('');
+    setPrice('');
+    selectedAmenities.forEach(toggleAmenity);
+    selectedTypes.forEach(toggleType);
+    setShowFavoritesOnly(false);
+  };
 
   return (
     <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
@@ -56,14 +65,16 @@ export default function Sidebar({
           <button
             onClick={() => setShowFilters(!showFilters)}
             className={`ui-button px-3 ${
-              showFilters
+              showFilters || activeFilterCount > 0
                 ? 'bg-charcoal text-white'
                 : 'bg-white text-charcoal'
             }`}
             aria-expanded={showFilters}
+            aria-label={activeFilterCount ? `Filters, ${activeFilterCount} active` : 'Filters'}
             title="Toggle filters"
           >
             Filter
+            {activeFilterCount > 0 && <span aria-hidden="true" className="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-charcoal text-[11px] px-1">{activeFilterCount}</span>}
           </button>
           <button
             onClick={() => setMobileView('list')}
@@ -95,6 +106,11 @@ export default function Sidebar({
           </button>
         </div>
       </div>
+
+      {activeFilterCount > 0 && <div className="flex items-center justify-between gap-3 px-4 md:px-7 py-2 border-b border-light-border bg-cream">
+        <p role="status" className="text-xs text-warm-gray">{activeFilterCount} filter{activeFilterCount !== 1 ? 's' : ''} active</p>
+        <button onClick={clearActiveFilters} className="min-h-11 text-xs underline underline-offset-4 hover:text-accent-red">Clear filters</button>
+      </div>}
 
       {/* Map or List content */}
       {mobileView === 'map' ? (
