@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 
-const BASE_URL = 'https://sauna-finder.koriboshi.com';
+const BASE_URL = 'https://sauna-finder.kommasauna.com';
 const SITE_NAME = 'KOMMA Sauna Finder';
 
 export default function SEO({ title, description, path = '/', jsonLd, image, noindex = false }) {

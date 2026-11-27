@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 import { CITY_CONFIG } from '../src/lib/cities.js'
 import { saunaRoutes } from '../src/lib/saunaRoutes.js'
 
-const SITE = 'https://sauna-finder.koriboshi.com'
+const SITE = 'https://sauna-finder.kommasauna.com'
 
 export function buildSitemapXml(saunas = []) {
   const cityRoutes = Object.keys(CITY_CONFIG)

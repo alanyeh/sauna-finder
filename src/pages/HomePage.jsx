@@ -158,7 +158,7 @@ export default function HomePage() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'KOMMA Sauna Finder',
-    url: 'https://sauna-finder.koriboshi.com',
+    url: 'https://sauna-finder.kommasauna.com',
     description: 'Find the best saunas and bathhouses across major US and Canadian cities.',
   };
 
@@ -182,7 +182,7 @@ export default function HomePage() {
               <Link to="/"><BrandTitle /></Link>
             </h1>
             <p className="text-[11px] md:text-[13px] font-light tracking-wide mt-0.5 hidden sm:block">
-              Discover the best saunas and bathhouses across the US and Canada
+              Discover the best saunas and bathhouses across North America
             </p>
           </div>
           <div className="flex-shrink-0 flex items-center gap-2 md:gap-3">

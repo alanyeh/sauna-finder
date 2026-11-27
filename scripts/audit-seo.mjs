@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 import { CITY_CONFIG } from '../src/lib/cities.js';
 import { saunaPath, saunaRoutes } from '../src/lib/saunaRoutes.js';
 import { isDiscoverableSauna } from '../src/lib/publicSaunas.js';
-const site = 'https://sauna-finder.koriboshi.com';
+const site = 'https://sauna-finder.kommasauna.com';
 const origin = process.argv[2] || site;
 const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).filter(isDiscoverableSauna);
 const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows)];

@@ -131,8 +131,8 @@ export default function CityPage() {
       position: index + 1,
       item: {
         '@type': 'LocalBusiness',
-        '@id': `https://sauna-finder.koriboshi.com${saunaPath(sauna)}#business`,
-        url: `https://sauna-finder.koriboshi.com${saunaPath(sauna)}`,
+        '@id': `https://sauna-finder.kommasauna.com${saunaPath(sauna)}#business`,
+        url: `https://sauna-finder.kommasauna.com${saunaPath(sauna)}`,
         name: sauna.name,
         description: sauna.description || `${sauna.types?.[0] || 'Sauna'} in ${cityFullName}`,
         address: { '@type': 'PostalAddress', streetAddress: sauna.address },

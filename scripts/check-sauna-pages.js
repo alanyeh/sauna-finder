@@ -28,7 +28,7 @@ try {
   await page.goto(`${origin}${path}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector(`[data-sauna-detail="${sauna.id}"]`);
   assert.equal(await page.$eval('h1', el => el.textContent), sauna.name);
-  assert.equal(await page.$eval('link[rel=canonical]', el => el.href), `https://sauna-finder.koriboshi.com${path}`);
+  assert.equal(await page.$eval('link[rel=canonical]', el => el.href), `https://sauna-finder.kommasauna.com${path}`);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Mobile layout must not overflow');
   await page.click('button[aria-label="Show photo 2"]');
   assert.equal(await page.$eval('button[aria-label="Show photo 2"]', el => el.getAttribute('aria-pressed')), 'true');

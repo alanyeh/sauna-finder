@@ -11,7 +11,7 @@ import { amenityLabels } from '../lib/amenities';
 import AccessDetails from '../components/AccessDetails';
 import SEO from '../components/SEO';
 
-const SITE = 'https://sauna-finder.koriboshi.com';
+const SITE = 'https://sauna-finder.kommasauna.com';
 
 function Gallery({ photos, name }) {
   const [index, setIndex] = useState(0);

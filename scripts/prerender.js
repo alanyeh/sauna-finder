@@ -150,7 +150,7 @@ async function prerenderRoute(browser, route) {
         && document.querySelector('#root h1')
         && document.querySelector('script[type="application/ld+json"]')
         && !document.body.innerText.includes('Loading saunas'),
-      { timeout: 15_000, polling: 100 }, `https://sauna-finder.koriboshi.com${route}`
+      { timeout: 15_000, polling: 100 }, `https://sauna-finder.kommasauna.com${route}`
     )
   } catch (error) {
     const state = await page.evaluate(() => ({ title: document.title, canonical: document.querySelector('link[rel=canonical]')?.href, body: document.body.innerText.slice(0, 500) }))
