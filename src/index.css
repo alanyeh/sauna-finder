@@ -140,7 +140,7 @@
     @apply bg-warm-gray;
   }
 
-  /* Koriboshi: Minimal floating panel shadow */
+  /* KOMMA: Minimal floating panel shadow */
   .bottom-sheet-shadow {
     box-shadow: 0 -4px 24px rgba(26, 26, 24, 0.08);
   }
@@ -165,7 +165,7 @@
     @apply border-charcoal bg-stone-50;
   }
 
-  /* Card with Koriboshi minimal style */
+  /* Card with KOMMA minimal style */
   .card-minimal {
     @apply bg-white border border-light-border rounded-sm p-6;
     box-shadow: none;

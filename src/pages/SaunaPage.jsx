@@ -1,3 +1,4 @@
+import BrandTitle from '../components/BrandTitle';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
 import { useEffect, useState } from 'react';
@@ -78,7 +79,7 @@ export default function SaunaPage() {
   return <div className="min-h-screen bg-cream">
     <SEO title={`${sauna.name} — Sauna in ${cityName}`} description={description.slice(0, 160)} path={path} image={photos[0]} jsonLd={jsonLd} />
     <header className="border-b border-light-border px-5 sm:px-8 py-5 flex justify-between gap-4">
-      <Link to="/" className="font-serif text-lg shrink-0 self-center">Sauna Finder</Link>
+      <Link to="/" className="font-serif text-lg shrink-0 self-center"><BrandTitle /></Link>
       <div className="flex items-center gap-6">
         <Link to={`/city/${citySlug}`} className="text-xs sm:text-sm text-right">Browse {cityName} →</Link>
       </div>
@@ -127,7 +128,7 @@ export default function SaunaPage() {
       <footer className="mt-12 pt-6 border-t border-light-border space-y-5">
         <Link to={`/city/${citySlug}`} className="text-sm underline">Explore more saunas in {cityName} →</Link>
         <div className="text-center pt-4">
-          <p className="text-xs text-warm-gray mb-2">Sauna Finder by Koriboshi</p>
+          <p className="text-xs text-warm-gray mb-2">Sauna Finder by KOMMA</p>
           <ShopLink />
           <ContactLink />
         </div>

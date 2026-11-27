@@ -223,7 +223,7 @@ export default function CityPage() {
 
               <footer className="px-4 md:px-7 py-6 md:py-8 text-center border-t border-light-border bg-cream">
                 <p className="text-[11px] md:text-xs text-warm-gray mb-2">
-                  Sauna Finder by Koriboshi
+                  Sauna Finder by KOMMA
                 </p>
                 <ShopLink />
                 <ContactLink />

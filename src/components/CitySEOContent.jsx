@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { getCityContent } from '../lib/cityContent';
 import { CITY_CONFIG, getCityFullName } from '../lib/cities';
 
-const KORIBOSHI_PRODUCT_URL = 'https://koriboshi.com/collections/all';
+const KOMMA_PRODUCT_URL = 'https://koriboshi.com/collections/all';
 
 // Use native <details>/<summary> so every FAQ answer is always present in the
 // rendered HTML. Crawlers index the collapsed content; the FAQPage JSON-LD
@@ -57,21 +57,21 @@ export default function CitySEOContent({ citySlug }) {
             What to Bring
           </p>
           <h3 className="font-serif text-xl text-charcoal mb-2">
-            A Koriboshi Sauna Hat
+            A KOMMA Sauna Hat
           </h3>
           <p className="text-[14px] leading-relaxed text-warm-gray mb-4">
             A sauna hat protects your hair and helps regulate head temperature
             during longer sessions — a staple in Russian and Finnish sauna
-            traditions. Koriboshi makes a double-layered Japanese cotton sauna
+            traditions. KOMMA makes a double-layered Japanese cotton sauna
             hat designed for real bathhouse use.
           </p>
           <a
-            href={KORIBOSHI_PRODUCT_URL}
+            href={KOMMA_PRODUCT_URL}
             target="_blank"
             rel="noopener"
             className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent-red hover:text-charcoal transition-colors"
           >
-            Shop Koriboshi <span aria-hidden="true">›</span>
+            Shop KOMMA <span aria-hidden="true">›</span>
           </a>
         </div>
 

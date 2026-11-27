@@ -1,8 +1,8 @@
-# Koriboshi Sauna Finder
+# KOMMA Sauna Finder
 
 A curated sauna and bathhouse discovery app for major US and Canadian cities.
 Powers [sauna-finder.koriboshi.com](https://sauna-finder.koriboshi.com) — a free
-tool and SEO surface for the Koriboshi sauna-hat brand.
+tool and SEO surface for the KOMMA sauna-hat brand.
 
 Built as a React single-page app with **build-time prerendering**, so every city
 page ships as fully-rendered static HTML that search engines and AI crawlers can

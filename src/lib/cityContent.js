@@ -389,7 +389,7 @@ export const CITY_CONTENT = {
 
   all: {
     intro: [
-      "Koriboshi Sauna Finder catalogs the best saunas and bathhouses across major US and Canadian cities, from traditional Russian banyas and Korean jjimjilbangs to Japanese onsen, Finnish wood saunas, and modern Nordic contrast bathing studios. Each listing includes location, price range, amenities, ratings, and the type of bathing tradition it offers.",
+      "KOMMA Sauna Finder catalogs the best saunas and bathhouses across major US and Canadian cities, from traditional Russian banyas and Korean jjimjilbangs to Japanese onsen, Finnish wood saunas, and modern Nordic contrast bathing studios. Each listing includes location, price range, amenities, ratings, and the type of bathing tradition it offers.",
       "North America's sauna landscape has expanded rapidly in the last decade. Cities like Minneapolis, Seattle, and Portland lean into Nordic heritage; NYC, LA, and Toronto lead on Korean spa culture; and newer social bathhouses now exist in nearly every major metro. Browse by city below or filter by type to find your next session.",
     ],
     faqs: [

@@ -1,3 +1,4 @@
+import BrandTitle from '../components/BrandTitle';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
 import { isAdmin } from '../lib/admin';
@@ -156,7 +157,7 @@ export default function HomePage() {
   const websiteJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Koriboshi Sauna Finder',
+    name: 'KOMMA Sauna Finder',
     url: 'https://sauna-finder.koriboshi.com',
     description: 'Find the best saunas and bathhouses across major US and Canadian cities.',
   };
@@ -178,7 +179,7 @@ export default function HomePage() {
         <div className="flex items-center justify-between">
           <div className="min-w-0">
             <h1 className="font-serif text-[16px] md:text-[22px] leading-tight tracking-tight">
-              <Link to="/">Sauna Finder</Link>
+              <Link to="/"><BrandTitle /></Link>
             </h1>
             <p className="text-[11px] md:text-[13px] font-light tracking-wide mt-0.5 hidden sm:block">
               Discover the best saunas and bathhouses across the US and Canada
@@ -240,7 +241,7 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="px-4 md:px-8 lg:px-16 py-6 md:py-8 text-center border-t border-light-border">
         <p className="text-[11px] md:text-xs text-warm-gray mb-2">
-          Sauna Finder by Koriboshi
+          Sauna Finder by KOMMA
         </p>
         <ShopLink />
         <ContactLink />

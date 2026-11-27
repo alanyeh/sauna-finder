@@ -1,3 +1,4 @@
+import BrandTitle from './BrandTitle';
 import CitySelector from './CitySelector';
 import { Link } from 'react-router-dom';
 import { isAdmin } from '../lib/admin';
@@ -9,9 +10,9 @@ export default function Header({ citySlug, setCitySlug, onSignIn }) {
   return (
     <div className="sticky top-0 z-50 px-4 md:px-7 py-2.5 md:py-3 border-b border-light-border bg-cream">
       <div className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-3 md:gap-4 flex-1 min-w-0">
+        <div className="flex items-center gap-2 md:gap-4 flex-1 min-w-0 flex-wrap">
           <Link to="/" className="font-serif text-[14px] md:text-[18px] leading-tight tracking-tight shrink-0 whitespace-nowrap">
-            Sauna Finder
+            <BrandTitle />
           </Link>
           <CitySelector value={citySlug} onChange={setCitySlug} />
         </div>

@@ -7,7 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        /* Koriboshi Neutrals */
+        /* KOMMA Neutrals */
         cream: '#FAFAF8',
         charcoal: '#1A1A18',
         'charcoal-800': '#2E2E2B',
@@ -21,7 +21,7 @@ export default {
         'hover-bg': '#F5F5F0',
         white: '#FFFFFF',
 
-        /* Koriboshi Product Colorways */
+        /* KOMMA Product Colorways */
         'terracotta': '#C47050',
         'terracotta-light': '#D9906E',
         'terracotta-dark': '#A35A3A',
