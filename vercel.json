@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "sauna-finder.koriboshi.com"
+        }
+      ],
+      "destination": "https://sauna-finder.kommasauna.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
