@@ -182,7 +182,7 @@ export default function CityPage() {
       {/* App panel: full-viewport map/list experience. The document never
           scrolls — SEO content and footer live inside the list's scroll pane. */}
       <div className="flex flex-col overflow-hidden" style={{ height: '100dvh' }}>
-        <Header citySlug={citySlug} setCitySlug={handleCityChange} onSignIn={() => setShowAuthModal(true)} />
+        <Header citySlug={citySlug} setCitySlug={handleCityChange} />
 
         <div className="flex flex-col md:flex-row flex-1 min-h-0">
           <div className="flex flex-col flex-1 h-full md:flex-none md:w-[420px] md:h-auto">

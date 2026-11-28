@@ -188,7 +188,7 @@ export default function HomePage() {
           </div>
           <div className="flex-shrink-0 flex items-center gap-2 md:gap-3">
             {isAdmin(user) && <Link className="ui-button" to="/admin/review">Review listings</Link>}
-            {user ? (
+            {user && (
               <div className="flex items-center gap-2">
                 <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-accent-blue text-white flex items-center justify-center text-xs md:text-sm font-medium">
                   {(user.user_metadata?.full_name?.[0] || user.email?.[0] || '?').toUpperCase()}
@@ -200,13 +200,6 @@ export default function HomePage() {
                   Sign Out
                 </button>
               </div>
-            ) : (
-              <Link
-                to="/city/nyc"
-                className="ui-button shrink-0"
-              >
-                Sign In
-              </Link>
             )}
           </div>
         </div>

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { isAdmin } from '../lib/admin';
 import { useAuth } from '../contexts/AuthContext';
 
-export default function Header({ citySlug, setCitySlug, onSignIn }) {
+export default function Header({ citySlug, setCitySlug }) {
   const { user, logout } = useAuth();
 
   return (
@@ -19,7 +19,7 @@ export default function Header({ citySlug, setCitySlug, onSignIn }) {
 
         <div className="flex-shrink-0 flex items-center gap-2 md:gap-3">
           {isAdmin(user) && <Link className="ui-button" to="/admin/review">Review</Link>}
-          {user ? (
+          {user && (
             <div className="flex items-center gap-1 md:gap-2">
     <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-accent-blue text-white flex items-center justify-center text-xs md:text-sm font-medium flex-shrink-0">
                 {(user.user_metadata?.full_name?.[0] || user.email?.[0] || '?').toUpperCase()}
@@ -31,13 +31,6 @@ export default function Header({ citySlug, setCitySlug, onSignIn }) {
                 Sign Out
               </button>
             </div>
-          ) : (
-            <button
-              onClick={onSignIn}
-              className="ui-button shrink-0"
-            >
-              Sign In
-            </button>
           )}
         </div>
       </div>
