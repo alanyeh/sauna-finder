@@ -33,7 +33,7 @@ export default function CityPage() {
 
   const [selectedSauna, setSelectedSauna] = useState(null);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
-  const [mobileView, setMobileView] = useState('list');
+  const [mobileView, setMobileView] = useState(() => location.state?.mobileView === 'map' ? 'map' : 'list');
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [editingSauna, setEditingSauna] = useState(null);

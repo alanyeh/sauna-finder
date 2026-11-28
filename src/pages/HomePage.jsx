@@ -45,10 +45,16 @@ function CategoryGrid({ lat, lng }) {
   }, [saunas, closestCitySlug]);
 
   return (
-    <section className="px-4 md:px-8 lg:px-16 py-6 md:py-10">
-      <h2 className="font-serif text-lg md:text-2xl text-charcoal mb-3 md:mb-5">
-        {headingText}
-      </h2>
+    <section className="site-content-gutter py-6 md:py-10">
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-3 md:mb-5">
+        <h2 className="font-serif text-lg md:text-2xl text-charcoal">{headingText}</h2>
+        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+            <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15" />
+          </svg>
+          View map
+        </Link>
+      </div>
       <div className="grid grid-cols-2 gap-2 md:flex md:flex-row md:gap-3 md:overflow-x-auto md:pb-1 scrollbar-hide">
         {CATEGORIES.map(({ type, label }) => (
           <button
@@ -168,7 +174,7 @@ export default function HomePage() {
 
       {/* City sections */}
       {citySections.map(city => (
-        <section key={city.slug} className="px-4 md:px-8 lg:px-16 py-3 md:py-5">
+        <section key={city.slug} className="site-content-gutter py-3 md:py-5">
           <div className="flex items-baseline justify-between mb-3 md:mb-5">
             <Link
               to={`/city/${city.slug}`}
@@ -191,7 +197,7 @@ export default function HomePage() {
       ))}
 
       {/* Footer */}
-      <footer className="px-4 md:px-8 lg:px-16 py-6 md:py-8 text-center border-t border-light-border">
+      <footer className="site-content-gutter py-6 md:py-8 text-center border-t border-light-border">
         <p className="text-[11px] md:text-xs text-warm-gray mb-2">
           Sauna Finder by KOMMA
         </p>
