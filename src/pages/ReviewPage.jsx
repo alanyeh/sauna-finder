@@ -25,7 +25,7 @@ export default function ReviewPage() {
       <Link to="/" className="text-sm">← Sauna Finder</Link>
       <h1 className="text-3xl mt-6 mb-3">Listing review</h1>
       {authLoading || loading ? <p role="status">Loading listings…</p> : !isAdmin(user) ? (
-        <p>Sign in with the admin account on the home page to review listings.</p>
+        <p>Account features are temporarily unavailable.</p>
       ) : <>
         <p className="text-sm text-warm-gray mb-6">Hidden listings remain saved. Review evidence and access conditions before publishing.</p>
         <div className="flex flex-col sm:flex-row gap-3 mb-6">

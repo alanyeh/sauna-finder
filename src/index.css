@@ -53,7 +53,7 @@
   }
 
   :where(a, button, input, select, textarea, [role="link"]):focus-visible {
-    outline: 2px solid theme('colors.terracotta-dark');
+    outline: 2px solid theme('colors.accent-blue');
     outline-offset: 3px;
   }
 
@@ -74,7 +74,7 @@
   }
 
   .sauna-card-action-primary {
-    @apply border-charcoal bg-charcoal text-white hover:border-espresso-dark hover:bg-espresso-dark hover:shadow-sm;
+    @apply border-charcoal bg-charcoal text-white hover:border-accent-blue hover:bg-accent-blue/90 hover:shadow-sm;
   }
 
   .ui-button {
@@ -83,7 +83,7 @@
   }
 
   .ui-button-primary {
-    @apply border-terracotta-dark bg-terracotta-dark text-white hover:border-espresso-dark hover:bg-espresso-dark;
+    @apply border-accent-blue bg-accent-blue text-white hover:border-accent-blue hover:bg-accent-blue/90;
   }
 
   .ui-field {
@@ -145,14 +145,14 @@
     box-shadow: 0 -4px 24px rgba(26, 26, 24, 0.08);
   }
 
-  /* Primary button — terracotta CTA */
+  /* Primary button — accent-blue CTA */
   .btn-primary {
-    @apply bg-terracotta text-white px-6 py-3 font-medium tracking-wide uppercase text-sm;
+    @apply bg-accent-blue text-white px-6 py-3 font-medium tracking-wide uppercase text-sm;
     transition: background-color 250ms ease-out;
   }
 
   .btn-primary:hover {
-    @apply bg-terracotta-dark;
+    @apply bg-accent-blue;
   }
 
   /* Secondary button */

@@ -1,3 +1,4 @@
+import { ACCOUNT_FEATURES_ENABLED } from '../lib/features';
 import { createContext, useContext, useState, useEffect } from 'react';
 import { supabase } from '../supabase';
 
@@ -8,6 +9,10 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    if (!ACCOUNT_FEATURES_ENABLED) {
+      setLoading(false);
+      return;
+    }
     supabase.auth.getSession().then(({ data: { session } }) => {
       setUser(session?.user ?? null);
       setLoading(false);

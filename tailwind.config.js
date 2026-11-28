@@ -41,7 +41,7 @@ export default {
         /* Semantic Colors */
         'accent-blue': '#00AEEF',
         'success': '#4A7A5A',
-        'error': '#A84040',
+        'error': '#00AEEF',
       },
       fontFamily: {
         serif: ['Libre Baskerville', 'serif'],

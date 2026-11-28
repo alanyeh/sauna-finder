@@ -325,7 +325,7 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
         {!success && activeTab === 'url' && step === 1 && (
           <div className="space-y-4">
             {error && (
-              <p className="text-error text-[13px] bg-red-50 px-3 py-2 rounded">
+              <p className="text-accent-blue text-[13px] bg-accent-blue/10 px-3 py-2 rounded">
                 {error}
               </p>
             )}
@@ -477,7 +477,7 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
 
             <form onSubmit={handleSave} className="space-y-4">
               {formError && (
-                <p className="text-error text-[13px] bg-red-50 px-3 py-2 rounded">
+                <p className="text-accent-blue text-[13px] bg-accent-blue/10 px-3 py-2 rounded">
                   {formError}
                 </p>
               )}

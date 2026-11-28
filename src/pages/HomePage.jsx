@@ -1,12 +1,10 @@
 import CategoryIcon from '../components/CategoryIcon';
-import BrandTitle from '../components/BrandTitle';
+import KommaNav from '../components/KommaNav';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
-import { isAdmin } from '../lib/admin';
 import { useMemo, useRef, useState, useCallback, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
-import { useAuth } from '../contexts/AuthContext';
 import { getCityFullName, findClosestCity } from '../lib/cities';
 import { useGeolocation } from '../hooks/useGeolocation';
 import HomeSaunaCard from '../components/HomeSaunaCard';
@@ -120,15 +118,6 @@ function CityCarousel({ saunas, citySlug }) {
 export default function HomePage() {
   const { saunas, loading } = useSaunaData();
   const { lat, lng } = useGeolocation();
-  const { user, logout } = useAuth();
-  const [headerPinned, setHeaderPinned] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setHeaderPinned(window.scrollY > 10);
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
   const citySections = useMemo(() => {
     const grouped = {};
     saunas.forEach(s => {
@@ -171,39 +160,8 @@ export default function HomePage() {
         path="/"
         jsonLd={websiteJsonLd}
       />
-      {/* Sticky header */}
-      <header
-        className={`sticky top-0 z-30 bg-cream px-4 md:px-8 lg:px-16 py-2.5 md:py-3 border-b border-light-border transition-shadow ${
-          headerPinned ? 'shadow-sm' : ''
-        }`}
-      >
-        <div className="flex items-center justify-between">
-          <div className="min-w-0">
-            <h1 className="font-serif text-[16px] md:text-[22px] leading-tight tracking-tight">
-              <Link to="/"><BrandTitle /></Link>
-            </h1>
-            <p className="text-[13px] md:text-[15px] font-light tracking-wide mt-0.5 hidden sm:block">
-              Discover the best saunas and bathhouses across North America
-            </p>
-          </div>
-          <div className="flex-shrink-0 flex items-center gap-2 md:gap-3">
-            {isAdmin(user) && <Link className="ui-button" to="/admin/review">Review listings</Link>}
-            {user && (
-              <div className="flex items-center gap-2">
-                <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-accent-blue text-white flex items-center justify-center text-xs md:text-sm font-medium">
-                  {(user.user_metadata?.full_name?.[0] || user.email?.[0] || '?').toUpperCase()}
-                </div>
-                <button
-                  onClick={logout}
-                  className="text-[12px] text-warm-gray hover:text-charcoal transition-colors hidden sm:block"
-                >
-                  Sign Out
-                </button>
-              </div>
-            )}
-          </div>
-        </div>
-      </header>
+      <div className="sticky top-0 z-30"><KommaNav /></div>
+      <div className="px-4 md:px-8 lg:px-16 pt-6 pb-3"><h1 className="font-serif text-2xl">Discover saunas across North America</h1><p className="text-sm text-warm-gray mt-2">Find your next place to unwind.</p></div>
 
       {/* Category grid */}
       <CategoryGrid lat={lat} lng={lng} />

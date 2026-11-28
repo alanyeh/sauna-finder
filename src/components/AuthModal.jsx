@@ -59,7 +59,7 @@ export default function AuthModal({ onClose }) {
         </div>
 
         {error && (
-          <p className="text-error text-xs mb-4 bg-stone-50 border border-light-border px-4 py-3">
+          <p className="text-accent-blue text-xs mb-4 bg-stone-50 border border-light-border px-4 py-3">
             {error}
           </p>
         )}
@@ -85,7 +85,7 @@ export default function AuthModal({ onClose }) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full py-2.5 bg-terracotta text-white text-sm font-medium tracking-wide uppercase rounded-sm hover:bg-terracotta-dark transition-all duration-base disabled:opacity-60"
+            className="w-full py-2.5 bg-accent-blue text-white text-sm font-medium tracking-wide uppercase rounded-sm hover:bg-accent-blue transition-all duration-base disabled:opacity-60"
           >
             {loading ? 'Please wait...' : isSignUp ? 'Create Account' : 'Sign In'}
           </button>

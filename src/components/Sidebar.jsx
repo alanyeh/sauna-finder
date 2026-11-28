@@ -1,3 +1,5 @@
+import CitySelector from './CitySelector';
+import { ACCOUNT_FEATURES_ENABLED } from '../lib/features';
 import { useState, lazy, Suspense } from 'react';
 import Filters from './Filters';
 import SaunaList from './SaunaList';
@@ -50,18 +52,19 @@ export default function Sidebar({
   return (
     <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
-      <div className="sticky top-0 z-20 px-4 md:px-7 py-3 md:py-4 border-b border-light-border bg-cream flex items-center justify-between gap-2 md:gap-4">
-        <div className="flex items-center gap-1 min-w-0">
+      <div className="sticky top-0 z-20 px-4 md:px-7 py-3 md:py-4 border-b border-light-border bg-cream flex flex-wrap items-center justify-between gap-2 md:gap-4">
+        <div className="flex flex-wrap items-center gap-2 min-w-0">
+          <CitySelector value={citySlug} onChange={setCitySlug} />
           <span className="text-[12px] md:text-[13px] text-warm-gray truncate">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
         </div>
         <div className="flex gap-1 md:gap-2 flex-shrink-0">
-          <button
+          {ACCOUNT_FEATURES_ENABLED && <button
             onClick={isAdmin ? onAddSauna : onSubmitSauna}
             className="ui-button hidden md:inline-flex px-3"
             title="Add a sauna"
           >
             + Add Sauna
-          </button>
+          </button>}
           <button
             onClick={() => setShowFilters(!showFilters)}
             className={`ui-button px-3 ${
