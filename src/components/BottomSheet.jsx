@@ -129,7 +129,7 @@ export default function BottomSheet({
 
           {/* Types */}
           {sauna.types?.length > 0 && (
-            <p className="text-xs text-warm-gray capitalize mt-0.5">
+            <p className="text-sm text-warm-gray capitalize mt-0.5">
               {sauna.types.join(', ')}
             </p>
           )}
@@ -138,18 +138,18 @@ export default function BottomSheet({
           {/* Rating + price */}
           <div className="flex items-center gap-2 mt-1.5">
             {sauna.rating != null && (
-              <div className="flex items-center gap-1 text-[13px]">
+              <div className="flex items-center gap-1 text-[15px]">
                 <span className="text-accent-blue">★</span>
                 <span className="font-medium">{sauna.rating}</span>
                 {sauna.ratingCount != null && (
-                  <span className="text-warm-gray text-xs">
+                  <span className="text-warm-gray text-sm">
                     ({sauna.ratingCount.toLocaleString()})
                   </span>
                 )}
               </div>
             )}
             {sauna.price && (
-              <span className="text-[13px] font-medium text-charcoal">
+              <span className="text-[15px] font-medium text-charcoal">
                 {sauna.price}
               </span>
             )}

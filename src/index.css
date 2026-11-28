@@ -95,7 +95,7 @@
   }
 
   .amenity-badge {
-    @apply inline-flex items-center rounded-sm border border-light-border bg-stone-50 px-2 py-1 text-xs leading-normal text-charcoal-700;
+    @apply inline-flex items-center rounded-sm border border-light-border bg-stone-50 px-2 py-1 text-sm leading-normal text-charcoal-700;
   }
 
   .filter-chip {

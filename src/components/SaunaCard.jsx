@@ -79,7 +79,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       </div>
 
       {/* Type */}
-      <p className="text-xs text-warm-gray mb-2 capitalize">
+      <p className="text-sm text-warm-gray mb-2 capitalize">
         {(sauna.types || []).join(', ')}
       </p>
 
@@ -87,23 +87,23 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       {/* Rating */}
       <div className="flex items-center gap-4 mb-1.5">
         {sauna.rating != null && (
-          <div className="flex items-center gap-1 text-[13px]">
+          <div className="flex items-center gap-1 text-[15px]">
             <span className="text-accent-blue">★</span>
             <span className="font-medium">{sauna.rating}</span>
             {sauna.ratingCount != null && (
-              <span className="text-warm-gray text-xs">
+              <span className="text-warm-gray text-sm">
                 ({sauna.ratingCount.toLocaleString()})
               </span>
             )}
           </div>
         )}
-        <div className="text-[13px] font-medium text-charcoal">
+        <div className="text-[15px] font-medium text-charcoal">
           {sauna.price}
         </div>
       </div>
 
       {/* Pricing */}
-      <div className="mb-2.5 text-[13px]">
+      <div className="mb-2.5 text-[15px]">
         {sauna.pricing_options?.length > 0 ? (
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-warm-gray">
             {sauna.pricing_options.map((opt, i) => (
@@ -143,7 +143,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       {/* Description */}
       {sauna.description && (
-        <p className="text-[12px] text-warm-gray mb-2.5 leading-relaxed">
+        <p className="text-[14px] text-warm-gray mb-2.5 leading-relaxed">
           {sauna.description}
         </p>
       )}
