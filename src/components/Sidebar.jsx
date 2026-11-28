@@ -1,6 +1,6 @@
 import CitySelector from './CitySelector';
 import { ACCOUNT_FEATURES_ENABLED } from '../lib/features';
-import { useState, lazy, Suspense } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import Filters from './Filters';
 import SaunaList from './SaunaList';
 import BottomSheet from './BottomSheet';
@@ -39,6 +39,14 @@ export default function Sidebar({
   children,
 }) {
   const [showFilters, setShowFilters] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
+  useEffect(() => {
+    const query = window.matchMedia('(max-width: 767px)');
+    const updateViewport = () => setIsMobile(query.matches);
+    updateViewport();
+    query.addEventListener('change', updateViewport);
+    return () => query.removeEventListener('change', updateViewport);
+  }, []);
   const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price))
     + selectedAmenities.length + selectedTypes.length + Number(Boolean(showFavoritesOnly));
   const clearActiveFilters = () => {
@@ -116,7 +124,7 @@ export default function Sidebar({
       </div>}
 
       {/* Map or List content */}
-      {mobileView === 'map' ? (
+      {isMobile && mobileView === 'map' ? (
         <div className="flex-1 min-h-0 relative overflow-hidden" style={{ touchAction: 'none' }}>
           <Suspense fallback={<p role="status">Loading map…</p>}>
           <Map
