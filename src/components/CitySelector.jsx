@@ -38,7 +38,7 @@ export default function CitySelector({ value, onChange }) {
     <button ref={trigger} type="button" aria-label={`Choose a city, currently ${CITY_CONFIG[value]?.fullName || 'All Cities'}`}
       aria-haspopup="listbox" aria-expanded={open} aria-controls={open ? listId : undefined}
       onClick={() => { setQuery(''); setActive(0); setOpen(!open); }}
-      className="ui-button flex items-center gap-2 min-w-0 max-w-[145px] sm:max-w-[280px] text-xs">
+      className="ui-button flex items-center gap-2 min-w-0 max-w-[145px] sm:max-w-[280px]">
       <span className="truncate">{CITY_CONFIG[value]?.fullName || 'All Cities'}</span>
       <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" className={`shrink-0 transition-transform ${open ? 'rotate-180' : ''}`}>
         <path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.5" />
