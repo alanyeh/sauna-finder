@@ -33,7 +33,7 @@ export default function HomeSaunaCard({ sauna }) {
           </h3>
           {sauna.rating != null && (
             <div className="flex items-center gap-0.5 flex-shrink-0 text-[12px] md:text-[13px]">
-              <span className="text-accent-red">★</span>
+              <span className="text-accent-blue">★</span>
               <span className="font-medium">{sauna.rating}</span>
               {reviewCount != null && (
                 <span className="text-warm-gray ml-0.5">

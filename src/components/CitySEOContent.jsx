@@ -69,7 +69,7 @@ export default function CitySEOContent({ citySlug }) {
             href={KOMMA_PRODUCT_URL}
             target="_blank"
             rel="noopener"
-            className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent-red hover:text-charcoal transition-colors"
+            className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent-blue hover:text-charcoal transition-colors"
           >
             Shop KOMMA <span aria-hidden="true">›</span>
           </a>
@@ -97,7 +97,7 @@ export default function CitySEOContent({ citySlug }) {
                 <Link
                   key={c.slug}
                   to={`/city/${c.slug}`}
-                  className="text-[14px] text-charcoal hover:text-accent-red transition-colors"
+                  className="text-[14px] text-charcoal hover:text-accent-blue transition-colors"
                 >
                   Saunas in {c.fullName} <span aria-hidden="true">›</span>
                 </Link>

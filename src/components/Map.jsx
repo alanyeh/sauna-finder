@@ -57,7 +57,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
         onClick={handleClick}
       >
         <div className={`w-4 h-4 rounded-full border-2 border-white transition-all ${
-          isSelected ? 'bg-accent-red scale-125' : 'bg-accent-red hover:scale-110'
+          isSelected ? 'bg-accent-blue scale-125' : 'bg-accent-blue hover:scale-110'
         }`} />
       </AdvancedMarker>
 
@@ -96,7 +96,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
               <AccessDetails sauna={sauna} />
               {sauna.rating != null && (
                 <div className="flex items-center gap-1.5 mb-2 text-[13px] font-sans">
-                  <span className="text-accent-red">★</span>
+                  <span className="text-accent-blue">★</span>
                   <span className="font-medium">{sauna.rating}</span>
                   {sauna.ratingCount != null && (
                     <span className="text-warm-gray text-xs">
@@ -187,7 +187,7 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
       onClick={() => onClick(citySlug)}
     >
       <div className="flex flex-col items-center cursor-pointer group">
-        <div className="w-10 h-10 rounded-full bg-accent-red text-white flex items-center justify-center text-sm font-bold border-2 border-white shadow-lg group-hover:scale-110 transition-transform">
+        <div className="w-10 h-10 rounded-full bg-accent-blue text-white flex items-center justify-center text-sm font-bold border-2 border-white shadow-lg group-hover:scale-110 transition-transform">
           {count}
         </div>
         <span className="mt-1 text-xs font-medium text-charcoal bg-white/90 px-2 py-0.5 rounded shadow-sm">
@@ -226,7 +226,7 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
             .env.local
           </code>
           <p className="text-xs text-warm-gray">
-            See <code className="text-xs">.env.example</code>. Get your API key at <a href="https://console.cloud.google.com/google/maps-apis" className="text-accent-red" target="_blank" rel="noopener noreferrer">Google Cloud Console</a>
+            See <code className="text-xs">.env.example</code>. Get your API key at <a href="https://console.cloud.google.com/google/maps-apis" className="text-accent-blue" target="_blank" rel="noopener noreferrer">Google Cloud Console</a>
           </p>
         </div>
       </div>

@@ -301,7 +301,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
               <button
                 onClick={handleDelete}
                 disabled={loading}
-                className="px-4 py-2 bg-accent-red text-white rounded text-sm hover:bg-accent-red/90 transition-colors disabled:opacity-50 font-medium"
+                className="px-4 py-2 bg-accent-blue text-white rounded text-sm hover:bg-accent-blue/90 transition-colors disabled:opacity-50 font-medium"
               >
                 {loading ? 'Deleting...' : 'Delete'}
               </button>
@@ -315,7 +315,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
         ) : (
           <form onSubmit={handleSave} className="space-y-4">
             {error && (
-              <p className="text-accent-red text-[13px] bg-red-50 px-3 py-2 rounded">
+              <p className="text-error text-[13px] bg-red-50 px-3 py-2 rounded">
                 {error}
               </p>
             )}
@@ -323,7 +323,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
             {/* Name */}
             <div>
               <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                Name <span className="text-accent-red">*</span>
+                Name <span className="text-accent-blue">*</span>
               </label>
               <input
                 type="text"
@@ -337,7 +337,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
             {/* Address */}
             <div>
               <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                Address <span className="text-accent-red">*</span>
+                Address <span className="text-accent-blue">*</span>
               </label>
               <input
                 type="text"
@@ -352,7 +352,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
             <div className="flex gap-3">
               <div className="flex-1">
                 <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                  City <span className="text-accent-red">*</span>
+                  City <span className="text-accent-blue">*</span>
                 </label>
                 <select
                   value={city}
@@ -443,7 +443,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                     <button
                       type="button"
                       onClick={() => removePricingOption(index)}
-                      className="px-2.5 py-2 text-warm-gray hover:text-accent-red transition-colors"
+                      className="px-2.5 py-2 text-warm-gray hover:text-accent-blue transition-colors"
                       title="Remove option"
                     >
                       ×
@@ -663,7 +663,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                       <img
                         src={URL.createObjectURL(file)}
                         alt=""
-                        className="w-full h-20 object-cover rounded ring-2 ring-accent-red/30 pointer-events-none"
+                        className="w-full h-20 object-cover rounded ring-2 ring-accent-blue/30 pointer-events-none"
                       />
                       <button
                         type="button"
@@ -743,7 +743,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                 type="button"
                 onClick={() => setShowDeleteConfirm(true)}
                 disabled={loading}
-                className="px-4 py-2.5 bg-accent-red/10 text-accent-red text-sm rounded hover:bg-accent-red/20 transition-colors disabled:opacity-50 font-medium border border-accent-red/30"
+                className="px-4 py-2.5 bg-accent-blue/10 text-accent-blue text-sm rounded hover:bg-accent-blue/20 transition-colors disabled:opacity-50 font-medium border border-accent-blue/30"
               >
                 Delete
               </button>

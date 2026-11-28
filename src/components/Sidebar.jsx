@@ -109,7 +109,7 @@ export default function Sidebar({
 
       {activeFilterCount > 0 && <div className="flex items-center justify-between gap-3 px-4 md:px-7 py-2 border-b border-light-border bg-cream">
         <p role="status" className="text-xs text-warm-gray">{activeFilterCount} filter{activeFilterCount !== 1 ? 's' : ''} active</p>
-        <button onClick={clearActiveFilters} className="min-h-11 text-xs underline underline-offset-4 hover:text-accent-red">Clear filters</button>
+        <button onClick={clearActiveFilters} className="min-h-11 text-xs underline underline-offset-4 hover:text-accent-blue">Clear filters</button>
       </div>}
 
       {/* Map or List content */}

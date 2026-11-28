@@ -208,7 +208,7 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
         ) : (
           <form onSubmit={handleSubmit} className="space-y-4">
             {error && (
-              <p className="text-accent-red text-[13px] bg-red-50 px-3 py-2 rounded">
+              <p className="text-error text-[13px] bg-red-50 px-3 py-2 rounded">
                 {error}
               </p>
             )}
@@ -216,7 +216,7 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
             {/* Name */}
             <div>
               <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                Name <span className="text-accent-red">*</span>
+                Name <span className="text-accent-blue">*</span>
               </label>
               <input
                 type="text"
@@ -231,7 +231,7 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
             {/* Address */}
             <div>
               <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                Address <span className="text-accent-red">*</span>
+                Address <span className="text-accent-blue">*</span>
               </label>
               <input
                 type="text"
@@ -247,7 +247,7 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
             <div className="flex gap-3">
               <div className="flex-1">
                 <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-1">
-                  City <span className="text-accent-red">*</span>
+                  City <span className="text-accent-blue">*</span>
                 </label>
                 <select
                   value={city}
@@ -422,7 +422,7 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
                       <button
                         type="button"
                         onClick={() => removePhoto(idx)}
-                        className="absolute -top-2 -right-2 bg-accent-red text-white rounded-full w-5 h-5 flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition"
+                        className="absolute -top-2 -right-2 bg-accent-blue text-white rounded-full w-5 h-5 flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition"
                         aria-label="Remove photo"
                       >
                         ×

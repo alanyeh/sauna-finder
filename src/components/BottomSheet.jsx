@@ -118,7 +118,7 @@ export default function BottomSheet({
                   onToggleFavorite();
                 }}
                 className={`text-lg leading-none transition-colors flex-shrink-0 ml-2 ${
-                  isFavorite ? 'text-accent-red' : 'text-light-border hover:text-accent-red'
+                  isFavorite ? 'text-accent-blue' : 'text-light-border hover:text-accent-blue'
                 }`}
                 aria-label={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
               >
@@ -139,7 +139,7 @@ export default function BottomSheet({
           <div className="flex items-center gap-2 mt-1.5">
             {sauna.rating != null && (
               <div className="flex items-center gap-1 text-[13px]">
-                <span className="text-accent-red">★</span>
+                <span className="text-accent-blue">★</span>
                 <span className="font-medium">{sauna.rating}</span>
                 {sauna.ratingCount != null && (
                   <span className="text-warm-gray text-xs">

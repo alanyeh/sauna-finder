@@ -92,7 +92,7 @@ export default function SaunaPage() {
         <div><p className="text-xs uppercase tracking-widest text-warm-gray mb-3">{sauna.neighborhood || cityName}</p>
           <h1 className="font-serif text-3xl sm:text-5xl leading-tight mb-3">{sauna.name}</h1>
           <p className="text-sm text-warm-gray">{(sauna.types || []).join(' · ')}</p>
-          {hasRating && <p className="text-sm mt-3"><span className="text-accent-red">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}
+          {hasRating && <p className="text-sm mt-3"><span className="text-accent-blue">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}
         </div>
         <div className="self-start"><button onClick={share} className="ui-button">Share listing</button><p role="status" className="text-xs mt-2">{shareStatus}</p></div>
       </div>

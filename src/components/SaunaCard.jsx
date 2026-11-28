@@ -31,7 +31,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       }}
       className={`rounded-sm border-l-[3px] border-light-border cursor-pointer transition-colors overflow-hidden ${
         isSelected
-          ? 'bg-white border-l-accent-red'
+          ? 'bg-white border-l-accent-blue'
           : 'bg-cream border-l-transparent hover:bg-white'
       }`}
     >
@@ -68,7 +68,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
                 onToggleFavorite();
               }}
               className={`text-lg leading-none transition-colors ${
-                isFavorite ? 'text-accent-red' : 'text-light-border hover:text-accent-red'
+                isFavorite ? 'text-accent-blue' : 'text-light-border hover:text-accent-blue'
               }`}
               aria-label={isFavorite ? 'Remove from favorites' : 'Add to favorites'}
             >
@@ -88,7 +88,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       <div className="flex items-center gap-4 mb-1.5">
         {sauna.rating != null && (
           <div className="flex items-center gap-1 text-[13px]">
-            <span className="text-accent-red">★</span>
+            <span className="text-accent-blue">★</span>
             <span className="font-medium">{sauna.rating}</span>
             {sauna.ratingCount != null && (
               <span className="text-warm-gray text-xs">

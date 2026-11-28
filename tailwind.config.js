@@ -8,7 +8,7 @@ export default {
     extend: {
       colors: {
         /* KOMMA Neutrals */
-        cream: '#FAFAF8',
+        cream: '#FFFFFF',
         charcoal: '#1A1A18',
         'charcoal-800': '#2E2E2B',
         'charcoal-700': '#4A4A47',
@@ -39,7 +39,7 @@ export default {
         'espresso-dark': '#5A3820',
 
         /* Semantic Colors */
-        'accent-red': '#C47050',
+        'accent-blue': '#00AEEF',
         'success': '#4A7A5A',
         'error': '#A84040',
       },

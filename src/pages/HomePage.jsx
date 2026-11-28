@@ -1,3 +1,4 @@
+import CategoryIcon from '../components/CategoryIcon';
 import BrandTitle from '../components/BrandTitle';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
@@ -15,13 +16,13 @@ import { getCategory } from '../hooks/useFilters';
 import { orderHomeCities } from '../lib/homeCityOrder';
 
 const CATEGORIES = [
-  { type: 'Russian Banya',    label: 'Russian Banya',    icon: '♨' },
-  { type: 'Korean Spa',       label: 'Korean Spa',       icon: '✦' },
-  { type: 'Modern Bathhouse', label: 'Modern Bathhouse', icon: '◈' },
-  { type: 'Infrared Sauna',   label: 'Infrared Sauna',   icon: '☀' },
-  { type: 'Hotel Spa',        label: 'Hotel Spa',        icon: '◇' },
-  { type: 'Gym Sauna',        label: 'Gym Sauna',        icon: '▲' },
-  { type: 'Japanese Sauna',   label: 'Japanese Sauna',   icon: '⛩' },
+  { type: 'Russian Banya',    label: 'Russian Banya' },
+  { type: 'Korean Spa',       label: 'Korean Spa' },
+  { type: 'Modern Bathhouse', label: 'Modern Bathhouse' },
+  { type: 'Infrared Sauna',   label: 'Infrared Sauna' },
+  { type: 'Hotel Spa',        label: 'Hotel Spa' },
+  { type: 'Gym Sauna',        label: 'Gym Sauna' },
+  { type: 'Japanese Sauna',   label: 'Japanese Sauna' },
 ];
 
 function CategoryGrid({ lat, lng }) {
@@ -51,16 +52,16 @@ function CategoryGrid({ lat, lng }) {
         {headingText}
       </h2>
       <div className="grid grid-cols-2 gap-2 md:flex md:flex-row md:gap-3 md:overflow-x-auto md:pb-1 scrollbar-hide">
-        {CATEGORIES.map(({ type, label, icon }) => (
+        {CATEGORIES.map(({ type, label }) => (
           <button
             key={type}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
-            className="flex flex-col items-center justify-center gap-2 px-4 py-5 md:px-6 md:py-5 md:flex-shrink-0 md:min-w-[130px] bg-white border border-light-border rounded-sm hover:border-charcoal hover:bg-hover-bg transition-all duration-150 group"
+            className="flex flex-col items-center justify-center gap-2 px-4 py-5 md:px-6 md:py-5 md:flex-shrink-0 md:min-w-[130px] bg-white border border-light-border rounded-xl hover:border-[#00AEEF] hover:bg-[#F1FAFD] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
           >
-            <span className="text-2xl md:text-3xl leading-none text-charcoal group-hover:text-accent-red transition-colors">{icon}</span>
+            <CategoryIcon type={type} className="text-[#50392B] group-hover:text-[#00AEEF] group-focus-visible:text-[#00AEEF] transition-colors" />
             <div className="flex flex-col items-center">
-              <span className="text-[11px] md:text-[12px] text-charcoal text-center leading-tight tracking-wide">{label}</span>
-              <span className="text-[10px] md:text-[11px] text-warm-gray mt-1">{categoryCounts[type]} available</span>
+              <span className="text-sm text-[#50392B] text-center leading-tight tracking-wide">{label}</span>
+              <span className="text-sm text-warm-gray mt-1">{categoryCounts[type]} available</span>
             </div>
           </button>
         ))}
@@ -181,7 +182,7 @@ export default function HomePage() {
             <h1 className="font-serif text-[16px] md:text-[22px] leading-tight tracking-tight">
               <Link to="/"><BrandTitle /></Link>
             </h1>
-            <p className="text-[11px] md:text-[13px] font-light tracking-wide mt-0.5 hidden sm:block">
+            <p className="text-[13px] md:text-[15px] font-light tracking-wide mt-0.5 hidden sm:block">
               Discover the best saunas and bathhouses across North America
             </p>
           </div>
@@ -189,7 +190,7 @@ export default function HomePage() {
             {isAdmin(user) && <Link className="ui-button" to="/admin/review">Review listings</Link>}
             {user ? (
               <div className="flex items-center gap-2">
-                <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-accent-red text-white flex items-center justify-center text-xs md:text-sm font-medium">
+                <div className="w-7 h-7 md:w-8 md:h-8 rounded-full bg-accent-blue text-white flex items-center justify-center text-xs md:text-sm font-medium">
                   {(user.user_metadata?.full_name?.[0] || user.email?.[0] || '?').toUpperCase()}
                 </div>
                 <button
