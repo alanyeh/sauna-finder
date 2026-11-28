@@ -1,4 +1,4 @@
-import BrandTitle from '../components/BrandTitle';
+import KommaNav from '../components/KommaNav';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
 import { useEffect, useState } from 'react';
@@ -78,12 +78,7 @@ export default function SaunaPage() {
 
   return <div className="min-h-screen bg-cream">
     <SEO title={`${sauna.name} — Sauna in ${cityName}`} description={description.slice(0, 160)} path={path} image={photos[0]} jsonLd={jsonLd} />
-    <header className="border-b border-light-border px-5 sm:px-8 py-5 flex justify-between gap-4">
-      <Link to="/" className="font-serif text-lg shrink-0 self-center"><BrandTitle /></Link>
-      <div className="flex items-center gap-6">
-        <Link to={`/city/${citySlug}`} className="text-xs sm:text-sm text-right">Browse {cityName} →</Link>
-      </div>
-    </header>
+    <KommaNav />
     <main className="max-w-6xl mx-auto px-5 sm:px-8 py-8 sm:py-12" data-sauna-detail={sauna.id}>
       <nav aria-label="Breadcrumb" className="text-xs text-warm-gray flex flex-wrap gap-2 mb-7">
         <Link to="/">Home</Link><span aria-hidden="true">/</span><Link to={`/city/${citySlug}`}>{cityName}</Link><span aria-hidden="true">/</span><span aria-current="page">{sauna.name}</span>
