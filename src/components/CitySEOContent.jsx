@@ -37,6 +37,15 @@ export default function CitySEOContent({ citySlug }) {
 
   return (
     <section className="bg-cream border-t border-light-border">
+      {citySlug === 'sf' && (
+        <aside className="mx-4 md:mx-7 mt-6 rounded-xl border border-accent-blue/30 bg-accent-blue/5 p-5" aria-label="Upcoming sauna opening">
+          <p className="text-sm font-medium text-charcoal">Coming soon · Waitlist open</p>
+          <h2 className="font-serif text-xl mt-2">Kasumi — Marina District</h2>
+          <p className="text-base text-warm-gray mt-2">Kasumi is accepting waitlist sign-ups for its planned private Finnish sauna and cold plunge studio. It is not yet confirmed open for visits.</p>
+          <a href="https://kasumisauna.com/" target="_blank" rel="noopener noreferrer" className="ui-button mt-4">Visit Kasumi’s waitlist</a>
+          <p className="text-sm text-warm-gray mt-2">Status checked November 27, 2026.</p>
+        </aside>
+      )}
       <div className="px-4 md:px-7 py-10 md:py-12">
         <h2 className="font-serif text-2xl text-charcoal mb-5 leading-tight">
           About the Sauna Scene in {cityFullName}
