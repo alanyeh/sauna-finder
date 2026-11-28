@@ -161,7 +161,7 @@ export default function HomePage() {
         jsonLd={websiteJsonLd}
       />
       <div className="sticky top-0 z-30"><KommaNav /></div>
-      <div className="px-4 md:px-8 lg:px-16 pt-6 pb-3"><h1 className="font-serif text-2xl">Discover saunas across North America</h1><p className="text-sm text-warm-gray mt-2">Find your next place to unwind.</p></div>
+      <h1 className="sr-only">KOMMA Sauna Finder</h1>
 
       {/* Category grid */}
       <CategoryGrid lat={lat} lng={lng} />
