@@ -16,9 +16,9 @@ const SITE = 'https://sauna-finder.kommasauna.com';
 function Gallery({ photos, name }) {
   const [index, setIndex] = useState(0);
   if (!photos.length) return null;
-  return <section aria-label={`Photos of ${name}`} className="mb-8">
-    <img src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full h-64 sm:h-96 object-cover rounded-sm bg-light-border" fetchPriority="high" />
-    {photos.length > 1 && <div className="flex gap-2 overflow-x-auto py-3">
+  return <section aria-label={`Photos of ${name}`} className="mb-8 md:mb-10">
+    <img src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full aspect-[3/2] sm:aspect-video max-h-[560px] object-cover rounded-sm bg-light-border" fetchPriority="high" />
+    {photos.length > 1 && <div className="flex gap-3 overflow-x-auto pt-4 pb-1">
       {photos.map((photo, i) => <button key={`${photo}-${i}`} onClick={() => setIndex(i)} aria-label={`Show photo ${i + 1}`} aria-pressed={index === i}
         className={`shrink-0 border-2 p-1 ${index === i ? 'border-charcoal' : 'border-transparent'}`}>
         <img src={photo} alt="" className="w-20 h-14 object-cover" loading="lazy" />
@@ -78,27 +78,27 @@ export default function SaunaPage() {
 
   return <div className="min-h-screen bg-cream">
     <SEO title={`${sauna.name} — Sauna in ${cityName}`} description={description.slice(0, 160)} path={path} image={photos[0]} jsonLd={jsonLd} />
-    <KommaNav />
-    <main className="max-w-6xl mx-auto px-5 sm:px-8 py-8 sm:py-12" data-sauna-detail={sauna.id}>
-      <nav aria-label="Breadcrumb" className="text-sm text-warm-gray flex flex-wrap gap-2 mb-7">
+    <div className="sticky top-0 z-30"><KommaNav /></div>
+    <main className="site-content-gutter max-w-6xl mx-auto py-8 md:py-10" data-sauna-detail={sauna.id}>
+      <nav aria-label="Breadcrumb" className="text-sm leading-6 text-warm-gray flex flex-wrap gap-2 mb-6 md:mb-8">
         <Link to="/">Home</Link><span aria-hidden="true">/</span><Link to={`/city/${citySlug}`}>{cityName}</Link><span aria-hidden="true">/</span><span aria-current="page">{sauna.name}</span>
       </nav>
-      <div className="flex flex-wrap justify-between gap-4 mb-6">
-        <div><p className="text-sm uppercase tracking-widest text-warm-gray mb-3">{sauna.neighborhood || cityName}</p>
-          <h1 className="font-serif text-3xl sm:text-5xl leading-tight mb-3">{sauna.name}</h1>
+      <div className="flex flex-wrap justify-between gap-4 mb-6 md:mb-8">
+        <div className="space-y-3"><p className="text-sm uppercase tracking-widest text-warm-gray">{sauna.neighborhood || cityName}</p>
+          <h1 className="font-serif text-[32px] sm:text-[44px] leading-tight">{sauna.name}</h1>
           <p className="text-base text-warm-gray">{(sauna.types || []).join(' · ')}</p>
-          {hasRating && <p className="text-base mt-3"><span className="text-accent-blue">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}
+          {hasRating && <p className="text-base"><span className="text-accent-blue">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}
         </div>
-        <div className="self-start"><button onClick={share} className="ui-button">Share listing</button><p role="status" className="text-sm mt-2">{shareStatus}</p></div>
+        <div className="self-start"><button onClick={share} className="ui-button">Share listing</button><p role="status" className={shareStatus ? 'text-sm mt-2' : 'sr-only'}>{shareStatus}</p></div>
       </div>
       <Gallery key={sauna.id} photos={photos} name={sauna.name} />
-      <div className="grid md:grid-cols-[minmax(0,1fr)_320px] gap-8 md:gap-12">
-        <div className="space-y-8">
-          <section><h2 className="font-serif text-2xl mb-3">About {sauna.name}</h2><p className="text-base leading-7 text-warm-gray">{description}</p></section>
-          <section><h2 className="font-serif text-2xl mb-3">Amenities</h2>
+      <div className="grid md:grid-cols-[minmax(0,1fr)_320px] gap-8 md:gap-10">
+        <div className="content-stack min-w-0">
+          <section><h2 className="content-heading">About {sauna.name}</h2><p className="body-copy text-warm-gray">{description}</p></section>
+          <section><h2 className="content-heading">Amenities</h2>
             {sauna.amenities?.some(a => amenityLabels[a]) ? <ul className="flex flex-wrap gap-2">{sauna.amenities.filter(a => amenityLabels[a]).map(a => <li key={a} className="amenity-badge">{amenityLabels[a]}</li>)}</ul> : <p className="text-base text-warm-gray">Amenities have not been confirmed yet.</p>}
           </section>
-          <section><h2 className="font-serif text-2xl mb-3">Admission & access</h2>
+          <section><h2 className="content-heading">Admission & access</h2>
             <AccessDetails sauna={sauna} />
             {(!sauna.access_policy || sauna.access_policy === 'unknown') && <p className="text-base text-warm-gray mb-3">Check with the venue for booking and access requirements.</p>}
             {sauna.gender_policy && <p className="text-base mb-3">{sauna.gender_policy}</p>}
@@ -108,22 +108,22 @@ export default function SaunaPage() {
             </li>)}</ul> : <p className="text-base text-warm-gray">Admission prices are not listed yet.</p>}
             <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included with the venue before visiting.</p>
           </section>
-          {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-5">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} target="_blank" rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
+          {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} target="_blank" rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
         </div>
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
-          <section><h2 className="font-serif text-xl mb-3">Plan your visit</h2>{sauna.address && <p className="text-base leading-6 text-warm-gray">{sauna.address}</p>}</section>
+          <section><h2 className="content-heading">Plan your visit</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
             {website && <a href={website} target="_blank" rel="noopener noreferrer" className="ui-button bg-charcoal text-white text-center">Visit official website ↗</a>}
             <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
             <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
           </div>
-          <section><h2 className="font-serif text-xl mb-3">Hours</h2>{hours.length ? <ul className="text-sm text-warm-gray leading-6">{hours.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="text-base text-warm-gray">Check the official website for hours.</p>}</section>
+          <section><h2 className="content-heading">Hours</h2>{hours.length ? <ul className="text-sm text-warm-gray leading-6 space-y-1">{hours.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="body-copy text-warm-gray">Check the official website for hours.</p>}</section>
         </aside>
       </div>
-      <footer className="mt-12 pt-6 border-t border-light-border space-y-5">
+      <footer className="site-footer space-y-6">
         <Link to={`/city/${citySlug}`} className="text-base underline">Explore more saunas in {cityName} →</Link>
-        <div className="text-center pt-4">
-          <p className="text-sm text-warm-gray mb-2">Sauna Finder by KOMMA</p>
+        <div>
+          <p className="text-sm text-warm-gray mb-3">Sauna Finder by KOMMA</p>
           <ShopLink />
           <ContactLink />
         </div>

@@ -221,10 +221,8 @@ export default function CityPage() {
                   pane never forces document scrolling. */}
               <CitySEOContent citySlug={citySlug} />
 
-              <footer className="px-4 md:px-7 py-6 md:py-8 text-center border-t border-light-border bg-cream">
-                <p className="text-[11px] md:text-xs text-warm-gray mb-2">
-                  Sauna Finder by KOMMA
-                </p>
+              <footer className="sidebar-gutter py-8 text-center border-t border-light-border bg-cream">
+                <p className="text-sm text-warm-gray mb-3">Sauna Finder by KOMMA</p>
                 <ShopLink />
                 <ContactLink />
               </footer>

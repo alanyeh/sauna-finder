@@ -14,7 +14,7 @@ function FAQItem({ q, a, defaultOpen }) {
       open={defaultOpen || undefined}
     >
       <summary className="flex items-start justify-between gap-4 py-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-        <span className="font-serif text-[15px] text-charcoal leading-snug">
+        <span className="font-serif text-base text-charcoal leading-6">
           {q}
         </span>
         <span
@@ -24,7 +24,7 @@ function FAQItem({ q, a, defaultOpen }) {
           +
         </span>
       </summary>
-      <p className="pb-5 pr-8 text-[14px] leading-relaxed text-warm-gray">
+      <p className="pb-4 pr-8 body-copy text-warm-gray">
         {a}
       </p>
     </details>
@@ -38,7 +38,7 @@ export default function CitySEOContent({ citySlug }) {
   return (
     <section className="bg-cream border-t border-light-border">
       {citySlug === 'sf' && (
-        <aside className="mx-4 md:mx-7 mt-6 rounded-xl border border-accent-blue/30 bg-accent-blue/5 p-5" aria-label="Upcoming sauna opening">
+        <aside className="mx-5 md:mx-6 mt-8 rounded-xl border border-accent-blue/30 bg-accent-blue/5 p-5" aria-label="Upcoming sauna opening">
           <p className="text-sm font-medium text-charcoal">Coming soon · Waitlist open</p>
           <h2 className="font-serif text-xl mt-2">Kasumi — Marina District</h2>
           <p className="text-base text-warm-gray mt-2">Kasumi is accepting waitlist sign-ups for its planned private Finnish sauna and cold plunge studio. It is not yet confirmed open for visits.</p>
@@ -46,29 +46,29 @@ export default function CitySEOContent({ citySlug }) {
           <p className="text-sm text-warm-gray mt-2">Status checked November 27, 2026.</p>
         </aside>
       )}
-      <div className="px-4 md:px-7 py-10 md:py-12">
-        <h2 className="font-serif text-2xl text-charcoal mb-5 leading-tight">
+      <div className="sidebar-gutter py-8 md:py-10">
+        <h2 className="content-heading">
           About the Sauna Scene in {cityFullName}
         </h2>
-        <div className="space-y-4 mb-10">
+        <div className="space-y-4 mb-8 md:mb-10">
           {content.intro.map((paragraph, i) => (
             <p
               key={i}
-              className="text-[15px] leading-relaxed text-charcoal"
+              className="body-copy text-charcoal"
             >
               {paragraph}
             </p>
           ))}
         </div>
 
-        <div className="border border-light-border rounded-sm bg-white p-5 mb-10">
-          <p className="text-[11px] uppercase tracking-wider text-warm-gray mb-2">
+        <div className="border border-light-border rounded-sm bg-white p-6 mb-8 md:mb-10">
+          <p className="text-xs uppercase tracking-wider text-warm-gray mb-2">
             What to Bring
           </p>
-          <h3 className="font-serif text-xl text-charcoal mb-2">
+          <h3 className="listing-title mb-3">
             A KOMMA Sauna Hat
           </h3>
-          <p className="text-[14px] leading-relaxed text-warm-gray mb-4">
+          <p className="body-copy text-warm-gray mb-4">
             A sauna hat protects your hair and helps regulate head temperature
             during longer sessions — a staple in Russian and Finnish sauna
             traditions. KOMMA makes a double-layered Japanese cotton sauna
@@ -78,13 +78,13 @@ export default function CitySEOContent({ citySlug }) {
             href={KOMMA_PRODUCT_URL}
             target="_blank"
             rel="noopener"
-            className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent-blue hover:text-charcoal transition-colors"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-blue hover:text-charcoal transition-colors"
           >
             Shop KOMMA <span aria-hidden="true">›</span>
           </a>
         </div>
 
-        <h2 className="font-serif text-2xl text-charcoal mb-3 leading-tight">
+        <h2 className="content-heading">
           Frequently Asked Questions
         </h2>
         <div>
@@ -95,18 +95,18 @@ export default function CitySEOContent({ citySlug }) {
 
         {/* Related cities — descriptive anchor text builds the internal link
             graph that signals to crawlers these pages are worth indexing. */}
-        <div className="mt-10 pt-8 border-t border-light-border">
-          <h2 className="font-serif text-2xl text-charcoal mb-5 leading-tight">
+        <div className="mt-8 md:mt-10 pt-8 border-t border-light-border">
+          <h2 className="content-heading">
             Find Saunas in Other Cities
           </h2>
-          <div className="grid grid-cols-2 gap-x-4 gap-y-2">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-3">
             {Object.values(CITY_CONFIG)
               .filter((c) => c.slug !== 'all' && c.slug !== citySlug)
               .map((c) => (
                 <Link
                   key={c.slug}
                   to={`/city/${c.slug}`}
-                  className="text-[14px] text-charcoal hover:text-accent-blue transition-colors"
+                  className="text-sm leading-6 text-charcoal hover:text-accent-blue transition-colors"
                 >
                   Saunas in {c.fullName} <span aria-hidden="true">›</span>
                 </Link>

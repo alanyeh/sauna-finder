@@ -68,6 +68,47 @@
 }
 
 @layer components {
+  /* Shared spacing and type rhythm for discovery and listing pages. */
+  .page-section {
+    @apply py-4 md:py-6;
+  }
+
+  .section-heading-row {
+    @apply mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 md:mb-5;
+  }
+
+  .section-heading {
+    @apply font-serif text-[22px] leading-tight tracking-tight text-charcoal md:text-[26px];
+  }
+
+  .listing-title {
+    @apply text-lg font-normal leading-6 tracking-normal text-charcoal;
+  }
+
+  .body-copy {
+    @apply text-base leading-7;
+  }
+
+  .sidebar-gutter {
+    @apply px-5 md:px-6;
+  }
+
+  .listing-content {
+    @apply space-y-3 px-5 py-5 md:px-6 md:py-6;
+  }
+
+  .content-stack {
+    @apply space-y-8 md:space-y-10;
+  }
+
+  .content-heading {
+    @apply section-heading mb-4;
+  }
+
+  .site-footer {
+    @apply mt-8 border-t border-light-border py-8 text-center md:mt-12 md:py-10;
+  }
+
   .sauna-card-action {
     @apply inline-flex min-h-11 min-w-0 items-center justify-center gap-1.5 rounded-sm border border-light-border bg-white/70 px-2 py-2.5 text-sm leading-snug font-medium text-charcoal whitespace-nowrap hover:bg-white hover:border-warm-gray hover:no-underline;
     transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;

@@ -60,10 +60,10 @@ export default function Sidebar({
   return (
     <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
-      <div className="sticky top-0 z-20 px-4 md:px-7 py-3 md:py-4 border-b border-light-border bg-cream flex flex-wrap items-center justify-between gap-2 md:gap-4">
+      <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2 min-w-0">
           <CitySelector value={citySlug} onChange={setCitySlug} />
-          <span className="text-[12px] md:text-[13px] text-warm-gray truncate">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
+          <span className="text-sm text-warm-gray truncate">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
         </div>
         <div className="flex gap-1 md:gap-2 flex-shrink-0">
           {ACCOUNT_FEATURES_ENABLED && <button
@@ -118,7 +118,7 @@ export default function Sidebar({
         </div>
       </div>
 
-      {activeFilterCount > 0 && <div className="flex items-center justify-between gap-3 px-4 md:px-7 py-2 border-b border-light-border bg-cream">
+      {activeFilterCount > 0 && <div className="flex items-center justify-between gap-3 sidebar-gutter py-2 border-b border-light-border bg-cream">
         <p role="status" className="text-xs text-warm-gray">{activeFilterCount} filter{activeFilterCount !== 1 ? 's' : ''} active</p>
         <button onClick={clearActiveFilters} className="min-h-11 text-sm underline underline-offset-4 hover:text-accent-blue">Clear filters</button>
       </div>}

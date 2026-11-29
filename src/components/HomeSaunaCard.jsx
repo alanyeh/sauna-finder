@@ -11,7 +11,7 @@ export default function HomeSaunaCard({ sauna }) {
       state={{ selectedSaunaId: sauna.id }}
       className="flex-shrink-0 w-[72vw] sm:w-[44vw] md:w-[280px] lg:w-[280px] snap-start group hover:no-underline"
     >
-      <div className="relative w-full aspect-[3/2] rounded-sm overflow-hidden bg-light-border mb-3">
+      <div className="relative w-full aspect-[3/2] rounded-sm overflow-hidden bg-light-border mb-4">
         {primaryPhoto ? (
           <img
             src={primaryPhoto}
@@ -26,13 +26,13 @@ export default function HomeSaunaCard({ sauna }) {
         )}
       </div>
 
-      <div>
+      <div className="space-y-2">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="text-base font-normal text-charcoal leading-snug line-clamp-2">
+          <h3 className="listing-title line-clamp-2">
             {sauna.name}
           </h3>
           {sauna.rating != null && (
-            <div className="flex items-center gap-0.5 flex-shrink-0 text-[14px] md:text-[15px]">
+            <div className="flex items-center gap-1 flex-shrink-0 text-sm leading-6">
               <span className="text-accent-blue">★</span>
               <span className="font-medium">{sauna.rating}</span>
               {reviewCount != null && (
@@ -45,7 +45,7 @@ export default function HomeSaunaCard({ sauna }) {
         </div>
 
         {sauna.types?.length > 0 && (
-          <p className="text-sm text-warm-gray truncate mt-1.5">
+          <p className="text-sm leading-6 text-warm-gray truncate">
             {sauna.types[0]}
           </p>
         )}

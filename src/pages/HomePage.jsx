@@ -1,7 +1,6 @@
 import CategoryIcon from '../components/CategoryIcon';
 import KommaNav from '../components/KommaNav';
-import ContactLink from '../components/ContactLink';
-import ShopLink from '../components/ShopLink';
+import KommaFooter from '../components/KommaFooter';
 import { useMemo, useRef, useState, useCallback, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
@@ -30,7 +29,7 @@ function CategoryGrid({ lat, lng }) {
   const closestCitySlug = Number.isFinite(lat) && Number.isFinite(lng) ? findClosestCity(lat, lng) : null;
   const closestCityName = closestCitySlug ? getCityFullName(closestCitySlug) : null;
   const targetCity = closestCitySlug || 'all';
-  const headingText = closestCityName ? `Browse by Category in ${closestCityName}` : 'Browse by Category';
+  const headingText = closestCityName ? `Browse Saunas by Category in ${closestCityName}` : 'Browse Saunas by Category';
 
   // Calculate counts for each category type (filtered by closest city)
   const categoryCounts = useMemo(() => {
@@ -45,22 +44,22 @@ function CategoryGrid({ lat, lng }) {
   }, [saunas, closestCitySlug]);
 
   return (
-    <section className="site-content-gutter py-6 md:py-10">
-      <div className="flex flex-wrap items-center justify-between gap-3 mb-3 md:mb-5">
-        <h2 className="font-serif text-lg md:text-2xl text-charcoal">{headingText}</h2>
-        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0">
+    <section className="site-content-gutter page-section pt-8 md:pt-10">
+      <div className="relative mb-6 flex flex-col items-center gap-4 md:mb-8 md:min-h-11 md:justify-center md:px-44">
+        <h2 className="section-heading text-center">{headingText}</h2>
+        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0 md:absolute md:right-0 md:top-1/2 md:-translate-y-1/2">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15" />
           </svg>
           View map
         </Link>
       </div>
-      <div className="grid grid-cols-2 gap-2 md:flex md:flex-row md:gap-3 md:overflow-x-auto md:pb-1 scrollbar-hide">
+      <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-8">
         {CATEGORIES.map(({ type, label }) => (
           <button
             key={type}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
-            className="flex flex-col items-center justify-center gap-2 px-4 py-5 md:px-6 md:py-5 md:flex-shrink-0 md:min-w-[130px] bg-white border border-light-border rounded-xl hover:border-[#00AEEF] hover:bg-[#F1FAFD] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
+            className="flex flex-col items-center justify-center gap-3 px-3 py-4 min-w-[120px] border-b-2 border-transparent hover:border-[#50392B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
           >
             <CategoryIcon type={type} className="text-[#50392B] group-hover:text-[#00AEEF] group-focus-visible:text-[#00AEEF] transition-colors" />
             <div className="flex flex-col items-center">
@@ -107,7 +106,7 @@ function CityCarousel({ saunas, citySlug }) {
       <div
         ref={scrollRef}
         onScroll={updateArrows}
-        className="flex gap-3 md:gap-4 overflow-x-auto pb-2 snap-x snap-mandatory scrollbar-hide"
+        className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory scrollbar-hide"
       >
         {saunas.map(sauna => (
           <HomeSaunaCard key={sauna.id} sauna={sauna} citySlug={citySlug} />
@@ -174,20 +173,20 @@ export default function HomePage() {
 
       {/* City sections */}
       {citySections.map(city => (
-        <section key={city.slug} className="site-content-gutter py-3 md:py-5">
-          <div className="flex items-baseline justify-between mb-3 md:mb-5">
+        <section key={city.slug} className="site-content-gutter page-section">
+          <div className="section-heading-row">
             <Link
               to={`/city/${city.slug}`}
-              className="group flex items-baseline gap-1.5 md:gap-2 min-w-0"
+              className="group flex items-baseline gap-2 min-w-0"
             >
-              <h2 className="font-serif text-lg md:text-2xl text-charcoal truncate">
+              <h2 className="section-heading">
                 Popular Saunas in {city.fullName}
               </h2>
               <span className="text-warm-gray group-hover:text-charcoal transition-colors text-base md:text-lg flex-shrink-0">
                 ›
               </span>
             </Link>
-            <span className="text-[11px] md:text-xs text-warm-gray hidden sm:block flex-shrink-0 ml-3">
+            <span className="text-sm text-warm-gray hidden sm:block flex-shrink-0">
               {city.totalCount} Sauna{city.totalCount !== 1 ? 's' : ''}
             </span>
           </div>
@@ -196,14 +195,7 @@ export default function HomePage() {
         </section>
       ))}
 
-      {/* Footer */}
-      <footer className="site-content-gutter py-6 md:py-8 text-center border-t border-light-border">
-        <p className="text-[11px] md:text-xs text-warm-gray mb-2">
-          Sauna Finder by KOMMA
-        </p>
-        <ShopLink />
-        <ContactLink />
-      </footer>
+      <KommaFooter />
     </div>
   );
 }

@@ -42,9 +42,9 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
         />
       )}
 
-      <div className="px-5 py-5">
-        <div className="flex items-start justify-between">
-        <h2 className="text-base font-normal leading-snug mb-1.5 text-charcoal">
+      <div className="listing-content">
+        <div className="flex items-start justify-between gap-3">
+        <h2 className="listing-title">
           <Link to={saunaPath(sauna)} onClick={event => event.stopPropagation()}>{sauna.name}</Link>
         </h2>
         <div className="flex items-center gap-1 flex-shrink-0 ml-2">
@@ -79,15 +79,15 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       </div>
 
       {/* Type */}
-      <p className="text-sm text-warm-gray mb-2 capitalize">
+      <p className="text-sm leading-6 text-warm-gray capitalize">
         {(sauna.types || []).join(', ')}
       </p>
 
       <AccessDetails sauna={sauna} />
       {/* Rating */}
-      <div className="flex items-center gap-4 mb-1.5">
+      <div className="flex items-center gap-4">
         {sauna.rating != null && (
-          <div className="flex items-center gap-1 text-[15px]">
+          <div className="flex items-center gap-1 text-sm leading-6">
             <span className="text-accent-blue">★</span>
             <span className="font-medium">{sauna.rating}</span>
             {sauna.ratingCount != null && (
@@ -97,13 +97,13 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             )}
           </div>
         )}
-        <div className="text-[15px] font-medium text-charcoal">
+        <div className="text-sm leading-6 font-medium text-charcoal">
           {sauna.price}
         </div>
       </div>
 
       {/* Pricing */}
-      <div className="mb-2.5 text-[15px]">
+      <div className="text-sm leading-6">
         {sauna.pricing_options?.length > 0 ? (
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-warm-gray">
             {sauna.pricing_options.map((opt, i) => (
@@ -129,7 +129,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       {/* Amenities */}
       {sauna.amenities?.length > 0 && (
-        <div className="flex flex-wrap gap-1.5 mb-2.5">
+        <div className="flex flex-wrap gap-2">
           {sauna.amenities.filter(a => amenityLabels[a]).map(amenity => (
             <span
               key={amenity}
@@ -143,13 +143,13 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       {/* Description */}
       {sauna.description && (
-        <p className="text-[14px] text-warm-gray mb-2.5 leading-relaxed">
+        <p className="body-copy text-warm-gray">
           {sauna.description}
         </p>
       )}
 
       {/* Listing actions */}
-      <div className="grid grid-flow-col auto-cols-fr gap-2 mt-4">
+      <div className="grid grid-flow-col auto-cols-fr gap-2 pt-1">
         <Link
           to={saunaPath(sauna)}
           onClick={event => event.stopPropagation()}

@@ -14,6 +14,7 @@ body,button,input,select,textarea,.font-serif,.font-sans{font-family:Newsreader,
 .km-header .km-main-nav a{display:inline-flex;align-items:center;min-height:44px;line-height:1}
 .km-header .km-logo komma-drawing{width:100%}
 .km-header .km-utilities{min-height:44px}
+.km-header{position:relative;z-index:20;border-bottom:1px solid rgba(76,55,43,.14);box-shadow:0 4px 12px rgba(26,26,24,.09)}
 @media(min-width:750px) and (max-width:1050px){
   .km-header{row-gap:8px}
   .km-header .km-main-nav{grid-column:1/-1;grid-row:2;justify-self:center;justify-content:center}
