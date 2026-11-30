@@ -132,6 +132,8 @@ export default function HomePage() {
     });
 
     return orderHomeCities(Object.entries(grouped)
+      // Keep sparse cities discoverable through the map and city selector.
+      .filter(([, items]) => items.length >= 3)
       .map(([slug, items]) => ({
         slug,
         fullName: getCityFullName(slug),
