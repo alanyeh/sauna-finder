@@ -1,5 +1,7 @@
-import { useRef, useEffect } from 'react';
+import { Fragment, useRef, useEffect } from 'react';
 import SaunaCard from './SaunaCard';
+import WhatToBring from './WhatToBring';
+import { isPilotCity } from '../lib/finderShop';
 
 export default function SaunaList({ saunas, selectedSauna, user, toggleFavorite, isFavorite, onScroll, isAdmin, onEditSauna, citySlug, children }) {
   const scrollContainerRef = useRef(null);
@@ -30,9 +32,9 @@ export default function SaunaList({ saunas, selectedSauna, user, toggleFavorite,
             No saunas match your filters. Try adjusting your search.
           </div>
         ) : (
-          saunas.map((sauna) => (
+          saunas.map((sauna, index) => (
+            <Fragment key={sauna.id}>
             <SaunaCard
-              key={sauna.id}
               sauna={sauna}
               isSelected={selectedSauna?.id === sauna.id}
               user={user}
@@ -41,6 +43,8 @@ export default function SaunaList({ saunas, selectedSauna, user, toggleFavorite,
               isAdmin={isAdmin}
               onEdit={() => onEditSauna?.(sauna)}
             />
+            {index === 3 && saunas.length >= 5 && isPilotCity(citySlug) && <WhatToBring citySlug={citySlug} />}
+            </Fragment>
           ))
         )}
         {children}

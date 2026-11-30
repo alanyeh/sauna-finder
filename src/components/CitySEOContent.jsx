@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { getCityContent } from '../lib/cityContent';
 import { CITY_CONFIG, getCityFullName } from '../lib/cities';
 
-const KOMMA_PRODUCT_URL = 'https://koriboshi.com/collections/all';
+import { KOMMA_HATS_URL, isPilotCity } from '../lib/finderShop';
 
 // Use native <details>/<summary> so every FAQ answer is always present in the
 // rendered HTML. Crawlers index the collapsed content; the FAQPage JSON-LD
@@ -61,7 +61,7 @@ export default function CitySEOContent({ citySlug }) {
           ))}
         </div>
 
-        <div className="border border-light-border rounded-sm bg-white p-6 mb-8 md:mb-10">
+        {!isPilotCity(citySlug) && <div className="border border-light-border rounded-sm bg-white p-6 mb-8 md:mb-10">
           <p className="text-xs uppercase tracking-wider text-warm-gray mb-2">
             What to Bring
           </p>
@@ -75,14 +75,14 @@ export default function CitySEOContent({ citySlug }) {
             hat designed for real bathhouse use.
           </p>
           <a
-            href={KOMMA_PRODUCT_URL}
+            href={KOMMA_HATS_URL}
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-blue hover:text-charcoal transition-colors"
           >
             Shop KOMMA <span aria-hidden="true">›</span>
           </a>
-        </div>
+        </div>}
 
         <h2 className="content-heading">
           Frequently Asked Questions

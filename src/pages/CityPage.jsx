@@ -15,6 +15,7 @@ import ClientOnly from '../components/ClientOnly';
 import CitySEOContent from '../components/CitySEOContent';
 import { getCityContent } from '../lib/cityContent';
 import { saunaPath } from '../lib/saunaRoutes';
+import { isPilotCity, trackFinderEvent } from '../lib/finderShop';
 
 const Map = lazy(() => import('../components/Map'));
 const AuthModal = lazy(() => import('../components/AuthModal'));
@@ -26,6 +27,12 @@ export default function CityPage() {
   const { citySlug } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const measuredGuide = useRef(null);
+  useEffect(() => {
+    if (measuredGuide.current === citySlug) return;
+    measuredGuide.current = citySlug;
+    if (isPilotCity(citySlug)) trackFinderEvent('finder_guide_view', { city: citySlug });
+  }, [citySlug]);
   const { saunas, refetchSaunas } = useSaunaData();
   const { user } = useAuth();
   const userIsAdmin = isAdmin(user);
