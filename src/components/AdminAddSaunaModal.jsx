@@ -131,6 +131,10 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
         nyc: 'New York', sf: 'San Francisco', chicago: 'Chicago', la: 'Los Angeles', 'san-diego': 'San Diego',
         seattle: 'Seattle', minneapolis: 'Minneapolis', portland: 'Portland',
         denver: 'Denver', 'park-city': 'Park City & Salt Lake City', houston: 'Houston', austin: 'Austin',
+        'detroit': 'Detroit',
+        'grand-marais': 'Grand Marais',
+        'durham': 'Durham',
+        'greenville': 'Greenville',
         vancouver: 'Vancouver', toronto: 'Toronto',
       }[city] || city;
 
@@ -366,6 +370,11 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
                 <option value="houston">Houston</option>
                 <option value="vancouver">Vancouver</option>
                 <option value="toronto">Toronto</option>
+                  <option value="detroit">Detroit</option>
+                  <option value="grand-marais">Grand Marais</option>
+                  <option value="durham">Durham</option>
+                  <option value="greenville">Greenville</option>
+
               </select>
             </div>
 
@@ -471,6 +480,11 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
                   <option value="houston">Houston</option>
                   <option value="vancouver">Vancouver</option>
                   <option value="toronto">Toronto</option>
+                  <option value="detroit">Detroit</option>
+                  <option value="grand-marais">Grand Marais</option>
+                  <option value="durham">Durham</option>
+                  <option value="greenville">Greenville</option>
+
                 </select>
               </div>
             )}

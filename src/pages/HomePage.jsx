@@ -59,9 +59,9 @@ function CategoryGrid({ lat, lng }) {
           <button
             key={type}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
-            className="flex flex-col items-center justify-center gap-3 px-3 py-4 min-w-[120px] border-b-2 border-transparent hover:border-[#50392B] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
+            className="flex flex-col items-center justify-center gap-3 px-3 py-4 min-w-[120px] border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
           >
-            <CategoryIcon type={type} className="text-[#50392B] group-hover:text-[#00AEEF] group-focus-visible:text-[#00AEEF] transition-colors" />
+            <CategoryIcon type={type} className="text-[#50392B] transition-transform duration-200 ease-out group-hover:scale-125 group-focus-visible:scale-125 motion-reduce:transition-none" />
             <div className="flex flex-col items-center">
               <span className="text-sm text-[#50392B] text-center leading-tight tracking-wide">{label}</span>
               <span className="text-sm text-warm-gray mt-1">{categoryCounts[type]} available</span>
@@ -177,14 +177,14 @@ export default function HomePage() {
           <div className="section-heading-row">
             <Link
               to={`/city/${city.slug}`}
-              className="group flex items-baseline gap-2 min-w-0"
+              className="group flex items-center gap-2 min-w-0"
             >
               <h2 className="section-heading">
                 Popular Saunas in {city.fullName}
               </h2>
-              <span className="text-warm-gray group-hover:text-charcoal transition-colors text-base md:text-lg flex-shrink-0">
-                ›
-              </span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5 md:h-6 md:w-6 shrink-0 text-warm-gray group-hover:text-charcoal transition-colors">
+                <path d="m9 5 7 7-7 7" />
+              </svg>
             </Link>
             <span className="text-sm text-warm-gray hidden sm:block flex-shrink-0">
               {city.totalCount} Sauna{city.totalCount !== 1 ? 's' : ''}

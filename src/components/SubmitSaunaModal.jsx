@@ -32,6 +32,10 @@ async function geocodeAddress(address, citySlug) {
     'park-city': { lat: 40.7, lng: -111.68 },
     austin: { lat: 30.2672, lng: -97.7431 },
     houston: { lat: 29.7604, lng: -95.3698 },
+    'detroit': { lat: 42.365, lng: -83.04 },
+    'grand-marais': { lat: 47.75125, lng: -90.33004 },
+    'durham': { lat: 36.00401, lng: -78.89959 },
+    'greenville': { lat: 34.85468, lng: -82.40934 },
     vancouver: { lat: 49.2827, lng: -123.1207 },
     toronto: { lat: 43.6532, lng: -79.3832 },
   };
@@ -268,6 +272,11 @@ export default function SubmitSaunaModal({ onClose, citySlug, onSaunaAdded }) {
                   <option value="houston">Houston</option>
                   <option value="vancouver">Vancouver</option>
                   <option value="toronto">Toronto</option>
+                  <option value="detroit">Detroit</option>
+                  <option value="grand-marais">Grand Marais</option>
+                  <option value="durham">Durham</option>
+                  <option value="greenville">Greenville</option>
+
                 </select>
               </div>
               <div className="flex-1">

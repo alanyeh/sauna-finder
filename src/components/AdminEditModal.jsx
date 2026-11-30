@@ -373,6 +373,11 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                   <option value="houston">Houston</option>
                   <option value="vancouver">Vancouver</option>
                   <option value="toronto">Toronto</option>
+                  <option value="detroit">Detroit</option>
+                  <option value="grand-marais">Grand Marais</option>
+                  <option value="durham">Durham</option>
+                  <option value="greenville">Greenville</option>
+
                 </select>
               </div>
               <div className="flex-1">

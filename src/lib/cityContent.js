@@ -11,6 +11,71 @@
 // specific venues whose details may go stale.
 
 export const CITY_CONTENT = {
+  "detroit": {
+    "intro": [
+        "Explore Detroit’s sauna scene, from a historic North End bathhouse to an outdoor wood-fired sauna club in Islandview. These are separate venues in different neighborhoods; use the map to plan your visit.",
+        "Public access varies by venue. The Schvitz offers walk-in public hours with separate men-only, women-only and mixed sessions. Islandview Sauna Club takes online reservations. Check current schedules, swimwear requirements and what to bring before visiting."
+    ],
+    "faqs": [
+        {
+            "q": "Do I need a reservation for a sauna in Detroit?",
+            "a": "The Schvitz does not require reservations during public hours. Islandview Sauna Club offers appointments through its official booking page."
+        },
+        {
+            "q": "Are Detroit sauna sessions mixed-gender?",
+            "a": "Session policies vary. The Schvitz publishes separate men-only, women-only and everyone-welcome hours; swimsuits are required during mixed sessions."
+        }
+    ]
+},
+  "grand-marais": {
+    "intro": [
+        "Grand Marais offers a lakeside Nordic sauna experience on Minnesota’s North Shore. Sisu + Löyly’s downtown location overlooks Lake Superior, with sauna rooms, shared relaxation areas and a bonfire area.",
+        "Choose shared access or a private sauna reservation, and book ahead. Private sauna bookings still share some common areas with other guests. The operator also offers a seasonal floating sauna at Skyport Lodge; that experience is at a different location from the downtown listing."
+    ],
+    "faqs": [
+        {
+            "q": "Do Grand Marais sauna sessions require reservations?",
+            "a": "Sisu + Löyly requires advance reservations. Shared and private sessions are available through its official website."
+        },
+        {
+            "q": "Is the floating sauna at the downtown address?",
+            "a": "No. The downtown sauna is at 110 2nd Ave E. The seasonal floating sauna operates at Skyport Lodge; confirm the booking location before traveling."
+        }
+    ]
+},
+  "durham": {
+    "intro": [
+        "Discover sauna and cold-plunge bathing in Durham, North Carolina. Sauna House Durham occupies a converted building on West Geer Street in the Central Park district, with traditional saunas, cold pools and heated lounge chairs.",
+        "The bathhouse offers public visits, with private room bookings and massage available separately. Review the current booking options for the length of your visit, available times and what is included. Prices and reservation availability can change."
+    ],
+    "faqs": [
+        {
+            "q": "Can I book a sauna visit in Durham without a membership?",
+            "a": "Yes. Sauna House Durham offers individual bathhouse visits as well as memberships."
+        },
+        {
+            "q": "Does Sauna House Durham have cold plunges?",
+            "a": "Yes. The shared bathhouse includes cold pools alongside traditional saunas and heated lounge chairs."
+        }
+    ]
+},
+  "greenville": {
+    "intro": [
+        "Explore sauna bathing in Greenville, South Carolina. Sauna House Greenville is on West Washington Street in a former ice cream building, with Finnish saunas, in-ground cold plunges, a silent salt room and heated lounge seating.",
+        "Public bathhouse visits are available alongside private experiences. Infrared sessions, the Sauna Cabana, group rooms and massage have separate booking options. Use the official location page to compare what is included and confirm current admission prices before visiting."
+    ],
+    "faqs": [
+        {
+            "q": "Does Greenville have Finnish saunas and cold plunges?",
+            "a": "Yes. Sauna House Greenville offers shared Finnish saunas and in-ground cold plunge pools."
+        },
+        {
+            "q": "Are private sauna sessions available in Greenville?",
+            "a": "Sauna House Greenville offers private infrared sessions and private bathhouse options. Check the official booking page for capacity, pricing and availability."
+        }
+    ]
+},
+
   'san-diego': {
     intro: [
       "Explore sauna locations across San Diego and the surrounding county, from Korean spas in Kearny Mesa to private infrared studios, coastal recovery centers and North County wellness venues. Listings cover the city as well as communities including Carlsbad, Encinitas, Oceanside and Chula Vista, so check the address and map before booking.",

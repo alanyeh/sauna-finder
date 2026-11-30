@@ -12,6 +12,10 @@ export const CITY_CONFIG = {
   'park-city': { slug: 'park-city', label: 'PC / SLC', fullName: 'Park City & Salt Lake City', center: { lat: 40.7, lng: -111.68 } },
   austin: { slug: 'austin', label: 'ATX', fullName: 'Austin', center: { lat: 30.2672, lng: -97.7431 } },
   houston: { slug: 'houston', label: 'HOU', fullName: 'Houston', center: { lat: 29.7604, lng: -95.3698 } },
+  'detroit': { slug: 'detroit', label: 'DET', fullName: 'Detroit', center: { lat: 42.365, lng: -83.04 } },
+  'grand-marais': { slug: 'grand-marais', label: 'GM', fullName: 'Grand Marais', center: { lat: 47.75125, lng: -90.33004 } },
+  'durham': { slug: 'durham', label: 'DUR', fullName: 'Durham', center: { lat: 36.00401, lng: -78.89959 } },
+  'greenville': { slug: 'greenville', label: 'GVL', fullName: 'Greenville', center: { lat: 34.85468, lng: -82.40934 } },
   vancouver: { slug: 'vancouver', label: 'VAN', fullName: 'Vancouver', center: { lat: 49.2827, lng: -123.1207 } },
   toronto: { slug: 'toronto', label: 'TOR', fullName: 'Toronto', center: { lat: 43.6532, lng: -79.3832 } },
 };

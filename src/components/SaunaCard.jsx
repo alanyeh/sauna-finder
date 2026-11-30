@@ -43,6 +43,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       )}
 
       <div className="listing-content">
+        <div className="space-y-1.5">
         <div className="flex items-start justify-between gap-3">
         <h2 className="listing-title">
           <Link to={saunaPath(sauna)} onClick={event => event.stopPropagation()}>{sauna.name}</Link>
@@ -83,7 +84,6 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
         {(sauna.types || []).join(', ')}
       </p>
 
-      <AccessDetails sauna={sauna} />
       {/* Rating */}
       <div className="flex items-center gap-4">
         {sauna.rating != null && (
@@ -101,6 +101,10 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
           {sauna.price}
         </div>
       </div>
+
+      </div>
+
+      <AccessDetails sauna={sauna} />
 
       {/* Pricing */}
       <div className="text-sm leading-6">
