@@ -81,6 +81,60 @@
     @apply font-serif text-[22px] leading-tight tracking-tight text-charcoal md:text-[26px];
   }
 
+  .category-section {
+    @apply pt-6 pb-3 md:pt-8 md:pb-4;
+  }
+
+  .category-heading-row {
+    @apply mb-4 flex items-center justify-between gap-4;
+  }
+
+  .drag-scroll {
+    touch-action: auto;
+    overscroll-behavior: auto;
+    cursor: grab;
+    user-select: none;
+  }
+
+  .drag-scroll[data-dragging="true"] {
+    cursor: grabbing;
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+
+  .drag-scroll[data-dragging="true"] * {
+    cursor: grabbing;
+  }
+
+  .category-strip {
+    display: flex;
+    gap: 0.625rem;
+    overflow-x: auto;
+    padding: 0.25rem 0.125rem 0.75rem;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .category-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .category-tile {
+    @apply inline-flex items-center justify-center gap-2 border border-light-border bg-white px-4 py-3 hover:bg-stone-50 hover:border-warm-gray focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue;
+    flex: 0 0 auto;
+    min-height: 3.5rem;
+    border-radius: 9999px;
+    box-shadow: 0 2px 3px rgb(0 0 0 / 5%);
+    scroll-snap-align: start;
+  }
+
+  .category-tile .category-icon {
+    width: 1.75rem;
+    height: 1.75rem;
+    flex-shrink: 0;
+  }
+
   .listing-title {
     @apply text-lg font-normal leading-6 tracking-normal text-charcoal;
   }

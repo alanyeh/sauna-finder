@@ -1,3 +1,4 @@
+import { useDragScroll } from '../hooks/useDragScroll';
 import CategoryIcon from '../components/CategoryIcon';
 import KommaNav from '../components/KommaNav';
 import KommaFooter from '../components/KommaFooter';
@@ -9,7 +10,6 @@ import { useGeolocation } from '../hooks/useGeolocation';
 import HomeSaunaCard from '../components/HomeSaunaCard';
 import CarouselArrowButton from '../components/CarouselArrowButton';
 import SEO from '../components/SEO';
-import { getCategory } from '../hooks/useFilters';
 import { orderHomeCities } from '../lib/homeCityOrder';
 
 const CATEGORIES = [
@@ -24,48 +24,35 @@ const CATEGORIES = [
 
 function CategoryGrid({ lat, lng }) {
   const navigate = useNavigate();
-  const { saunas } = useSaunaData();
-
+  const dragScroll = useDragScroll();
   const closestCitySlug = Number.isFinite(lat) && Number.isFinite(lng) ? findClosestCity(lat, lng) : null;
   const closestCityName = closestCitySlug ? getCityFullName(closestCitySlug) : null;
   const targetCity = closestCitySlug || 'all';
-  const headingText = closestCityName ? `Browse Saunas by Category in ${closestCityName}` : 'Browse Saunas by Category';
-
-  // Calculate counts for each category type (filtered by closest city)
-  const categoryCounts = useMemo(() => {
-    const counts = {};
-    const citySaunas = closestCitySlug
-      ? saunas.filter(s => (s.city_slug || 'nyc') === closestCitySlug)
-      : saunas;
-    CATEGORIES.forEach(({ type }) => {
-      counts[type] = citySaunas.filter(s => s.types?.some(t => getCategory(t) === type)).length;
-    });
-    return counts;
-  }, [saunas, closestCitySlug]);
+  const headingText = closestCityName ? `Saunas in ${closestCityName}` : 'Find your next sauna';
 
   return (
-    <section className="site-content-gutter page-section pt-8 md:pt-10">
-      <div className="relative mb-6 flex flex-col items-center gap-4 md:mb-8 md:min-h-11 md:justify-center md:px-44">
-        <h2 className="section-heading text-center">{headingText}</h2>
-        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0 md:absolute md:right-0 md:top-1/2 md:-translate-y-1/2">
+    <section className="site-content-gutter category-section" aria-labelledby="category-heading">
+      <div className="category-heading-row">
+        <div className="min-w-0">
+          <h2 id="category-heading" className="section-heading">{headingText}</h2>
+          <p className="mt-1 text-sm text-warm-gray">Explore by category</p>
+        </div>
+        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0 whitespace-nowrap">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15" />
           </svg>
           View map
         </Link>
       </div>
-      <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-x-6 lg:gap-x-8">
+      <div {...dragScroll} className="category-strip drag-scroll" role="group" aria-label="Sauna categories">
         {CATEGORIES.map(({ type, label }) => (
           <button
             key={type}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
-            className="flex flex-col items-center justify-center gap-3 px-3 py-4 min-w-[120px] border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00AEEF] focus-visible:ring-offset-2 transition-colors duration-150 group"
+            className="category-tile group"
           >
-            <CategoryIcon type={type} className="text-[#50392B] transition-transform duration-200 ease-out group-hover:scale-125 group-focus-visible:scale-125 motion-reduce:transition-none" />
-            <div className="flex flex-col items-center">
-              <span className="text-sm text-[#50392B] text-center leading-tight tracking-wide">{label}</span>
-              <span className="text-sm text-warm-gray mt-1">{categoryCounts[type]} available</span>
-            </div>
+            <CategoryIcon type={type} className="category-icon text-[#50392B] transition-transform duration-200 ease-out group-hover:scale-110 group-focus-visible:scale-110 motion-reduce:transition-none" />
+            <span className="text-sm text-[#50392B] whitespace-nowrap">{label}</span>
           </button>
         ))}
       </div>
@@ -74,6 +61,7 @@ function CategoryGrid({ lat, lng }) {
 }
 
 function CityCarousel({ saunas, citySlug }) {
+  const dragScroll = useDragScroll();
   const scrollRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
@@ -105,8 +93,9 @@ function CityCarousel({ saunas, citySlug }) {
 
       <div
         ref={scrollRef}
+        {...dragScroll}
         onScroll={updateArrows}
-        className="flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory scrollbar-hide"
+        className="drag-scroll flex gap-4 overflow-x-auto pb-2 snap-x snap-proximity scrollbar-hide"
       >
         {saunas.map(sauna => (
           <HomeSaunaCard key={sauna.id} sauna={sauna} citySlug={citySlug} />

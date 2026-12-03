@@ -9,15 +9,16 @@ export default function HomeSaunaCard({ sauna }) {
     <Link
       to={`/city/${sauna.city_slug}`}
       state={{ selectedSaunaId: sauna.id }}
-      className="flex-shrink-0 w-[72vw] sm:w-[44vw] md:w-[280px] lg:w-[280px] snap-start group hover:no-underline"
+      className="flex-shrink-0 w-[64vw] sm:w-[40vw] md:w-[280px] lg:w-[280px] snap-start group hover:no-underline"
     >
-      <div className="relative w-full aspect-[3/2] rounded-sm overflow-hidden bg-light-border mb-4">
+      <div className="relative w-full aspect-[8/5] md:aspect-[3/2] rounded-sm overflow-hidden bg-light-border mb-3 md:mb-4">
         {primaryPhoto ? (
           <img
             src={primaryPhoto}
             alt={sauna.name}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
             loading="lazy"
+            draggable={false}
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-warm-gray text-sm">
