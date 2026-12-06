@@ -1,7 +1,6 @@
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import KommaNav from '../components/KommaNav';
-import ContactLink from '../components/ContactLink';
-import ShopLink from '../components/ShopLink';
+import KommaFooter from '../components/KommaFooter';
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
@@ -121,14 +120,10 @@ export default function SaunaPage() {
           <section><h2 className="content-heading">Hours</h2>{hours.length ? <ul className="text-sm text-warm-gray leading-6 space-y-1">{hours.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="body-copy text-warm-gray">Check the official website for hours.</p>}</section>
         </aside>
       </div>
-      <footer className="site-footer space-y-6">
+      <nav aria-label="More saunas" className="site-footer">
         <Link to={`/city/${citySlug}`} className="text-base underline">Explore more saunas in {cityName} →</Link>
-        <div>
-          <p className="text-sm text-warm-gray mb-3">Sauna Finder by KOMMA</p>
-          <ShopLink />
-          <ContactLink />
-        </div>
-      </footer>
+      </nav>
     </main>
+    <KommaFooter />
   </div>;
 }
