@@ -64,7 +64,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
         onClick={handleClick}
       >
         <div className={`w-4 h-4 rounded-full border-2 border-white transition-all ${
-          isSelected ? 'bg-accent-blue scale-125' : 'bg-accent-blue hover:scale-110'
+          isSelected ? 'bg-accent-blue scale-150' : 'bg-accent-blue hover:scale-110'
         }`} />
       </AdvancedMarker>
 
@@ -73,6 +73,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
           position={{ lat: sauna.lat, lng: sauna.lng }}
           onCloseClick={() => onClick(null)}
           maxWidth={340}
+          pixelOffset={[0, -36]}
           headerDisabled
         >
           <div className="sauna-map-popup w-[320px] max-w-[calc(100vw-64px)] overflow-hidden font-sans">
