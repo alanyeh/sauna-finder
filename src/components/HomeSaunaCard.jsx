@@ -29,7 +29,7 @@ export default function HomeSaunaCard({ sauna }) {
 
       <div className="space-y-0.5">
         <div className="flex items-start justify-between gap-2">
-          <h3 className="listing-title line-clamp-2">
+          <h3 className="listing-title text-base line-clamp-2">
             {sauna.name}
           </h3>
           {sauna.rating != null && (
