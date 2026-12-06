@@ -43,6 +43,17 @@ export default {
         'success': '#4A7A5A',
         'error': '#00AEEF',
       },
+      textColor: {
+        charcoal: '#0D0900',
+        'charcoal-800': '#0D0900',
+        'charcoal-700': '#0D0900',
+        'warm-gray': '#0D0900',
+        'warm-gray-400': '#0D0900',
+        'accent-blue': '#0D0900',
+        success: '#0D0900',
+        error: '#0D0900',
+        black: '#0D0900',
+      },
       fontFamily: {
         serif: ['Newsreader', 'Georgia', 'serif'],
         sans: ['Inter', 'Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],

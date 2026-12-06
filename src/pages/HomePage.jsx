@@ -27,7 +27,7 @@ function CategoryGrid({ lat, lng, saunas }) {
     <section className="site-content-gutter category-section" aria-labelledby="category-heading">
       <div className="category-heading-row">
         <div className="min-w-0">
-          <h2 id="category-heading" className="section-heading">{headingText}</h2>
+          <h2 id="category-heading" className="section-heading text-[30px] md:text-[36px]">{headingText}</h2>
         </div>
         <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button category-map-button shrink-0 whitespace-nowrap">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
@@ -44,8 +44,8 @@ function CategoryGrid({ lat, lng, saunas }) {
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
             className="category-tile group"
           >
-            <CategoryIcon type={type} className="category-icon text-[#50392B] transition-transform duration-200 ease-out group-hover:scale-110 group-focus-visible:scale-110 motion-reduce:transition-none" />
-            <span className="text-sm text-[#50392B] whitespace-nowrap">{type}</span>
+            <CategoryIcon type={type} className="category-icon text-charcoal transition-transform duration-200 ease-out group-hover:scale-110 group-focus-visible:scale-110 motion-reduce:transition-none" />
+            <span className="text-sm text-charcoal whitespace-nowrap">{type}</span>
           </button>
         ))}
       </div>

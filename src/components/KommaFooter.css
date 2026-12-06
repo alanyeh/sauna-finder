@@ -1,4 +1,4 @@
-.km-footer{background:#fff;padding:34px 3% 25px;border-top:1px solid #4c372b25;color:#000;display:flex;align-items:center;justify-content:space-between;gap:28px;font:400 15px/1.5 Newsreader,Georgia,serif;margin-top:32px}
+.km-footer{background:#fff;padding:34px 3% 25px;border-top:1px solid #4c372b25;color:#0d0900;display:flex;align-items:center;justify-content:space-between;gap:28px;font:400 15px/1.5 Newsreader,Georgia,serif;margin-top:32px}
 .km-footer-logo{display:block;width:115px;flex-shrink:0}
 .km-footer-logo img{display:block;width:100%;height:auto}
 .km-footer-bottom{display:flex;align-items:center;justify-content:flex-end;gap:22px;font-size:13px;flex-wrap:wrap;margin-left:auto}
