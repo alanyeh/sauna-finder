@@ -200,27 +200,6 @@
     @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-sm border px-3 py-2 text-xs;
   }
 
-  /* InfoWindow overrides — edge-to-edge content, hide default close button */
-  .gm-style .gm-style-iw-c {
-    padding: 0 !important;
-    border-radius: theme('borderRadius.sm') !important;
-    overflow: hidden !important;
-  }
-  .gm-style .gm-style-iw-d {
-    overflow: auto !important;
-    padding: 0 !important;
-    max-height: none !important;
-  }
-  .gm-style .gm-style-iw-chr {
-    display: none !important;
-  }
-  .gm-style .gm-style-iw-tc {
-    display: none !important;
-  }
-  .gm-style-iw button.gm-ui-hover-effect {
-    display: none !important;
-  }
-
   /* Custom scrollbar */
   .custom-scrollbar::-webkit-scrollbar {
     @apply w-1.5;
@@ -336,4 +315,38 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Google Maps creates these classes at runtime; keep them outside Tailwind layers. */
+/* InfoWindow overrides — edge-to-edge content, hide default close button */
+.gm-style .gm-style-iw-c {
+  padding: 0 !important;
+  border-radius: theme('borderRadius.sm') !important;
+  overflow: hidden !important;
+}
+.gm-style .gm-style-iw-d {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  padding: 0 !important;
+  max-height: none !important;
+}
+.gm-style .gm-style-iw-d > div {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.gm-style .sauna-map-popup {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+.gm-style .gm-style-iw-chr {
+  display: none !important;
+}
+.gm-style .gm-style-iw-tc {
+  display: none !important;
+}
+.gm-style-iw button.gm-ui-hover-effect {
+  display: none !important;
 }

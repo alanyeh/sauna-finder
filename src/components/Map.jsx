@@ -94,7 +94,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
             {!sauna.photos?.length && !sauna.photo_url && <button onClick={() => onClick(null)} aria-label="Close" className="float-right m-2 w-7 h-7">✕</button>}
             <div className="p-3 font-sans">
               <div className="flex items-start justify-between gap-3 mb-1">
-                <Link to={saunaPath(sauna)} className="text-base font-medium text-charcoal leading-snug hover:underline">{sauna.name}</Link>
+                <Link to={saunaPath(sauna)} className="min-w-0 text-base font-medium text-charcoal leading-snug hover:underline">{sauna.name}</Link>
                 {sauna.rating != null && <span className="shrink-0 text-[13px] whitespace-nowrap"><span className="text-accent-blue">★</span> {sauna.rating}{reviewCount != null && <span className="text-warm-gray"> ({reviewCount.toLocaleString()})</span>}</span>}
               </div>
               {sauna.types?.length > 0 && <p className="text-sm text-warm-gray mb-2">{sauna.types.join(', ')}</p>}
