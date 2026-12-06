@@ -1,3 +1,4 @@
+import { normalizeSaunaCity } from '../lib/cities';
 import { createContext, useContext, useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { supabase } from '../supabase';
 import { useAuth } from './AuthContext';
@@ -11,6 +12,7 @@ const SaunaDataContext = createContext(null);
 
 function transform(rows) {
   return (rows || [])
+    .map(normalizeSaunaCity)
     .map(applyVenueAccess)
     .filter(isDiscoverableSauna)
     .map(sauna => ({

@@ -1,4 +1,4 @@
-import { CITY_CONFIG } from './cities.js';
+import { CITY_CONFIG, canonicalCitySlug } from './cities.js';
 
 export const CATEGORY_ALIASES = {
   'Modern Bathhouse': 'Bathhouse', 'Traditional Bathhouse': 'Bathhouse',
@@ -60,10 +60,15 @@ export function distanceKm(a, b) {
   return 6371 * 2 * Math.asin(Math.sqrt(Math.min(1,x)));
 }
 export function locationIssue(sauna, maxKm = 150) {
-  const city = CITY_CONFIG[sauna.city_slug];
+  const city = CITY_CONFIG[canonicalCitySlug(sauna.city_slug)];
   if (!city || sauna.city_slug === 'all') return 'Unsupported city';
   const distance = distanceKm(sauna, city.center);
   if (!Number.isFinite(distance)) return 'Missing or invalid coordinates';
+  if (city.bounds) {
+    const { south, north, west, east } = city.bounds;
+    const insideLongitude = west > east ? sauna.lng >= west || sauna.lng <= east : sauna.lng >= west && sauna.lng <= east;
+    return sauna.lat >= south && sauna.lat <= north && insideLongitude ? null : `Outside ${city.fullName}`;
+  }
   return distance > maxKm ? `${Math.round(distance)} km from ${city.fullName}; outside the ${maxKm} km metro limit` : null;
 }
 export function publicationIssue(sauna) {

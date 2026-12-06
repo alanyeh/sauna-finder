@@ -19,7 +19,7 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
   useEffect(() => {
     if (!map) return;
     map.panTo(cityCenter);
-    map.setZoom(citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12);
+    map.setZoom(CITY_CONFIG[citySlug]?.zoom ?? (citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12));
   }, [cityCenter, citySlug, map]);
 
   useEffect(() => {
@@ -132,7 +132,7 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
 
 export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
   const center = CITY_CENTERS[citySlug] || CITY_CENTERS.nyc;
-  const [defaultZoom] = useState(citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12);
+  const [defaultZoom] = useState(CITY_CONFIG[citySlug]?.zoom ?? (citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12));
 
   const cityCounts = useMemo(() => {
     if (citySlug !== 'all') return null;

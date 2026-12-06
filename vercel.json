@@ -31,6 +31,46 @@
       "source": "/city/slc/sauna/:slug",
       "destination": "/city/park-city/sauna/:slug",
       "permanent": true
+    },
+    {
+      "source": "/city/anchorage",
+      "destination": "/city/alaska",
+      "permanent": true
+    },
+    {
+      "source": "/city/anchorage/sauna/:slug",
+      "destination": "/city/alaska/sauna/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/city/homer",
+      "destination": "/city/alaska",
+      "permanent": true
+    },
+    {
+      "source": "/city/homer/sauna/:slug",
+      "destination": "/city/alaska/sauna/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/city/fairbanks",
+      "destination": "/city/alaska",
+      "permanent": true
+    },
+    {
+      "source": "/city/fairbanks/sauna/:slug",
+      "destination": "/city/alaska/sauna/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/city/girdwood",
+      "destination": "/city/alaska",
+      "permanent": true
+    },
+    {
+      "source": "/city/girdwood/sauna/:slug",
+      "destination": "/city/alaska/sauna/:slug",
+      "permanent": true
     }
   ],
   "rewrites": [

@@ -1,3 +1,4 @@
+import { normalizeSaunaCity } from '../src/lib/cities.js';
 // Build-time sauna data snapshot.
 //
 // Runs before `vite build` (via prebuild npm script). Fetches all saunas from
@@ -87,7 +88,7 @@ if (errors.length > 0) {
 // Strip fields the UI never reads so they don't ride in the client bundle.
 // (The live client refetch still returns full rows, so admin editing keeps
 // access to every column.)
-const slimmed = saunas.filter(isPublicSauna).map(({ created_at, updated_at, review_notes, ...rest }) => rest)
+const slimmed = saunas.filter(isPublicSauna).map(({ created_at, updated_at, review_notes, ...rest }) => normalizeSaunaCity(rest))
 
 const outPath = resolve(__dirname, '..', 'src', 'data', 'saunas-prebuilt.json')
 await mkdir(dirname(outPath), { recursive: true })

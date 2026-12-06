@@ -1,10 +1,17 @@
+export const ALASKA_CITY_SLUGS = ['anchorage', 'homer', 'fairbanks', 'girdwood'];
+
+export function canonicalCitySlug(slug) {
+  return ALASKA_CITY_SLUGS.includes(slug) ? 'alaska' : slug;
+}
+
+export function normalizeSaunaCity(sauna) {
+  return { ...sauna, city_slug: canonicalCitySlug(sauna.city_slug) };
+}
+
 export const CITY_CONFIG = {
-  'anchorage': { slug: 'anchorage', label: 'Anchorage', fullName: 'Anchorage', country: 'US', currency: 'USD', center: { lat: 61.18, lng: -149.78 } },
-  'homer': { slug: 'homer', label: 'Homer', fullName: 'Homer', country: 'US', currency: 'USD', center: { lat: 59.635, lng: -151.521 } },
-  'fairbanks': { slug: 'fairbanks', label: 'Fairbanks', fullName: 'Fairbanks', country: 'US', currency: 'USD', center: { lat: 64.845, lng: -147.695 } },
+  alaska: { slug: 'alaska', label: 'Alaska', fullName: 'Alaska', country: 'US', currency: 'USD', center: { lat: 62.2, lng: -149.3 }, zoom: 6, bounds: { south: 51, north: 72, west: 172, east: -129 } },
 
   'santa-fe': { slug: 'santa-fe', label: 'Santa Fe', fullName: 'Santa Fe', country: 'US', currency: 'USD', center: { lat: 35.718, lng: -105.89 } },
-  'girdwood': { slug: 'girdwood', label: 'Girdwood', fullName: 'Girdwood', country: 'US', currency: 'USD', center: { lat: 60.971, lng: -149.096 } },
   'montreal': { slug: 'montreal', label: 'Montréal', fullName: 'Montréal', country: 'CA', currency: 'CAD', center: { lat: 45.5, lng: -73.55 } },
   'chelsea': { slug: 'chelsea', label: 'Chelsea', fullName: 'Chelsea', country: 'CA', currency: 'CAD', center: { lat: 45.505, lng: -75.803 } },
   'whistler': { slug: 'whistler', label: 'Whistler', fullName: 'Whistler', country: 'CA', currency: 'CAD', center: { lat: 50.137, lng: -122.948 } },
