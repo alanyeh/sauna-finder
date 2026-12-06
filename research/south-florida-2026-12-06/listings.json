@@ -1,0 +1,426 @@
+[
+  {
+    "name": "The Space Fort Lauderdale",
+    "city_slug": "miami",
+    "website_url": "https://thespaceftl.com/",
+    "address": "1271 NE 9th Ave, Fort Lauderdale, FL 33304, USA",
+    "neighborhood": "Fort Lauderdale",
+    "lat": 26.141860599999998,
+    "lng": -80.1351779,
+    "place_id": "ChIJA7qg56YB2YgRZpLzMWQWxfM",
+    "rating": 5,
+    "rating_count": 291,
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Choose between two saunas set to 176°F and 198°F, then cool off in a cold plunge.",
+    "access_policy": "public",
+    "access_notes": "Single session $40 for sauna and plunge or $49 with red light therapy.",
+    "access_source_url": "https://thespaceftl.com/",
+    "sauna_source_url": "https://thespaceftl.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 40,
+        "currency": "USD",
+        "description": "Sauna and cold plunge session"
+      },
+      {
+        "price": 49,
+        "currency": "USD",
+        "description": "Sauna, cold plunge and red light session"
+      }
+    ]
+  },
+  {
+    "name": "Thermae at ThePEMS Collaborative",
+    "city_slug": "miami",
+    "website_url": "https://www.thepemscollaborative.com/sauna",
+    "address": "112 Rose Dr, Fort Lauderdale, FL 33316, USA",
+    "neighborhood": "Fort Lauderdale",
+    "lat": 26.1081397,
+    "lng": -80.14192950000002,
+    "place_id": "ChIJXQmKIVoA2YgRDklbHEWNxs0",
+    "rating": 4.7,
+    "rating_count": 194,
+    "types": [
+      "Outdoor Sauna",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "An outdoor Finnish barrel sauna and infrared saunas share a garden retreat with an optional cold plunge.",
+    "access_policy": "day_pass",
+    "access_notes": "Morning or afternoon pass $45, or $65 including the plunge. Also known as Thermae Retreat.",
+    "access_source_url": "https://www.thepemscollaborative.com/sauna",
+    "sauna_source_url": "https://www.thepemscollaborative.com/sauna",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 45,
+        "currency": "USD",
+        "description": "Morning or afternoon sauna pass, from; plunge access costs extra"
+      }
+    ]
+  },
+  {
+    "name": "Mokara Spa at Omni Fort Lauderdale",
+    "city_slug": "miami",
+    "website_url": "https://www.omnihotels.com/hotels/fort-lauderdale/spa/details",
+    "address": "1850 SE 17th St, Fort Lauderdale, FL 33316, USA",
+    "neighborhood": "Fort Lauderdale",
+    "lat": 26.0999642,
+    "lng": -80.12258,
+    "place_id": "ChIJycVlBwkB2YgRpK13tAvojFM",
+    "rating": 4.6,
+    "rating_count": 39,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "pool"
+    ],
+    "description": "The Ritual Pavilion pairs a dry sauna with a hammam steam room and heated loungers.",
+    "access_policy": "day_pass",
+    "access_notes": "Spa day pass available. The resort lists a plunge pool without specifying its temperature.",
+    "access_source_url": "https://www.omnihotels.com/hotels/fort-lauderdale/spa/details",
+    "sauna_source_url": "https://www.omnihotels.com/hotels/fort-lauderdale/spa/details",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  },
+  {
+    "name": "EVARA Beach Spa at Auberge Beach Residences",
+    "city_slug": "miami",
+    "website_url": "https://evarabeachspa.com/",
+    "address": "2200 N Ocean Blvd, Fort Lauderdale, FL 33305, USA",
+    "neighborhood": "Fort Lauderdale",
+    "lat": 26.1567913,
+    "lng": -80.10074999999999,
+    "place_id": "ChIJ4yTmRLcB2YgRnfGPL7mUFGA",
+    "rating": 4.4,
+    "rating_count": 336,
+    "types": [
+      "Hotel Spa",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "cold_plunge",
+      "steam_room"
+    ],
+    "description": "A beachfront spa with infrared saunas, steam rooms, a salt cave and cold plunges.",
+    "access_policy": "day_pass",
+    "access_notes": "Choose the Vitality Spa & Beach Pass. Rates vary.",
+    "access_source_url": "https://www.resortpass.com/hotels/evara-beach-spa-at-auberge-beach-residences",
+    "sauna_source_url": "https://www.resortpass.com/hotels/evara-beach-spa-at-auberge-beach-residences",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  },
+  {
+    "name": "The Spa at Fort Lauderdale Marriott Harbor Beach",
+    "city_slug": "miami",
+    "website_url": "https://www.resortpass.com/hotels/fort-lauderdale-marriott-harbor-beach-resort-spa",
+    "address": "3030 Holiday Dr, Fort Lauderdale, FL 33316, USA",
+    "neighborhood": "Fort Lauderdale",
+    "lat": 26.106533300000002,
+    "lng": -80.1058445,
+    "place_id": "ChIJNVTilyMA2YgRC8TyTWg4yLM",
+    "rating": 4.6,
+    "rating_count": 136,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "pool"
+    ],
+    "description": "The oceanfront resort spa has a sauna and a steam room.",
+    "access_policy": "treatment",
+    "access_notes": "Choose a treatment package explicitly including spa access. Rates vary.",
+    "access_source_url": "https://www.resortpass.com/hotels/fort-lauderdale-marriott-harbor-beach-resort-spa",
+    "sauna_source_url": "https://www.resortpass.com/hotels/fort-lauderdale-marriott-harbor-beach-resort-spa",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  },
+  {
+    "name": "SILA Miami",
+    "city_slug": "miami",
+    "website_url": "https://silamiami.com/",
+    "address": "5030 NE 2nd Ave Unit 405, Miami, FL 33137, USA",
+    "neighborhood": "Miami",
+    "lat": 25.821769399999997,
+    "lng": -80.1919418,
+    "place_id": "ChIJJeQrnoSx2YgRbJn-rf8hsxM",
+    "rating": 5,
+    "rating_count": 125,
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "An open-air wellness space in Upper Buena Vista with a Nomad sauna, cold plunges and movement classes.",
+    "access_policy": "day_pass",
+    "access_notes": "The $99 day pass includes unlimited sauna and plunge access and one class.",
+    "access_source_url": "https://silamiami.com/",
+    "sauna_source_url": "https://silamiami.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 99,
+        "currency": "USD",
+        "description": "Day pass with unlimited contrast therapy, one class and one longevity modality"
+      }
+    ]
+  },
+  {
+    "name": "Pause Studio Brickell",
+    "city_slug": "miami",
+    "website_url": "https://pausestudio.com/locations/brickell",
+    "address": "25 SW 9th St, Floor M, Miami, FL 33130, USA",
+    "neighborhood": "Miami",
+    "lat": 25.765717199999997,
+    "lng": -80.1936553,
+    "place_id": "ChIJyS6BCjO32YgRra0MPk0ptMY",
+    "rating": 4.9,
+    "rating_count": 138,
+    "types": [
+      "Spa & Wellness",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "cold_plunge"
+    ],
+    "description": "A Brickell studio offering infrared sauna sessions and a combined sauna and cold plunge session.",
+    "access_policy": "public",
+    "access_notes": "Book contrast therapy for both. Check the booking page for single-session rates.",
+    "access_source_url": "https://pausestudio.com/locations/brickell",
+    "sauna_source_url": "https://pausestudio.com/locations/brickell",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  },
+  {
+    "name": "Russian & Turkish Baths Miami Beach",
+    "city_slug": "miami",
+    "website_url": "https://www.russianandturkishbaths.com/home",
+    "address": "5445 Collins Ave, Lower Lobby, Miami Beach, FL 33140, USA",
+    "neighborhood": "Miami Beach",
+    "lat": 25.834374099999998,
+    "lng": -80.1202116,
+    "place_id": "ChIJfXYWaeOz2YgR5MEgVXkptg0",
+    "rating": 4.5,
+    "rating_count": 216,
+    "types": [
+      "Russian Banya"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "steam_room"
+    ],
+    "description": "A traditional bathhouse in the lower lobby of Castle Beach Club with hot saunas and an ice-cold plunge.",
+    "access_policy": "day_pass",
+    "access_notes": "Single admission card $65. Check the Miami schedule.",
+    "access_source_url": "https://www.russianandturkishbaths.com/store/p/1-admission-card",
+    "sauna_source_url": "https://www.russianandturkishbaths.com/store/p/1-admission-card",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 65,
+        "currency": "USD",
+        "description": "Single admission card"
+      }
+    ]
+  },
+  {
+    "name": "Carillon Miami Wellness Resort",
+    "city_slug": "miami",
+    "website_url": "https://www.carillonhotel.com/en/experiences/day-passes/",
+    "address": "6801 Collins Ave, Miami Beach, FL 33141, USA",
+    "neighborhood": "Miami Beach",
+    "lat": 25.8529812,
+    "lng": -80.1201794,
+    "place_id": "ChIJC5by7d2y2YgRUTaS1avvVmU",
+    "rating": 4.2,
+    "rating_count": 938,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "pool"
+    ],
+    "description": "The thermal circuit includes a Finnish sauna, steam room, laconium and cooling storm showers.",
+    "access_policy": "day_pass",
+    "access_notes": "Day passes for ages 18+ start at $179 Mon–Thu or $199 Fri–Sun, subject to availability.",
+    "access_source_url": "https://www.carillonhotel.com/en/experiences/day-passes/",
+    "sauna_source_url": "https://www.carillonhotel.com/en/wellness/thermal-therapy/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 179,
+        "currency": "USD",
+        "description": "Day pass, Monday–Thursday, from"
+      },
+      {
+        "price": 199,
+        "currency": "USD",
+        "description": "Day pass, Friday–Sunday, from"
+      }
+    ]
+  },
+  {
+    "name": "The Standard Spa, Miami Beach",
+    "city_slug": "miami",
+    "website_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+    "address": "40 Island Ave, Miami Beach, FL 33139, USA",
+    "neighborhood": "Miami Beach",
+    "lat": 25.79175,
+    "lng": -80.149086,
+    "place_id": "ChIJi3iJenu02YgRFrHZlqynfjg",
+    "rating": 4.5,
+    "rating_count": 2689,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "steam_room",
+      "pool"
+    ],
+    "description": "A hemlock sauna, Turkish-style hammam, steam room and Arctic plunge on Belle Isle.",
+    "access_policy": "day_pass",
+    "access_notes": "Day pass available Monday–Thursday, 9am–6pm, including the sauna and hydrotherapy facilities. Ages 18+. Book through the official spa page.",
+    "access_source_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+    "sauna_source_url": "https://www.standardhotels.com/miami/properties/miami-beach",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  },
+  {
+    "name": "Hürrem Hammam Wellness & Spa",
+    "city_slug": "miami",
+    "website_url": "https://hurremhammams.com/day-passes/",
+    "address": "14652 Biscayne Blvd, North Miami, Miami, FL 33181, USA",
+    "neighborhood": "North Miami",
+    "lat": 25.9111339,
+    "lng": -80.157733,
+    "place_id": "ChIJM6d-F5Gt2YgR4xiZtJnzG68",
+    "rating": 4.6,
+    "rating_count": 714,
+    "types": [
+      "Bathhouse"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "pool"
+    ],
+    "description": "Turkish bathhouse in North Miami with rustic and herbal saunas, a hammam, steam room, hydromassage pool and cold bucket showers. Check official day-pass durations before booking.",
+    "access_policy": "day_pass",
+    "access_notes": "Full day $85 Mon–Thu or $125 Fri. Weekends and holidays $125 for four hours. Call to book Fri–Sun and holidays.",
+    "access_source_url": "https://hurremhammams.com/day-passes/",
+    "sauna_source_url": "https://hurremhammams.com/day-passes/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 85,
+        "currency": "USD",
+        "description": "Full day Monday–Thursday"
+      },
+      {
+        "price": 125,
+        "currency": "USD",
+        "description": "Full day Friday; four hours weekends and holidays"
+      }
+    ]
+  },
+  {
+    "name": "Pause Studio Coral Gables",
+    "city_slug": "miami",
+    "website_url": "https://pausestudio.com/locations/coral-gables",
+    "address": "111 Palermo Ave #214, Coral Gables, FL 33134, USA",
+    "neighborhood": "Coral Gables",
+    "lat": 25.745869499999998,
+    "lng": -80.2571171,
+    "place_id": "ChIJyZ8gTb632YgRRnEvPk4_gtM",
+    "rating": 5,
+    "rating_count": 223,
+    "types": [
+      "Spa & Wellness",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "cold_plunge"
+    ],
+    "description": "The Coral Gables studio offers infrared heat and a cold plunge in a combined session.",
+    "access_policy": "public",
+    "access_notes": "Book contrast therapy for both. Check the booking page for single-session rates.",
+    "access_source_url": "https://pausestudio.com/locations/coral-gables",
+    "sauna_source_url": "https://pausestudio.com/locations/coral-gables",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z",
+    "listing_status": "active",
+    "photos": [],
+    "price": null,
+    "pricing_options": []
+  }
+]

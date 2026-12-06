@@ -7,7 +7,8 @@
     "dev": "vite",
     "prebuild": "node scripts/prefetch-saunas.js",
     "build": "vite build",
-    "postbuild": "node scripts/prerender.js",
+    "postbuild": "node scripts/prerender.js && node scripts/audit-seo.mjs --local",
+    "audit:seo": "node scripts/audit-seo.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "outreach:chatgpt": "node scripts/export-chatgpt-outreach.js"

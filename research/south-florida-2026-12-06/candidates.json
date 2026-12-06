@@ -1,0 +1,223 @@
+[
+  {
+    "name": "The Space Fort Lauderdale",
+    "area": "Fort Lauderdale",
+    "street": "1271 NE 9th Ave",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33304",
+    "style": "Sauna studio",
+    "description": "Choose between two saunas set to 176\u00b0F and 198\u00b0F, then cool off in a cold plunge.",
+    "access": "Single session $40 for sauna and plunge or $49 with red light therapy.",
+    "cold_plunge": true,
+    "sources": [
+      "https://thespaceftl.com/",
+      "https://thespaceftl.com/contact-us/",
+      "https://thespaceftl.com/hours-and-pricing/"
+    ]
+  },
+  {
+    "name": "Thermae at ThePEMS Collaborative",
+    "area": "Fort Lauderdale",
+    "street": "112 Rose Dr",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33316",
+    "style": "Finnish and infrared",
+    "description": "An outdoor Finnish barrel sauna and infrared saunas share a garden retreat with an optional cold plunge.",
+    "access": "Morning or afternoon pass $45, or $65 including the plunge. Also known as Thermae Retreat.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.thepemscollaborative.com/sauna",
+      "https://www.thepemscollaborative.com/"
+    ]
+  },
+  {
+    "name": "CALMA",
+    "area": "Fort Lauderdale",
+    "street": "710 NW 5th Ave, Suite 1091",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": null,
+    "style": "Infrared",
+    "description": "An infrared sauna and cold plunge sit alongside a coworking lounge in the Thrive Art District.",
+    "access": "Regular day pass $59.",
+    "cold_plunge": true,
+    "sources": [
+      "https://calma.club/day-visit",
+      "https://calma.club/contact"
+    ]
+  },
+  {
+    "name": "Mokara Spa at Omni Fort Lauderdale",
+    "area": "Fort Lauderdale",
+    "street": "1850 SE 17th St",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33316",
+    "style": "Hotel spa \u00b7 dry sauna",
+    "description": "The Ritual Pavilion pairs a dry sauna with a hammam steam room and heated loungers.",
+    "access": "Spa day pass available. The resort lists a plunge pool without specifying its temperature.",
+    "cold_plunge": null,
+    "sources": [
+      "https://www.omnihotels.com/hotels/fort-lauderdale/spa/details"
+    ]
+  },
+  {
+    "name": "EVARA Beach Spa at Auberge Beach Residences",
+    "area": "Fort Lauderdale",
+    "street": "2200 N Ocean Blvd",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33305",
+    "style": "Resort spa \u00b7 infrared",
+    "description": "A beachfront spa with infrared saunas, steam rooms, a salt cave and cold plunges.",
+    "access": "Choose the Vitality Spa & Beach Pass. Rates vary.",
+    "cold_plunge": true,
+    "sources": [
+      "https://evarabeachspa.com/",
+      "https://www.resortpass.com/hotels/evara-beach-spa-at-auberge-beach-residences"
+    ]
+  },
+  {
+    "name": "The Spa at Fort Lauderdale Marriott Harbor Beach",
+    "area": "Fort Lauderdale",
+    "street": "3030 Holiday Dr",
+    "locality": "Fort Lauderdale",
+    "state": "FL",
+    "zip": "33316",
+    "style": "Hotel spa",
+    "description": "The oceanfront resort spa has a sauna and a steam room.",
+    "access": "Choose a treatment package explicitly including spa access. Rates vary.",
+    "cold_plunge": null,
+    "sources": [
+      "https://www.resortpass.com/hotels/fort-lauderdale-marriott-harbor-beach-resort-spa"
+    ]
+  },
+  {
+    "name": "Federal Spa",
+    "area": "Fort Lauderdale",
+    "street": "1203 N Federal Hwy",
+    "locality": "Hollywood",
+    "state": "FL",
+    "zip": null,
+    "style": "Russian banya and Finnish sauna",
+    "description": "A traditional banya, Finnish sauna, steam room and cold plunge in Hollywood.",
+    "access": "Unlimited visit $80 Mon\u2013Thu or $100 Fri\u2013Sun.",
+    "cold_plunge": true,
+    "sources": [
+      "https://federalspa.com/"
+    ]
+  },
+  {
+    "name": "SILA Miami",
+    "area": "Miami",
+    "street": "5030 NE 2nd Ave, Unit 405",
+    "locality": "Miami",
+    "state": "FL",
+    "zip": "33137",
+    "style": "Outdoor sauna",
+    "description": "An open-air wellness space in Upper Buena Vista with a Nomad sauna, cold plunges and movement classes.",
+    "access": "The $99 day pass includes unlimited sauna and plunge access and one class.",
+    "cold_plunge": true,
+    "sources": [
+      "https://silamiami.com/"
+    ]
+  },
+  {
+    "name": "Pause Studio Brickell",
+    "area": "Miami",
+    "street": "25 SW 9th St, Floor M",
+    "locality": "Miami",
+    "state": "FL",
+    "zip": "33130",
+    "style": "Infrared",
+    "description": "A Brickell studio offering infrared sauna sessions and a combined sauna and cold plunge session.",
+    "access": "Book contrast therapy for both. Check the booking page for single-session rates.",
+    "cold_plunge": true,
+    "sources": [
+      "https://pausestudio.com/locations/brickell"
+    ]
+  },
+  {
+    "name": "Russian & Turkish Baths Miami Beach",
+    "area": "Miami",
+    "street": "5445 Collins Ave, Lower Lobby",
+    "locality": "Miami Beach",
+    "state": "FL",
+    "zip": "33140",
+    "style": "Russian banya",
+    "description": "A traditional bathhouse in the lower lobby of Castle Beach Club with hot saunas and an ice-cold plunge.",
+    "access": "Single admission card $65. Check the Miami schedule.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.russianandturkishbaths.com/home",
+      "https://www.russianandturkishbaths.com/hours",
+      "https://www.russianandturkishbaths.com/store/p/1-admission-card"
+    ]
+  },
+  {
+    "name": "Carillon Miami Wellness Resort",
+    "area": "Miami",
+    "street": "6801 Collins Ave",
+    "locality": "Miami Beach",
+    "state": "FL",
+    "zip": "33141",
+    "style": "Hotel spa \u00b7 Finnish sauna",
+    "description": "The thermal circuit includes a Finnish sauna, steam room, laconium and cooling storm showers.",
+    "access": "Day passes for ages 18+ start at $179 Mon\u2013Thu or $199 Fri\u2013Sun, subject to availability.",
+    "cold_plunge": null,
+    "sources": [
+      "https://www.carillonhotel.com/en/experiences/day-passes/",
+      "https://www.carillonhotel.com/en/wellness/thermal-therapy/"
+    ]
+  },
+  {
+    "name": "The Standard Spa, Miami Beach",
+    "area": "Miami",
+    "street": "40 Island Ave",
+    "locality": "Miami Beach",
+    "state": "FL",
+    "zip": "33139",
+    "style": "Hotel spa \u00b7 dry sauna",
+    "description": "A hemlock sauna, Turkish-style hammam, steam room and Arctic plunge on Belle Isle.",
+    "access": "Ages 18+. Included for hotel guests. Confirm qualifying spa services and minimum spend for outside visitors.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.standardhotels.com/miami/properties/miami-beach"
+    ]
+  },
+  {
+    "name": "H\u00fcrrem Hammam Wellness & Spa",
+    "area": "Miami",
+    "street": "14652 Biscayne Blvd",
+    "locality": "North Miami",
+    "state": "FL",
+    "zip": "33181",
+    "style": "Turkish hammam and sauna",
+    "description": "A Turkish bathhouse with rustic and herbal saunas and cold plunges.",
+    "access": "Full day $85 Mon\u2013Thu or $125 Fri. Weekends and holidays $125 for four hours. Call to book Fri\u2013Sun and holidays.",
+    "cold_plunge": true,
+    "sources": [
+      "https://hurremhammams.com/day-passes/",
+      "https://hurremhammams.com/contact-us/",
+      "https://hurremhammams.com/",
+      "https://hurremhammams.com/faqs/"
+    ]
+  },
+  {
+    "name": "Pause Studio Coral Gables",
+    "area": "Miami",
+    "street": "111 Palermo Ave, Suite 214",
+    "locality": "Coral Gables",
+    "state": "FL",
+    "zip": "33134",
+    "style": "Infrared",
+    "description": "The Coral Gables studio offers infrared heat and a cold plunge in a combined session.",
+    "access": "Book contrast therapy for both. Check the booking page for single-session rates.",
+    "cold_plunge": true,
+    "sources": [
+      "https://pausestudio.com/locations/coral-gables"
+    ]
+  }
+]

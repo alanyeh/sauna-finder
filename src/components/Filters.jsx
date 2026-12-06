@@ -1,7 +1,10 @@
 import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
+import { amenityDescriptions } from '../lib/amenities';
 
 const amenities = [
+  { value: 'dry_sauna', label: 'Dry Sauna' },
+  { value: 'infrared_sauna', label: 'Infrared' },
   { value: 'cold_plunge', label: 'Cold Plunge' },
   { value: 'steam_room', label: 'Steam' },
   { value: 'pool', label: 'Pool' },
@@ -206,7 +209,7 @@ export default function Filters({
                   onClick={() => handleToggleTempType(type)}
                   className={`filter-chip ${
                     tempTypes.includes(type)
-                      ? 'bg-charcoal text-white border-charcoal'
+                      ? 'bg-warm-gray text-white border-warm-gray'
                       : 'bg-white text-charcoal border-light-border hover:bg-hover-bg hover:border-charcoal'
                   }`}
                 >
@@ -226,18 +229,19 @@ export default function Filters({
             {amenities.map(amenity => (
               <button
                 key={amenity.value}
+                title={amenityDescriptions[amenity.value]}
                 aria-pressed={tempAmenities.includes(amenity.value)}
                 onClick={() => handleToggleTempAmenity(amenity.value)}
                 className={`filter-chip justify-start ${
                   tempAmenities.includes(amenity.value)
-                    ? 'bg-charcoal text-white border-charcoal'
+                    ? 'bg-warm-gray text-white border-warm-gray'
                     : 'bg-white text-charcoal border-light-border hover:bg-hover-bg hover:border-charcoal'
                 }`}
               >
                 <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center border border-current rounded-sm text-[10px]">
                   {tempAmenities.includes(amenity.value) ? '✓' : ''}
                 </span>
-                <span>{amenity.label}</span>
+                <span>{amenity.label}{amenity.value === 'cold_plunge' && <span className="block text-xs font-normal">Cold-water immersion</span>}{amenity.value === 'pool' && <span className="block text-xs font-normal">Swimming or bathing</span>}</span>
               </button>
             ))}
           </div>

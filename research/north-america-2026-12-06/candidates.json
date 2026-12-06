@@ -1,0 +1,166 @@
+[
+  {
+    "name": "Grotto Baths",
+    "street": "325 NW 28th St",
+    "locality": "Miami",
+    "region": "FL",
+    "country": "US",
+    "style": "Modern bathhouse",
+    "description": "A Wynwood bathhouse with a ceremonial sauna, infrared sauna and cold plunge.",
+    "access": "Book a day pass. Check the date calendar and avoid publishing introductory promotions.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.grottobaths.com/"
+    ]
+  },
+  {
+    "name": "Tierra Santa Healing House at Faena Miami Beach",
+    "street": "3201 Collins Ave, 3rd floor",
+    "locality": "Miami Beach",
+    "region": "FL",
+    "country": "US",
+    "style": "Hotel spa",
+    "description": "The Thermal Sanctuary includes a Scandinavian sauna, hammam and ice parlor.",
+    "access": "Arrive up to one hour before a scheduled spa treatment. Standalone admission unconfirmed.",
+    "cold_plunge": null,
+    "sources": [
+      "https://www.faena.com/miami-beach/wellness/tierra-santa-healing-house/the-thermal-sanctuary"
+    ]
+  },
+  {
+    "name": "Acqualina Spa",
+    "street": "17875 Collins Ave",
+    "locality": "Sunny Isles Beach",
+    "region": "FL",
+    "country": "US",
+    "style": "Hotel spa",
+    "description": "Himalayan salt sauna, crystal steam room and cold plunge.",
+    "access": "Outside guests welcome by reservation. Check eligible services.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.acqualinaresort.com/spa-wellness/"
+    ]
+  },
+  {
+    "name": "The Ritz-Carlton Spa, Fort Lauderdale",
+    "street": "1 N Fort Lauderdale Beach Blvd",
+    "locality": "Fort Lauderdale",
+    "region": "FL",
+    "country": "US",
+    "style": "Hotel spa",
+    "description": "Separate men\u2019s and women\u2019s saunas and steam rooms with a shared relaxation lounge.",
+    "access": "Select a spa pass on ResortPass, from USD 85. Rates vary.",
+    "cold_plunge": null,
+    "sources": [
+      "https://www.resortpass.com/hotels/the-ritz-carlton-fort-lauderdale?product_category=spa",
+      "https://www.ritzcarlton.com/en/hotels/fllrz-the-ritz-carlton-fort-lauderdale/spa/"
+    ]
+  },
+  {
+    "name": "Rock Spa & Salon at Seminole Hard Rock",
+    "street": "1 Seminole Way",
+    "locality": "Hollywood",
+    "region": "FL",
+    "country": "US",
+    "style": "Hotel spa",
+    "description": "Sauna, hot and cold plunge pools and a Himalayan salt room at the Guitar Hotel.",
+    "access": "Outside visitors can buy a spa day pass. Contact the spa for rates.",
+    "cold_plunge": true,
+    "sources": [
+      "https://casino.hardrock.com/hollywood/amenities/rock-spa-and-salon",
+      "https://casino.hardrock.com/hollywood/newsroom/2025/10/rock-spa-and-salon-at-the-guitar-hotel-at-seminole-hard-rock-hotel-and-casino-hollywood-unveils-2026-spa-menu"
+    ]
+  },
+  {
+    "name": "Ten Thousand Waves",
+    "street": "21 Ten Thousand Waves Way",
+    "locality": "Santa Fe",
+    "region": "NM",
+    "country": "US",
+    "style": "Japanese-style spa",
+    "description": "The Shin Kobuta bath has a hot tub, sauna and cold plunge.",
+    "access": "Book Reserved Community Soaking. Sessions run on selected days.",
+    "cold_plunge": true,
+    "sources": [
+      "https://tenthousandwaves.com/spa/hot-tubs/groups/reserved-community-soaking",
+      "https://tenthousandwaves.com/info/contact-us"
+    ]
+  },
+  {
+    "name": "Alyeska Nordic Spa",
+    "street": "1000 Arlberg Ave, near the lower tram terminal",
+    "locality": "Girdwood",
+    "region": "AK",
+    "country": "US",
+    "style": "Nordic spa",
+    "description": "A forest loop with cedar barrel saunas and an outdoor hot and cold bathing circuit.",
+    "access": "Reserve hydrotherapy access.",
+    "cold_plunge": true,
+    "sources": [
+      "https://anordicspa.com/elements/",
+      "https://anordicspa.com/faq/"
+    ]
+  },
+  {
+    "name": "Bota Bota, spa-sur-l\u2019eau",
+    "street": "McGill entrance at rue de la Commune Ouest, Old Port",
+    "locality": "Montr\u00e9al",
+    "region": "QC",
+    "country": "CA",
+    "style": "Floating spa",
+    "description": "A boat spa with panoramic saunas and cold baths overlooking the Old Port.",
+    "access": "Reserve the water circuit. Verify the pedestrian entrance and boat pin separately.",
+    "cold_plunge": true,
+    "sources": [
+      "https://botabota.ca/en/installations/",
+      "https://botabota.ca/"
+    ]
+  },
+  {
+    "name": "Nordik Spa Village Chelsea",
+    "street": "16 chemin Nordik",
+    "locality": "Chelsea",
+    "region": "QC",
+    "country": "CA",
+    "style": "Nordic spa",
+    "description": "A spa village with several saunas and guided Aufguss rituals.",
+    "access": "Reserve thermal access and check the ritual schedule. Alias Nordik Spa-Nature.",
+    "cold_plunge": null,
+    "sources": [
+      "https://chelsea.lenordik.com/spa-village",
+      "https://chelsea.lenordik.com/contact-us",
+      "https://chelsea.lenordik.com/spa-village/village-rituals"
+    ]
+  },
+  {
+    "name": "Scandinave Spa Whistler",
+    "street": "8010 Mons Rd",
+    "locality": "Whistler",
+    "region": "BC",
+    "country": "CA",
+    "style": "Nordic spa",
+    "description": "A silent thermal circuit with dry sauna and cold baths.",
+    "access": "Book thermal journey access. Silence and a device-free policy apply.",
+    "cold_plunge": true,
+    "sources": [
+      "https://www.scandinave.com/whistler/prepare-your-visit",
+      "https://www.scandinave.com/whistler/contact"
+    ]
+  },
+  {
+    "name": "Yora Nordic Spa Kananaskis",
+    "street": "1 Centennial Dr",
+    "locality": "Kananaskis Village",
+    "region": "AB",
+    "country": "CA",
+    "style": "Nordic spa",
+    "description": "An alpine thermal circuit with Finnish sauna and hot and cold pools.",
+    "access": "Reserve hydrotherapy. Formerly Kananaskis Nordic Spa.",
+    "cold_plunge": true,
+    "sources": [
+      "https://yoranordicspa.com/kananaskis/transformation/",
+      "https://yoranordicspa.com/kananaskis/contact-us/",
+      "https://knordicspa.com/"
+    ]
+  }
+]

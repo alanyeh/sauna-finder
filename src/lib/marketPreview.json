@@ -22,7 +22,13 @@
     "rating_count": 770,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1100-web-1796592348921.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1100-web-1796592348506.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1100-web-1796592349226.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1100-web-1796592349655.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1100-web-1796592350318.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.community-sauna.co.uk/locations/hackneywick",
@@ -62,7 +68,10 @@
     ],
     "price": null,
     "photos": [
-      "https://gobanya.co.uk/wp-content/uploads/2024/09/banya-hoxton-russian-sauna-london-01-scaled.jpg"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1101-curated-1796594098796-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1101-curated-1796594099178-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1101-curated-1796594099507-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1101-curated-1796594099806-3.jpg"
     ],
     "neighborhood": "London",
     "listing_status": "active",
@@ -98,7 +107,9 @@
     "pricing_options": [],
     "price": null,
     "photos": [
-      "https://static.wixstatic.com/media/b19470_625796251c9f487d9619a50bf492dcad~mv2.png/v1/fill/w_1209,h_1284,al_c/b19470_625796251c9f487d9619a50bf492dcad~mv2.png"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1102-curated-1796592691468-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1102-curated-1796592692885-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1102-curated-1796592694336-2.jpg"
     ],
     "neighborhood": "London",
     "listing_status": "active",
@@ -135,7 +146,7 @@
     "pricing_options": [],
     "price": null,
     "photos": [
-      "https://cdn.sanity.io/images/czgh73h1/production/b0f68828f69fd8c995cf086b5aea1f2367ba07d7-4000x2668.jpg?rect=0,284,4000,2100&w=1200&h=630&fm=jpg&q=75&fit=max&auto=format"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1103-curated-1796594066373-0.jpg"
     ],
     "neighborhood": "South Florida",
     "listing_status": "active",
@@ -185,7 +196,10 @@
     ],
     "price": null,
     "photos": [
-      "https://cdn.b12.io/client_media/rJaeBV6V/8ecf056d-8b61-11f1-a07f-0242ac110002-jpg-og_image.jpeg"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1104-curated-1796594067320-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1104-curated-1796594067764-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1104-curated-1796594068195-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1104-curated-1796594068639-3.jpg"
     ],
     "neighborhood": "South Florida",
     "listing_status": "active",
@@ -226,7 +240,9 @@
     ],
     "price": null,
     "photos": [
-      "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4c0fss20q08kcap89x3f1r6eqs/c1d157d71a15640cab83f8186dad6876_1796311907369.png"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1105-curated-1796594069744-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1105-curated-1796594070405-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1105-curated-1796594071283-2.jpg"
     ],
     "neighborhood": "South Florida",
     "listing_status": "active",
@@ -260,7 +276,10 @@
     "pricing_options": [],
     "price": null,
     "photos": [
-      "https://images.ctfassets.net/xlosfajxk15z/60JFk83PKaYmyeefFkg9sz/1c8fc704c5fc9e891b062e4f76c98c56/fort.png"
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1106-curated-1796594071900-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1106-curated-1796594072116-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1106-curated-1796594072433-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1106-curated-1796594072742-3.jpg"
     ],
     "neighborhood": "South Florida",
     "listing_status": "active",
@@ -292,7 +311,9 @@
     "rating_count": 203,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1107-web-1796592351394.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://arvosauna.co.uk/",
@@ -324,7 +345,11 @@
     "rating_count": 246,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1108-web-1796592357008.png",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1108-web-1796592358369.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1108-web-1796592358954.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://oruspace.co/east-dulwich/sauna",
@@ -366,7 +391,13 @@
       }
     ],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1109-web-1796592359942.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1109-web-1796592360454.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1109-web-1796592360968.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1109-web-1796592361463.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1109-web-1796592361781.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://lowlu.com/locations/kentish-town",
@@ -397,7 +428,12 @@
     "rating_count": 243,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1110-web-1796592364040.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1110-web-1796592362977.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1110-web-1796592363276.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1110-web-1796592365344.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.arc-community.com/",
@@ -428,7 +464,12 @@
     "rating_count": 611,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1111-curated-1796594087050-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1111-curated-1796594087908-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1111-curated-1796594089511-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1111-curated-1796594091534-3.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.saunasocialclub.co.uk/",
@@ -461,7 +502,9 @@
     "rating_count": 78,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1112-web-1796592368023.webp"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.rebaserecovery.com/contact",
@@ -494,7 +537,9 @@
     "rating_count": 258,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1113-web-1796592370415.webp"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://saunaandplunge.life/",
@@ -525,7 +570,10 @@
     "rating_count": 406,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1114-web-1796592371979.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1114-web-1796592372853.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://sweatlounge.co.uk/",
@@ -557,7 +605,13 @@
     "rating_count": 272,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1115-web-1796592373927.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1115-web-1796592374438.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1115-web-1796592374816.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1115-web-1796592375062.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1115-web-1796592375331.webp"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://rooftopsaunas.com/locations/hackney/",
@@ -589,7 +643,11 @@
     "rating_count": 233,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1116-web-1796592376710.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1116-web-1796592377683.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1116-web-1796592379767.webp"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://rooftopsaunas.com/locations/brixton/",
@@ -621,7 +679,11 @@
     "rating_count": 167,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1117-web-1796592382913.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1117-web-1796592382013.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1117-web-1796592380718.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.sweheatsauna.co.uk/",
@@ -652,7 +714,12 @@
     "rating_count": 141,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1118-curated-1796592695421-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1118-curated-1796592696908-1.png",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1118-curated-1796592697743-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1118-curated-1796592698259-3.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://resetsauna.com/",
@@ -683,7 +750,10 @@
     "rating_count": 116,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1119-web-1796592386403.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1119-web-1796592388537.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.druidstreetsaunas.co.uk/",
@@ -722,7 +792,13 @@
       }
     ],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1120-web-1796592391288.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1120-web-1796592391986.webp",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1120-web-1796592394082.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1120-web-1796592397704.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1120-web-1796592401200.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://newdocklands.uk/",
@@ -760,7 +836,9 @@
       }
     ],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1121-venue-1796592893557-0.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://www.oldkentroadsauna.com/home",
@@ -791,7 +869,11 @@
     "rating_count": 321,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1122-web-1796592404159.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1122-web-1796592403311.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1122-web-1796592403892.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://wellnest.london/",
@@ -823,7 +905,11 @@
     "rating_count": 472,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1123-curated-1796594093764-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1123-curated-1796594094723-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1123-curated-1796594095484-2.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://banyalondon.co.uk/",
@@ -854,7 +940,11 @@
     "rating_count": 269,
     "pricing_options": [],
     "price": null,
-    "photos": [],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1124-venue-1796592894531-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1124-venue-1796592894093-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1124-venue-1796592894847-2.jpg"
+    ],
     "neighborhood": "London",
     "listing_status": "active",
     "access_source_url": "https://andsoulsanctuary.com/book-now",

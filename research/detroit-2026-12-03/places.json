@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Float Clarkston Michigan",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJmTOXCAWXJIgR6niqMdHnh5Y",
+          "formattedAddress": "7126 Sashabaw Rd, Village of Clarkston, MI 48348, USA",
+          "location": {
+            "latitude": 42.7413143,
+            "longitude": -83.37878359999999
+          },
+          "rating": 5,
+          "websiteUri": "https://www.floatclarkston.com/",
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 435,
+          "displayName": {
+            "text": "Float Clarkston",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "SweatHouz Rochester Hills Michigan",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJ9z7S63fpJIgRHCX01ccnBX4",
+          "formattedAddress": "1479 N Rochester Rd, Rochester Hills, MI 48307, USA",
+          "location": {
+            "latitude": 42.6944807,
+            "longitude": -83.1345876
+          },
+          "rating": 4.8,
+          "websiteUri": "https://sweathouz.com/rochester-hills-book-now/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 70,
+          "displayName": {
+            "text": "SweatHouz Rochester Hills Contrast Therapy Studio",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Perspire Sauna Studio Rochester Hills Michigan",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJEW3quynpJIgRQPDrfptckXY",
+          "formattedAddress": "1198 Walton Blvd., Rochester Hills, MI 48307, USA",
+          "location": {
+            "latitude": 42.6825842,
+            "longitude": -83.15033559999999
+          },
+          "rating": 4.9,
+          "websiteUri": "https://www.perspiresaunastudio.com/mi/rochester",
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 112,
+          "displayName": {
+            "text": "Perspire Sauna Studio",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  }
+]

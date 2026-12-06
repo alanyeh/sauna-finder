@@ -1,0 +1,22 @@
+{
+  "included": [
+    "Alyeska Nordic Spa \u2014 merged with North America batch",
+    "Nordic Spa at The Alaska Club East \u2014 separate destination thermal spa, non-member sessions",
+    "Homer Inn & Spa \u2014 thermal escape",
+    "Warmstone Wellness Spa \u2014 private sauna suite"
+  ],
+  "excluded": [
+    "Augustus G. Brown Pool",
+    "Dimond Park Aquatic Center",
+    "Mary Siah Recreation Center",
+    "Gateway Aquatic Center",
+    "The Wellness Lounge \u2014 general wellness clinic"
+  ],
+  "pending": [
+    {
+      "name": "Sauna Valdez",
+      "reason": "Places gives 287 Wyatt Way, handoff says Eagles Rest RV Park, operator map links only to Valdez town. Exact current entrance not confirmed."
+    }
+  ],
+  "scope": "Dedicated sauna venues and notable thermal spas; no municipal pools or ordinary gyms."
+}

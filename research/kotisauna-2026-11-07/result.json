@@ -1,0 +1,49 @@
+{
+  "listing": {
+    "id": 985,
+    "name": "Kotisauna at Evergreen Brick Works",
+    "address": "550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
+    "neighborhood": "Don Valley",
+    "lat": 43.6848506,
+    "lng": -79.3661266,
+    "rating": null,
+    "rating_count": null,
+    "price": null,
+    "types": [
+      "Finnish Sauna",
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "private"
+    ],
+    "hours": "Monday, Thursday–Friday: 1–9 pm; Saturday–Sunday: 8 am–9 pm; Tuesday–Wednesday: closed. Book a session in advance.",
+    "place_id": "ChIJr3mua57N1IkRBSZ80I5ftYw",
+    "description": "Community sauna at Evergreen Brick Works with a 16-seat Finnish electric sauna, cold showers, outdoor rest space, and hosted 90-minute sessions.",
+    "created_at": "2026-11-07T20:55:43.890165",
+    "updated_at": "2026-11-07T20:55:43.890165",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kotisauna-official-20261107.jpg"
+    ],
+    "gender_policy": null,
+    "website_url": "https://www.kotisauna.ca/",
+    "city_slug": "toronto",
+    "pricing_options": [
+      {
+        "price": 25,
+        "duration": "90 min",
+        "description": "CAD + HST; first visit only, fall introductory offer"
+      }
+    ],
+    "listing_status": "active",
+    "access_policy": "public",
+    "access_source_url": "https://www.kotisauna.ca/visit",
+    "access_checked_at": "2026-11-07T20:55:42.41+00:00",
+    "access_notes": "Book hosted 90-minute sessions at https://koti.saunu.app/. First visit CAD $25 plus HST (fall introductory offer). Ages 12–17 require a parent or guardian. Swimsuits required; bring two towels. Private group bookings available. Cold showers, no cold plunge.",
+    "sauna_source_url": "https://www.kotisauna.ca/",
+    "sauna_checked_at": "2026-11-07T20:55:42.41+00:00",
+    "review_notes": "Verified official home and visit pages plus Google Places on 2026-11-07. Electric stove confirmed by operator. Separate permanent venue from Toronto Sauna Festival (851). Introductory pricing is conditional; no standard admission price inferred.",
+    "duplicate_of": null
+  },
+  "photoSource": "https://static1.squarespace.com/static/69adcd7d64105a2cef9e6b4a/t/6acd32338ea97a48b410103d/1791832627564/kt-room.jpg?format=1200w"
+}

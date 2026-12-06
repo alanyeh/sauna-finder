@@ -1,0 +1,4745 @@
+[
+  {
+    "id": 1,
+    "name": "Bathhouse Flatiron",
+    "address": "14 W 22nd St, New York, NY 10010",
+    "place_id": "ChIJkTyq0SlZwokRdtbwK-vZxLw",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.abathhouse.com/flatiron?utm_source=google&utm_medium=organic&utm_campaign=gbp-website-flatiron"
+  },
+  {
+    "id": 2,
+    "name": "AIRE Ancient Baths",
+    "address": "88 Franklin St, New York, NY 10013",
+    "place_id": "ChIJ63NebSBawokRnDuPylB7t38",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://beaire.com/en/aire-ancient-baths-newyork-tribeca"
+  },
+  {
+    "id": 3,
+    "name": "Bathhouse Williamsburg",
+    "address": "103 N 10th St, Brooklyn, NY 11249",
+    "place_id": "ChIJBTF_ACxZwokRk8y1ICME3F4",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.abathhouse.com/williamsburg?utm_source=google&utm_medium=organic&utm_campaign=gbp-website-williamsburg"
+  },
+  {
+    "id": 4,
+    "name": "Spa Castle",
+    "address": "131-10 11th Ave, College Point, NY 11356",
+    "place_id": "ChIJ9z5s7LOKwokR7QoN7ANnoHU",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://ny.spacastleusa.com/"
+  },
+  {
+    "id": 5,
+    "name": "Othership Flatiron",
+    "address": "23 W 20th St, New York, NY 10011",
+    "place_id": "ChIJKxPbBwBZwokRkGZEW6k9FsU",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://othership.us/"
+  },
+  {
+    "id": 6,
+    "name": "The SPA Club",
+    "address": "22 W 32nd St #4F, New York, NY 10001",
+    "place_id": "ChIJMz2se2hZwokRpYyk1kLC21Q",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://thespaclub.com/"
+  },
+  {
+    "id": 7,
+    "name": "Brooklyn Bathhouse",
+    "address": "731 Flatbush Ave, Brooklyn, NY 11226",
+    "place_id": "ChIJcX7MZwBbwokRxlktDQLDP1I",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.brooklynbathhouse.nyc/"
+  },
+  {
+    "id": 8,
+    "name": "Russian & Turkish Baths",
+    "address": "268 E 10th St, New York, NY 10009",
+    "place_id": "ChIJT6uag51ZwokRBV2vUMM3FWQ",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.russianturkishbaths.com/"
+  },
+  {
+    "id": 9,
+    "name": "QC NY SPA",
+    "address": "Governors Island, 112 Andes Rd, New York, NY 10004",
+    "place_id": "ChIJ6QzFjltbwokRhjgdHc01agI",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.qcny.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile"
+  },
+  {
+    "id": 10,
+    "name": "JUVENEX SPA",
+    "address": "25 W 32nd St, New York, NY 10001",
+    "place_id": "ChIJ1QlZ4KhZwokRLX7Vn4t-G4s",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://juvenexspanyc.com/"
+  },
+  {
+    "id": 11,
+    "name": "Great Jones Spa",
+    "address": "29 Great Jones St, New York, NY 10012",
+    "place_id": "ChIJoZydyppZwokRS4Z4loGc6R0",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.gjspa.com/"
+  },
+  {
+    "id": 12,
+    "name": "SoJo Spa Club",
+    "address": "660 River Rd, Edgewater, NJ 07020",
+    "place_id": "ChIJ358yeUz2wokRJZ4uCq1YGcY",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.sojospaclub.com/"
+  },
+  {
+    "id": 13,
+    "name": "cityWell Brooklyn",
+    "address": "496 President St, Brooklyn, NY 11215",
+    "place_id": "ChIJ0cKEvVVawokRpgRnrnuR1LQ",
+    "city_slug": "nyc",
+    "listing_status": "hidden",
+    "website_url": "http://citywellbrooklyn.com/"
+  },
+  {
+    "id": 14,
+    "name": "Area Infrared Sauna",
+    "address": "45 5th Ave, Brooklyn, NY 11217",
+    "place_id": "ChIJTaEkma5bwokRbf4oUePYORU",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.areasauna.com/"
+  },
+  {
+    "id": 15,
+    "name": "Perspire Sauna Studio",
+    "address": "191 N 8th St, Brooklyn, NY 11211",
+    "place_id": "ChIJvSpYN81ZwokR0PqfuPKUN4M",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ny/williamsburg/"
+  },
+  {
+    "id": 16,
+    "name": "Brooklyn Banya",
+    "address": "602 Coney Island Ave, Brooklyn, NY 11218",
+    "place_id": "ChIJt6S1MDBbwokRQEKGKk5lbCs",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.brooklynbanya.com/"
+  },
+  {
+    "id": 17,
+    "name": "WORLD SPA",
+    "address": "1571 McDonald Ave, Brooklyn, NY 11230",
+    "place_id": "ChIJlTAAft1EwokR3acGnzJxmY8",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://worldspa.com/"
+  },
+  {
+    "id": 18,
+    "name": "Wall Street Bath & Spa",
+    "address": "88 Fulton St, New York, NY 10038",
+    "place_id": "ChIJw0iarSJawokRYslMIjGxy1o",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.spa88.com/"
+  },
+  {
+    "id": 19,
+    "name": "Tribeca Spa of Tranquility",
+    "address": "462 Greenwich St, New York, NY 10013",
+    "place_id": "ChIJXy_rYhFZwokRpTBdxmRmz1Q",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.tribecaspanyc.com/"
+  },
+  {
+    "id": 20,
+    "name": "beem Light Sauna",
+    "address": "367 5th Ave, Brooklyn, NY 11215",
+    "place_id": "ChIJC_avtUFbwokRubpUaSNaD0c",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://beemlightsauna.com/park-slope/"
+  },
+  {
+    "id": 41,
+    "name": "Lore Bathing Club",
+    "address": "676 Broadway, NoHo, NY 10012",
+    "place_id": "ChIJVQTtaABZwokR7eq_fU_19eM",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.lorebathingclub.com/"
+  },
+  {
+    "id": 42,
+    "name": "Saint NYC",
+    "address": "242 W 29th St, Chelsea, NY 10001",
+    "place_id": "ChIJccyVxX1ZwokRqMEWf9Ni55U",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://saint.nyc/"
+  },
+  {
+    "id": 43,
+    "name": "Chill Space NYC",
+    "address": "124 E 40th St, Midtown East, NY 10016",
+    "place_id": "ChIJ93gQWQFZwokRMuBUS-1tgUk",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.chillspacenyc.com/"
+  },
+  {
+    "id": 44,
+    "name": "Akari Sauna Williamsburg",
+    "address": "202 Grand St, Williamsburg, NY 11211",
+    "place_id": "ChIJfUyIa1pZwokR5WXLrcSKMFA",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://akarisauna.com/"
+  },
+  {
+    "id": 45,
+    "name": "Akari Sauna Greenpoint",
+    "address": "149 Franklin St, Brooklyn, NY 11222",
+    "place_id": "ChIJM1CUCQ5ZwokRmVUE8mzRHJM",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://akarisauna.com/"
+  },
+  {
+    "id": 46,
+    "name": "Mermaid Spa",
+    "address": "3703 Mermaid Ave, Seagate, Brooklyn, NY 11224",
+    "place_id": "ChIJt3wUK8JFwokR-rh1u1xOiFU",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.mermaidspa.us/"
+  },
+  {
+    "id": 47,
+    "name": "Russian Bath of NY",
+    "address": "1200 Gravesend Neck Rd, Sheepshead Bay, Brooklyn, NY",
+    "place_id": "ChIJFVLapYpEwokRg7c0afZfk_0",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.russianbathofny.com/"
+  },
+  {
+    "id": 48,
+    "name": "New York Spa & Sauna",
+    "address": "149-06 Northern Blvd, Flushing, NY 11354",
+    "place_id": "ChIJTTUrPSJgwokRA5GNq_8dxJI",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.nyspasauna.com/"
+  },
+  {
+    "id": 49,
+    "name": "QF SPA",
+    "address": "59-21 Calloway St, Corona, NY 11368",
+    "place_id": "ChIJl0uR18xfwokR3HxivZCf3LA",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.fhspa.com/"
+  },
+  {
+    "id": 50,
+    "name": "BRC Day Spa & Sauna Resort",
+    "address": "24-20 Broadway, Fair Lawn, NJ 07410",
+    "place_id": "ChIJBcLP-6T7wokRuKVIC84zIIY",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://brc-spa.com/amenities/spa"
+  },
+  {
+    "id": 51,
+    "name": "Bear and Birch",
+    "address": "6 Paragon Way, Freehold, NJ 07728",
+    "place_id": "ChIJi23JO_3Uw4kRlIJ9xIBiGpE",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://bearandbirch.com/"
+  },
+  {
+    "id": 52,
+    "name": "Island Spa & Sauna",
+    "address": "1769 Lincoln Hwy, Edison, NJ 08817",
+    "place_id": "ChIJjSmrWd_Hw4kRJ87lJumeh_k",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.islandspasauna.com/"
+  },
+  {
+    "id": 53,
+    "name": "NLighten Infrared Sauna",
+    "address": "157 Southside Ave, Hastings-on-Hudson, NY 10706",
+    "place_id": "ChIJC2M7gvTswokR4Pc3VybHnrQ",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://nlighteninfraredsauna.com/contact/"
+  },
+  {
+    "id": 54,
+    "name": "Archimedes Banya",
+    "address": "748 Innes Ave, San Francisco, CA 94124",
+    "place_id": "ChIJt8Cb82l_j4ARaCVSzzc8gYc",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://banyasf.com"
+  },
+  {
+    "id": 55,
+    "name": "Kabuki Springs & Spa",
+    "address": "1750 Geary Blvd, San Francisco, CA 94115",
+    "place_id": "ChIJG1VwBLmAhYARL7PsbVbgBuk",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://kabukisprings.com"
+  },
+  {
+    "id": 56,
+    "name": "Alchemy Springs",
+    "address": "939 Post St, San Francisco, CA 94109",
+    "place_id": "ChIJtaU9ZvCBhYARsIDABW4hhls",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://alchemysprings.com"
+  },
+  {
+    "id": 57,
+    "name": "Onsen SF",
+    "address": "466 Eddy St, San Francisco, CA 94109",
+    "place_id": "ChIJK1YIYZCAhYARUNKhbkuYthE",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://onsensf.com"
+  },
+  {
+    "id": 58,
+    "name": "Pearl Spa & Sauna",
+    "address": "1654 Post St, San Francisco, CA 94115",
+    "place_id": "ChIJEaZEKL-AhYARcYnpJLEtIIQ",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://pearlspasf.com"
+  },
+  {
+    "id": 59,
+    "name": "Reboot Float & Cryo Spa",
+    "address": "810 Valencia St, San Francisco, CA 94110",
+    "place_id": "ChIJe-EdBD1-j4ARrfl_fhBPEuI",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://rebootfloatspa.com"
+  },
+  {
+    "id": 60,
+    "name": "Reboot Float & Cryo Spa - Marina",
+    "address": "1912 Lombard St, San Francisco, CA 94123",
+    "place_id": "ChIJHe8BMdqAhYAR7wuQcrci9f8",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://rebootfloatspa.com"
+  },
+  {
+    "id": 61,
+    "name": "SweatHouz",
+    "address": "2298 Lombard St, San Francisco, CA 94123",
+    "place_id": "ChIJRy_Chc6BhYARlO9LQNbN9dk",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com"
+  },
+  {
+    "id": 62,
+    "name": "Dogpatch Paddle Sauna",
+    "address": "701 Illinois St, San Francisco, CA 94107",
+    "place_id": "ChIJj2fz-bh_j4ARDw1Q1_GJXrk",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://dogpatchpaddle.com"
+  },
+  {
+    "id": 63,
+    "name": "Equinox Sports Club San Francisco",
+    "address": "747 Market St, San Francisco, CA 94103",
+    "place_id": "ChIJ4XP5hoiAhYARDfrc7AOB_Vw",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://equinox.com/clubs/northern-california/sportsclubsanfrancisco"
+  },
+  {
+    "id": 64,
+    "name": "Dolphin Club",
+    "address": "502 Jefferson St, San Francisco, CA 94109",
+    "place_id": "ChIJ89CnU-CAhYAR421Fizv8I7w",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://dolphinclub.org"
+  },
+  {
+    "id": 65,
+    "name": "SenSpa",
+    "address": "1161 Gorgas Ave, San Francisco, CA 94129",
+    "place_id": "ChIJhbq4giqHhYARmNyLXH7Nf5M",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://senspa.com"
+  },
+  {
+    "id": 66,
+    "name": "Bay Club Financial District",
+    "address": "555 California St, San Francisco, CA 94104",
+    "place_id": "ChIJmQaMSYqAhYARJ4eqYbgSwGo",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://bayclubs.com/clubs/financialdistrict"
+  },
+  {
+    "id": 68,
+    "name": "VITAL Climbing Gym Brooklyn",
+    "address": "221 N 14th St, Brooklyn, NY 11249",
+    "place_id": "ChIJqR_jAeRZwokRpmZBdYTeb9A",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.vitalclimbinggym.com/brooklyn"
+  },
+  {
+    "id": 69,
+    "name": "Life Time Atlantic Avenue",
+    "address": "18 6th Ave, Brooklyn, NY 11217",
+    "place_id": "ChIJvQzkNABbwokRthaomAVMEnM",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/spa"
+  },
+  {
+    "id": 70,
+    "name": "Chelsea Piers Fitness Brooklyn",
+    "address": "265 Schermerhorn St, Brooklyn, NY 11217",
+    "place_id": "ChIJU4CMLk1awokRYTWXZGWigqI",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://fitness.chelseapiers.com/sauna"
+  },
+  {
+    "id": 71,
+    "name": "Brooklyn Boulders Queensbridge",
+    "address": "23-10 41st Ave, Long Island City, NY 11101",
+    "place_id": "ChIJH3ZLFdRYwokRlXfKHYLu2t8",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://qb.brooklynboulders.com/"
+  },
+  {
+    "id": 72,
+    "name": "TMPL Avenue A",
+    "address": "28-30 Ave A, New York, NY 10009",
+    "place_id": "ChIJn_7Cad1ZwokRenmBoBeVDLc",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.tmplclubs.com/locations/tmpl-avenue-a?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_id=ave_a"
+  },
+  {
+    "id": 73,
+    "name": "Manhattan Plaza Health Club",
+    "address": "482 W 43rd St, New York, NY 10036",
+    "place_id": "ChIJh_URM9RZwokRiY2kg524fRg",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.mphc.com/sauna"
+  },
+  {
+    "id": 74,
+    "name": "Mercedes Club",
+    "address": "550 W 54th St, New York, NY 10019",
+    "place_id": "ChIJsZLEW1pYwokRocjM7COUYJI",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.themercedesclub.com/amenities"
+  },
+  {
+    "id": 75,
+    "name": "Equinox Hotel New York",
+    "address": "33 Hudson Yards, New York, NY 10001",
+    "place_id": "ChIJf-JE3ehZwokRXgoRYPxLMhA",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://equinox-hotels.com/nyc/?utm_source=local-listings&utm_medium=organic&utm_campaign=local-listings"
+  },
+  {
+    "id": 76,
+    "name": "Aman New York",
+    "address": "730 5th Ave, New York, NY 10019",
+    "place_id": "ChIJM-uWC9VZwokRMm_7bwjHFBg",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.aman.com/spa"
+  },
+  {
+    "id": 77,
+    "name": "The Dominick Hotel",
+    "address": "246 Spring St, New York, NY 10013",
+    "place_id": "ChIJazM5w4xZwokRr28B0Zb4tCE",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://thedominickhotel.com/wellness"
+  },
+  {
+    "id": 78,
+    "name": "The Peninsula New York",
+    "address": "700 5th Ave, New York, NY 10019",
+    "place_id": "ChIJ57WmTfpYwokRZAuLuP6R_E0",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.peninsula.com/en/new-york/5-star-luxury-hotel-midtown-nyc"
+  },
+  {
+    "id": 79,
+    "name": "Mandarin Oriental",
+    "address": "80 Columbus Circle, New York, NY 10023",
+    "place_id": "ChIJL83lHfZYwokRnd7wA8PLD1E",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.mandarinoriental.com/wellness"
+  },
+  {
+    "id": 80,
+    "name": "The William Vale",
+    "address": "111 N 12th St, Brooklyn, NY 11249",
+    "place_id": "ChIJT0OO0UJZwokRDV4t1oFOrso",
+    "city_slug": "nyc",
+    "listing_status": "seasonal_closed",
+    "website_url": "https://www.thewilliamvale.com/amenities"
+  },
+  {
+    "id": 81,
+    "name": "The Allen Hotel",
+    "address": "88 Allen St, New York, NY 10002",
+    "place_id": "ChIJPYSbE4dZwokRm1c0QK3q02k",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.theallenhotel.com/?utm_source=google&utm_medium=organic&utm_campaign=business_listing"
+  },
+  {
+    "id": 82,
+    "name": "Four Seasons Downtown",
+    "address": "27 Barclay St, New York, NY 10007",
+    "place_id": "ChIJiz9V4xhawokRorqq7eXaNxM",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.fourseasons.com/newyorkdowntown/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-nyd-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 83,
+    "name": "The Greenwich Hotel",
+    "address": "377 Greenwich St, New York, NY 10013",
+    "place_id": "ChIJTWkuhfVZwokRvaommqZ2oqA",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.thegreenwichhotel.com/spa"
+  },
+  {
+    "id": 84,
+    "name": "Virgin Hotels NYC",
+    "address": "1227 Broadway, New York, NY 10001",
+    "place_id": "ChIJ4zLglElZwokR7tWZPZGVsLY",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://virginhotels.com/nyc/"
+  },
+  {
+    "id": 85,
+    "name": "The Hotel Chelsea",
+    "address": "222 W 23rd St, New York, NY 10011",
+    "place_id": "ChIJZ2_TLytZwokR03K2GtOG9h8",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "http://www.hotelchelsea.com/spa"
+  },
+  {
+    "id": 86,
+    "name": "The Iroquois",
+    "address": "49 W 44th St, New York, NY 10036",
+    "place_id": "ChIJcRWp7_9YwokRxz99Wmr_Zhc",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.iroquoisny.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing"
+  },
+  {
+    "id": 87,
+    "name": "Park Terrace Hotel",
+    "address": "18 W 40th St, New York, NY 10018",
+    "place_id": "ChIJ5_Ogf6pZwokRO-nqYjYXkOo",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://parkterracehotel.com/"
+  },
+  {
+    "id": 88,
+    "name": "The Marmara Park Ave",
+    "address": "114 E 32nd St, New York, NY 10016",
+    "place_id": "ChIJ8_fA4AdZwokRtVMX4Yv9niQ",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://park.marmaranyc.com/?utm_campaign=GoogleMyBusiness&utm_source=Google&utm_medium=LocalSearch"
+  },
+  {
+    "id": 89,
+    "name": "Trump International",
+    "address": "1 Central Park West, New York, NY 10023",
+    "place_id": "ChIJh5JzbfZYwokR_28ru8Q14wM",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.trumphotels.com/central-park?utm_source=google-local&utm_medium=organic&utm_campaign=gmb"
+  },
+  {
+    "id": 90,
+    "name": "TMPL West Village",
+    "address": "125 Seventh Ave S, New York, NY 10014",
+    "place_id": "ChIJxYqdJ9NZwokRt4-PwpWWSaQ",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.tmplclubs.com/locations/tmpl-west-village?utm_source=google&utm_medium=organic&utm_campaign=google_my_business&utm_id=west_village"
+  },
+  {
+    "id": 92,
+    "name": "Remedy Place Flatiron",
+    "address": "12 W 21st St, New York, NY 10010",
+    "place_id": "ChIJhXiVU2hZwokRf4Fky0Z472w",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.remedyplace.com/clubs/flatiron"
+  },
+  {
+    "id": 94,
+    "name": "Baccarat Hotel",
+    "address": "28 W 53rd St, New York, NY 10019",
+    "place_id": "ChIJi0E5YvlYwokRp4w4kH4Av-A",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.baccarathotels.com/amenities"
+  },
+  {
+    "id": 95,
+    "name": "The Ritz-Carlton NoMad",
+    "address": "25 W 28th St, New York, NY 10001",
+    "place_id": "ChIJZSWtT1NZwokRHh_3WWnggZE",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.ritzcarlton.com/spa"
+  },
+  {
+    "id": 96,
+    "name": "The Rockaway Hotel",
+    "address": "108-10 Rockaway Beach Dr, Queens, NY 11694",
+    "place_id": "ChIJ0zQP565pwokRSFNSvVHx7vw",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.therockawayhotel.com/wellness"
+  },
+  {
+    "id": 97,
+    "name": "Hyatt Regency Times Square",
+    "address": "1605 Broadway, New York, NY 10019",
+    "place_id": "ChIJP79nc1ZYwokRkfeUgsDBspQ",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/hyatt-regency/en-US/nycrt-hyatt-regency-times-square?src=corp_lclb_google_seo_nycrt&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 98,
+    "name": "The Chatwal",
+    "address": "130 W 44th St, New York, NY 10036",
+    "place_id": "ChIJ613balVYwokR2Sd7fEqauZs",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/unbound-collection/en-US/nycuc-the-chatwal?src=corp_lclb_google_seo_nycuc&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 543,
+    "name": "Imperial Day Spa",
+    "address": "1875 Geary Blvd, San Francisco, CA 94115",
+    "place_id": "ChIJwx2uybmAhYARKiYOctyS4E0",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://imperialdayspa.com/"
+  },
+  {
+    "id": 544,
+    "name": "Vital Ice",
+    "address": "2400 Chestnut St, San Francisco, CA 94123",
+    "place_id": "ChIJlZWFiwqBhYAR1pgOkJKgb9k",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.vitalicesf.com/"
+  },
+  {
+    "id": 545,
+    "name": "Fjord",
+    "address": "2310 Marinship Way, Sausalito, CA 94965",
+    "place_id": "ChIJq-Brom-FhYARmviRO-geDhM",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.thisisfjord.com/"
+  },
+  {
+    "id": 546,
+    "name": "Good Hot",
+    "address": "2055 Stenmark Dr, Richmond, CA 94801",
+    "place_id": "ChIJ22Pytd2dhYARwqNnWWXNhPQ",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://good-hot.com/"
+  },
+  {
+    "id": 547,
+    "name": "Albany Sauna & Hot Tubs",
+    "address": "1002 Solano Ave, Albany, CA 94706",
+    "place_id": "ChIJ7R9HCS55hYARJaUygTQuGJo",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.albanysauna.com/"
+  },
+  {
+    "id": 548,
+    "name": "Perspire Sauna Studio — Berkeley",
+    "address": "2598 Shattuck Ave, Berkeley, CA 94704",
+    "place_id": "ChIJH1Qi-p9_hYARockwbtya0yE",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ca/berkeley/"
+  },
+  {
+    "id": 549,
+    "name": "Worthy Self-Care Studio",
+    "address": "2633 Ashby Ave, Berkeley, CA 94705",
+    "place_id": "ChIJeS11-vx9hYAR9sv8CTBe82g",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://worthyselfcare.com/"
+  },
+  {
+    "id": 550,
+    "name": "Piedmont Springs",
+    "address": "3939 Piedmont Ave, Oakland, CA 94611",
+    "place_id": "ChIJ8VXtf_d9hYARNUZxCmIln2Q",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.piedmontsprings.com/"
+  },
+  {
+    "id": 551,
+    "name": "PSY Spa USA",
+    "address": "14075 E 14th St, San Leandro, CA 94578",
+    "place_id": "ChIJVVVFcdCPj4ARhrchNHlYpMk",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.psyspausa.com/"
+  },
+  {
+    "id": 552,
+    "name": "Bay Spa",
+    "address": "2908 El Camino Real, Ste 160, Santa Clara, CA 95051",
+    "place_id": "ChIJO_CIXVbLj4ARBW-I2u-GWKo",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.bayspaca.com/"
+  },
+  {
+    "id": 553,
+    "name": "Family K Spa",
+    "address": "70 Saratoga Ave, Santa Clara, CA 95051",
+    "place_id": "ChIJ0_2DW-3Kj4ARBg581g9qT-s",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.familykspa.com/"
+  },
+  {
+    "id": 554,
+    "name": "Immersion Spa",
+    "address": "3990 El Camino Real, Palo Alto, CA 94306",
+    "place_id": "ChIJDW8KBmK6j4ARNs_MZaQcTvU",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://immersionspa.com/"
+  },
+  {
+    "id": 555,
+    "name": "Watercourse Way",
+    "address": "165 Channing Ave, Palo Alto, CA 94301",
+    "place_id": "ChIJoTgATju7j4AR41k7fjQj9k4",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://watercourseway.com/"
+  },
+  {
+    "id": 556,
+    "name": "Perspire Sauna Studio — Mountain View",
+    "address": "555 San Antonio Rd, Unit 38, Mountain View, CA 94040",
+    "place_id": "ChIJG3BxWVKxj4AR2putS2UGQE0",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ca/mountain-view/"
+  },
+  {
+    "id": 557,
+    "name": "Perspire Sauna Studio — Santa Clara",
+    "address": "3935 Rivermark Plz, Santa Clara, CA 95054",
+    "place_id": "ChIJmRttwfLJj4ARvb4dvak8dt0",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ca/santa-clara/"
+  },
+  {
+    "id": 558,
+    "name": "Osmosis Day Spa Sanctuary",
+    "address": "209 Bohemian Hwy, Freestone, CA 95472",
+    "place_id": "ChIJwd50ZfYvhIARIZBrHV54mKA",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://osmosis.com/"
+  },
+  {
+    "id": 559,
+    "name": "Hotel Nikko San Francisco",
+    "address": "222 Mason St, San Francisco, CA 94102",
+    "place_id": "ChIJf215c4-AhYAR1jYbKf_Y5X8",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.hotelnikkosf.com/"
+  },
+  {
+    "id": 560,
+    "name": "Fairmont San Francisco",
+    "address": "950 California St, San Francisco, CA 94108",
+    "place_id": "ChIJN2S4EI2AhYAR9J4Qeh1U8Aw",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.fairmont.com/san-francisco/"
+  },
+  {
+    "id": 561,
+    "name": "The Ritz-Carlton, San Francisco",
+    "address": "600 Stockton St, San Francisco, CA 94108",
+    "place_id": "ChIJf17NcIyAhYARmPyoC3oxN-4",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.ritzcarlton.com/en/hotels/california/san-francisco"
+  },
+  {
+    "id": 562,
+    "name": "Palace Hotel",
+    "address": "2 New Montgomery St, San Francisco, CA 94105",
+    "place_id": "ChIJ150MH4iAhYARy399PwjhCb4",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.sfpalace.com/"
+  },
+  {
+    "id": 563,
+    "name": "The Donatello",
+    "address": "501 Post St, San Francisco, CA 94102",
+    "place_id": "ChIJy69LXI6AhYARMln5OQP5HDA",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://www.clubdonatello.org/"
+  },
+  {
+    "id": 564,
+    "name": "Handlery Union Square Hotel",
+    "address": "351 Geary St, San Francisco, CA 94102",
+    "place_id": "ChIJx2mEHY-AhYARPrKctew-ZFc",
+    "city_slug": "sf",
+    "listing_status": "review",
+    "website_url": "https://sf.handlery.com/"
+  },
+  {
+    "id": 565,
+    "name": "Mission Cliffs",
+    "address": "2295 Harrison St, San Francisco, CA 94110",
+    "place_id": "ChIJQ2qEqDB-j4ARfAbDE0-IWvo",
+    "city_slug": "sf",
+    "listing_status": "active",
+    "website_url": "https://touchstoneclimbing.com/mission-cliffs/"
+  },
+  {
+    "id": 566,
+    "name": "Seattle Sauna",
+    "address": "2401 N Northlake Way Building G, Seattle, WA 98103, USA",
+    "place_id": "ChIJobKAsJIVkFQR4DP0pdcr4_U",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.seattlesauna.com/?utm_source=google&utm_medium=gbp"
+  },
+  {
+    "id": 567,
+    "name": "Hothouse Spa & Sauna",
+    "address": "1019 E Pike St Hh, Seattle, WA 98122, USA",
+    "place_id": "ChIJFcr4N8xqkFQRmHDvFEwIquk",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.hothousespa.com/"
+  },
+  {
+    "id": 568,
+    "name": "Wild Haus Floating Saunas",
+    "address": "10 E Allison St, Seattle, WA 98102, USA",
+    "place_id": "ChIJI04gsEoVkFQRnI8CwejhjFQ",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://thewildhaus.com/"
+  },
+  {
+    "id": 569,
+    "name": "Banya 5",
+    "address": "217 9th Ave N, Seattle, WA 98109, USA",
+    "place_id": "ChIJMZB7KEgVkFQR4rfu5Fsaz-4",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.banya5.com/"
+  },
+  {
+    "id": 570,
+    "name": "Bywater Sauna",
+    "address": "8498 Seaview Pl NW, Seattle, WA 98117, USA",
+    "place_id": "ChIJ6x1JWbQXkFQRghYakQcIPBE",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.bywatersauna.com/"
+  },
+  {
+    "id": 571,
+    "name": "Sauna Hut Green Lake",
+    "address": "6847 Oswego Pl NE, Seattle, WA 98115, USA",
+    "place_id": "ChIJMWL6sxYVkFQRYW9e20PPtfE",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.sauna-hut.com/"
+  },
+  {
+    "id": 572,
+    "name": "Von Sauna",
+    "address": "1200 Carillon Point, Kirkland, WA 98033, USA",
+    "place_id": "ChIJhZqqikkTkFQRri8w7zMyvG8",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.vonsauna.co/"
+  },
+  {
+    "id": 573,
+    "name": "Salt & Cedar Sauna Seattle",
+    "address": "10 Dravus St, Seattle, WA 98109, USA",
+    "place_id": "ChIJHbq4IbsVkFQRk07pwfcmv2s",
+    "city_slug": "seattle",
+    "listing_status": "hidden",
+    "website_url": "https://www.saltandcedarsauna.com/"
+  },
+  {
+    "id": 574,
+    "name": "Soak & Sage - A Social Wellness Spa",
+    "address": "1135 Lake Washington Blvd N suite 60, Renton, WA 98057, USA",
+    "place_id": "ChIJY_OBYTVpkFQR64426ZIdHHw",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "http://www.soakandsagespa.com/"
+  },
+  {
+    "id": 575,
+    "name": "Steamworks Baths Seattle",
+    "address": "1520 Summit Ave, Seattle, WA 98122, USA",
+    "place_id": "ChIJcb0nQMtqkFQRJd_w5dVdJ3c",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.swbaths.com/"
+  },
+  {
+    "id": 576,
+    "name": "Bywater Sauna - Alki",
+    "address": "2718 Alki Ave SW, Seattle, WA 98116, USA",
+    "place_id": "ChIJIwuzDABBkFQR8k4lAkpRi4c",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.bywatersauna.com/"
+  },
+  {
+    "id": 577,
+    "name": "The Spa at Four Seasons Hotel Seattle",
+    "address": "99 Union St, Seattle, WA 98101, USA",
+    "place_id": "ChIJMRWkOLJqkFQRcN4k0a41OpE",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.fourseasons.com/seattle/spa/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-sew-spa-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 578,
+    "name": "Q Sauna & Spa",
+    "address": "17420 Hwy 99, Lynnwood, WA 98037, USA",
+    "place_id": "ChIJV0iv5BwFkFQRmNM_ORPqqYo",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://qspalynnwood.com/"
+  },
+  {
+    "id": 579,
+    "name": "Fyre Sauna",
+    "address": "14123 Redmond - Woodinville Rd NE, Redmond, WA 98052, USA",
+    "place_id": "ChIJ1WpJw8AETQcRvgIvO7vCIC8",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.fyresauna.com/"
+  },
+  {
+    "id": 580,
+    "name": "Sauna Hut Shoreline",
+    "address": "1610 NE 179th St, Shoreline, WA 98155, USA",
+    "place_id": "ChIJjbELfgkRkFQRQlOiSwVo6rU",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.thesaunahut.com/"
+  },
+  {
+    "id": 581,
+    "name": "Seattle Athletic Club",
+    "address": "2020 Western Ave, Seattle, WA 98121, USA",
+    "place_id": "ChIJxRG0N00VkFQRDKdpTdUwLtc",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "http://www.sacdt.com/"
+  },
+  {
+    "id": 582,
+    "name": "Olympic Athletic Club",
+    "address": "5301 Leary Ave NW, Seattle, WA 98107, USA",
+    "place_id": "ChIJQ-6exLYVkFQRd8Fg0Qp0R4A",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.olympicathleticclub.com/?utm_campaign=gmb"
+  },
+  {
+    "id": 583,
+    "name": "Seattle Massage Sauna & Float",
+    "address": "2818 E Madison St, Seattle, WA 98112, USA",
+    "place_id": "ChIJx3eCmCxrkFQR0hC2jCcTb-E",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.seattlemassagepro.com/"
+  },
+  {
+    "id": 584,
+    "name": "The Spa at Hotel 1000",
+    "address": "1000 1st Ave, Seattle, WA 98104, USA",
+    "place_id": "ChIJl7vutrFqkFQRvP9b5Q94UhA",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.hotel1000seattle.com/spa.htm"
+  },
+  {
+    "id": 585,
+    "name": "Innovative Health Gym & Wellness Center",
+    "address": "1916 23rd Ave S Ste A, Seattle, WA 98144, USA",
+    "place_id": "ChIJ0y7vrdRrkFQR2sqKdDW-ieo",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://ih-seattle.com/"
+  },
+  {
+    "id": 586,
+    "name": "Float Seattle (South Lake Union)",
+    "address": "567 John St Suite 1, Seattle, WA 98109, USA",
+    "place_id": "ChIJ45bsVA8VkFQR6WDpc7s5Z1k",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.floatseattle.com/"
+  },
+  {
+    "id": 587,
+    "name": "Vihta Sauna",
+    "address": "3560 W Lake Sammamish Pkwy SE, Bellevue, WA 98008, USA",
+    "place_id": "ChIJMWwWOgBvkFQRnagMpxJHX3s",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.vihtasauna.co/"
+  },
+  {
+    "id": 588,
+    "name": "Float Seattle (Renton Landing)",
+    "address": "727 N 10th St B, Renton, WA 98057, USA",
+    "place_id": "ChIJb0jz7aBpkFQRL1iunU_Ir8A",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.floatseattle.com/"
+  },
+  {
+    "id": 589,
+    "name": "Equinox Rainier Square",
+    "address": "401 Union St Suite 220, Seattle, WA 98101, USA",
+    "place_id": "ChIJK5aexv1rkFQRYmDn8PVtBzA",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://equinox-spa.com/serviceGroupDetails?facilityId=790&cid=gmb"
+  },
+  {
+    "id": 590,
+    "name": "Hotel 1000, LXR Hotels & Resorts",
+    "address": "1000 1st Ave, Seattle, WA 98104, USA",
+    "place_id": "ChIJvYvFsLFqkFQRPF48-leg-gc",
+    "city_slug": "seattle",
+    "listing_status": "duplicate",
+    "website_url": "https://www.hilton.com/en/hotels/sealxol-hotel-1000/?SEO_id=GMB-AMER-OL-SEALXOL&y_source=1_MjYwNjIwNDEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 591,
+    "name": "The Woodmark Hotel and Still Spa on Lake Washington",
+    "address": "1200 Carillon Point, Kirkland, WA 98033, USA",
+    "place_id": "ChIJ2_L9biwTkFQRCMXqMf-4_e0",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.thewoodmark.com/"
+  },
+  {
+    "id": 592,
+    "name": "Hyatt at Olive 8",
+    "address": "1635 8th Ave, Seattle, WA 98101, USA",
+    "place_id": "ChIJ4bhONLVqkFQRcwS1O0KlbOM",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/en-US/hotel/washington/hyatt-at-olive-8/seahs?src=corp_lclb_google_seo_seahs&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 593,
+    "name": "Lotte Hotel Seattle",
+    "address": "809 5th Ave, Seattle, WA 98104, USA",
+    "place_id": "ChIJl3yvuRJrkFQRa1ze_XPfDFo",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.lottehotelseattle.com/?utm_source=google&utm_medium=organic&utm_campaign=business_listing"
+  },
+  {
+    "id": 594,
+    "name": "Grand Hyatt Seattle",
+    "address": "721 Pine St, Seattle, WA 98101, USA",
+    "place_id": "ChIJPaRbJbVqkFQR2GRoeJYqWrU",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/grand-hyatt/en-US/seagh-grand-hyatt-seattle?src=corp_lclb_google_seo_seagh&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 595,
+    "name": "Four Seasons Hotel Seattle",
+    "address": "99 Union St, Seattle, WA 98101, USA",
+    "place_id": "ChIJsXC2QLJqkFQRVjAqYvY3XE0",
+    "city_slug": "seattle",
+    "listing_status": "duplicate",
+    "website_url": "https://www.fourseasons.com/seattle/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-sew-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 596,
+    "name": "The Alexis Royal Sonesta Hotel Seattle",
+    "address": "1007 1st Ave, Seattle, WA 98104, USA",
+    "place_id": "ChIJcRowyrFqkFQRB8nWycTD-mE",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.sonesta.com/royal-sonesta/wa/seattle/alexis-royal-sonesta-hotel-seattle?utm_source=google&utm_medium=organic&utm_campaign=gmb"
+  },
+  {
+    "id": 597,
+    "name": "Hyatt Regency Lake Washington at Seattle's Southport",
+    "address": "1053 Lake Washington Blvd N, Renton, WA 98056, USA",
+    "place_id": "ChIJcTnH_zxokFQRK-VP7sqgc48",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/en-US/hotel/washington/hyatt-regency-lake-washington-at-seattles-southport/searl"
+  },
+  {
+    "id": 598,
+    "name": "W Seattle",
+    "address": "1112 4th Ave, Seattle, WA 98101, USA",
+    "place_id": "ChIJT4UGXbFqkFQRFPtYh4fxIVk",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/seawh-w-seattle/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 599,
+    "name": "Inn at the WAC",
+    "address": "1325 6th Ave, Seattle, WA 98101, USA",
+    "place_id": "ChIJWYtiabRqkFQRLneAT1qAJNg",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "http://www.wac.net/"
+  },
+  {
+    "id": 600,
+    "name": "Hotel Ballard",
+    "address": "5216 Ballard Ave NW, Seattle, WA 98107, USA",
+    "place_id": "ChIJc8v5UsYVkFQRmARnp0afFmI",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "http://www.hotelballardseattle.com/"
+  },
+  {
+    "id": 601,
+    "name": "Seattle Athletic Club Northgate",
+    "address": "333 NE 97th St, Seattle, WA 98115, USA",
+    "place_id": "ChIJVxzAVv8TkFQRnIfhC4JEr44",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.sacng.com/"
+  },
+  {
+    "id": 602,
+    "name": "Float Seattle (Greenwood)",
+    "address": "111 NW 85th St, Seattle, WA 98117, USA",
+    "place_id": "ChIJS0ZjBOAVkFQRUf3nTw1pbg4",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.floatseattle.com/"
+  },
+  {
+    "id": 603,
+    "name": "Float Seattle (Greenlake)",
+    "address": "408 NE 70th St, Seattle, WA 98115, USA",
+    "place_id": "ChIJt4K3VGwUkFQR0J5H9YdkWBM",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.floatseattle.com/"
+  },
+  {
+    "id": 604,
+    "name": "Float Seattle (Bellevue)",
+    "address": "11101 NE 12th St, Bellevue, WA 98004, USA",
+    "place_id": "ChIJd--hlIxskFQR6d_GWx3vRJ8",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.floatseattle.com/"
+  },
+  {
+    "id": 606,
+    "name": "Golden Gardens Bathhouse",
+    "address": "8498 Seaview Pl NW, Seattle, WA 98117, USA",
+    "place_id": "ChIJLYQD1bsXkFQRe-zhTUI8eQg",
+    "city_slug": "seattle",
+    "listing_status": "hidden",
+    "website_url": "https://www.seattle.gov/parks/reserve/event-space-rentals/golden-gardens-bathhouse"
+  },
+  {
+    "id": 607,
+    "name": "Pritchard Beach Bath House",
+    "address": "8400 55th Ave S, Seattle, WA 98118, USA",
+    "place_id": "ChIJKQf1cQpCkFQRY_Wv-y4SPhk",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "http://www.seattle.gov/parks/reserve/event-space-rentals/pritchard-beach-bathhouse"
+  },
+  {
+    "id": 610,
+    "name": "Bouldering Project - Fremont",
+    "address": "3535 Interlake Ave N, Seattle, WA 98103, USA",
+    "place_id": "ChIJw1uKyMMVkFQRnRlmCHrfBj0",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://boulderingproject.com/location/fremont-upper-walls/"
+  },
+  {
+    "id": 612,
+    "name": "Magnuson Athletic Club",
+    "address": "7751 63rd Ave NE, Seattle, WA 98115, USA",
+    "place_id": "ChIJ72qaeaQTkFQREu3x5dO6u7w",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.macseattle.com/"
+  },
+  {
+    "id": 614,
+    "name": "Alki Beach Park Bathhouse Lawn Outdoor Event Space",
+    "address": "2701 Alki Ave SW, Seattle, WA 98116, USA",
+    "place_id": "ChIJt19IDIZAkFQRrmLn7DjpLzI",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.seattle.gov/parks/rentals-and-permits/indoor-event-rentals/alki-beach-bathhouse"
+  },
+  {
+    "id": 615,
+    "name": "Bouldering Project - Poplar",
+    "address": "900 Poplar Pl S, Seattle, WA 98144, USA",
+    "place_id": "ChIJV61LeJRqkFQRaaGeX7nIlss",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://boulderingproject.com/location/poplar/"
+  },
+  {
+    "id": 618,
+    "name": "Level Seattle - South Lake Union",
+    "address": "110 Boren Ave N, Seattle, WA 98109, USA",
+    "place_id": "ChIJJ3tgPKEVkFQRv9li74cCqPs",
+    "city_slug": "seattle",
+    "listing_status": "review",
+    "website_url": "https://www.stayinglevel.com/destinations/seattle/south-lake-union/"
+  },
+  {
+    "id": 621,
+    "name": "Sauna n Soak",
+    "address": "50 Railroad Ave, Edmonds, WA 98020, USA",
+    "place_id": "ChIJzzM5vYwbkFQRu7nN4jr3ZGk",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.saunansoak.com/"
+  },
+  {
+    "id": 622,
+    "name": "Elliott Bay Sauna & Hot Tub Co",
+    "address": "32510 Pacific Hwy S, Federal Way, WA 98003, USA",
+    "place_id": "ChIJpWpzPJxXkFQRh3S3VT9KvdA",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "http://www.elliottbayhottubco.com/rates.html"
+  },
+  {
+    "id": 624,
+    "name": "Lustre Infrared Sauna Studio",
+    "address": "27203 216th Ave SE #11, Maple Valley, WA 98038, USA",
+    "place_id": "ChIJfZOWtXFfkFQRwGk8MM6yLMU",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.lustreinfraredsauna.com/"
+  },
+  {
+    "id": 631,
+    "name": "Aesthetic Lab ",
+    "address": "132 West Houston Street, Second Floor New York, NY 10012",
+    "place_id": "ChIJVyk_mAlZwokR8RqPmvT1Azc",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.aestheticlab.nyc/"
+  },
+  {
+    "id": 633,
+    "name": "King Spa & Sauna",
+    "address": "809 Civic Center Drive, Niles, IL 60714",
+    "place_id": "ChIJzyQrI-TID4gR8mgPIjV1-Zo",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.kingspa.com/chicago/"
+  },
+  {
+    "id": 634,
+    "name": "AIRE Ancient Baths Chicago",
+    "address": "800 W Superior Street, Chicago, IL 60642",
+    "place_id": "ChIJ_5LpqjLTD4gR1hwh0I4nC1A",
+    "city_slug": "chicago",
+    "listing_status": "review",
+    "website_url": "https://beaire.com/en/aire-ancient-baths-chicago"
+  },
+  {
+    "id": 635,
+    "name": "Sky Spa Sauna",
+    "address": "1501 Busch Parkway, Buffalo Grove, IL 60089",
+    "place_id": "ChIJ2dKf8Gi_D4gR9vuOZIkH7U0",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://skyspasauna.com/"
+  },
+  {
+    "id": 636,
+    "name": "Life Time River North",
+    "address": "15 W Chicago Avenue, Chicago, IL 60654",
+    "place_id": "ChIJlWSLZw3TD4gRylDQmEzfEHk",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/il/river-north-one-chicago.html"
+  },
+  {
+    "id": 637,
+    "name": "Eastend",
+    "address": "1132 W Fulton Market, Chicago, IL 60607",
+    "place_id": "ChIJXWH5aUktDogRA-3UMVgaQmw",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://practiceeastend.com/"
+  },
+  {
+    "id": 638,
+    "name": "Perspire Sauna Studio",
+    "address": "3320 N Broadway, Chicago, IL 60657",
+    "place_id": "ChIJO4kJtZLTD4gRNox9mayJMFU",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/il/lakeview/"
+  },
+  {
+    "id": 639,
+    "name": "SweatHouz Old Town",
+    "address": "1439 N Wells Street, Chicago, IL 60610",
+    "place_id": "ChIJzw5EDTjTD4gRCULGQIpbTNA",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/old-town-book-now/"
+  },
+  {
+    "id": 640,
+    "name": "Ethos",
+    "address": "3620 N Lincoln Avenue, Chicago, IL 60613",
+    "place_id": "ChIJb0aFS6nTD4gRlWkC7TeCDYM",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://ethostrainingchi.com/"
+  },
+  {
+    "id": 641,
+    "name": "Midtown Athletic Club",
+    "address": "2444 N Elston Avenue, Chicago, IL 60647",
+    "place_id": "ChIJZ-BKTe3SD4gREwEALPt1OfQ",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.midtown.com/locations/chicago/"
+  },
+  {
+    "id": 642,
+    "name": "FFC Gold Coast",
+    "address": "1030 N Clark Street, Chicago, IL 60610",
+    "place_id": "ChIJwbFKjU7TD4gREEALQK76pJ8",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://ffc.com/club-locations/gold-coast/"
+  },
+  {
+    "id": 643,
+    "name": "Steamworks Chicago",
+    "address": "3246 N Halsted Street, Chicago, IL 60657",
+    "place_id": "ChIJebfiQK_TD4gRCV3dYmG8UPI",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.steamworksbaths.com/chicago"
+  },
+  {
+    "id": 644,
+    "name": "Lost Language Sauna",
+    "address": "4510 N Ravenswood Avenue, Chicago, IL 60640",
+    "place_id": "ChIJg6dBidTTD4gRcRdrkJ3wi4k",
+    "city_slug": "chicago",
+    "listing_status": "review",
+    "website_url": "https://www.lostlanguagesauna.com"
+  },
+  {
+    "id": 645,
+    "name": "Four Seasons Chicago Spa",
+    "address": "120 E Delaware Place, Chicago, IL 60611",
+    "place_id": "ChIJm8-Nw1PTD4gRPGFqqWxjOkA",
+    "city_slug": "chicago",
+    "listing_status": "review",
+    "website_url": "https://www.fourseasons.com/chicago/spa/"
+  },
+  {
+    "id": 646,
+    "name": "Urban Oasis North Avenue",
+    "address": "939 W North Avenue, Chicago, IL 60642",
+    "place_id": "ChIJr5SI_iPTD4gREHv1jgytBq8",
+    "city_slug": "chicago",
+    "listing_status": "review",
+    "website_url": "https://urbanoasismassage.com/"
+  },
+  {
+    "id": 647,
+    "name": "Chuan Spa at The Langham",
+    "address": "330 N Wabash Avenue, Chicago, IL 60611",
+    "place_id": "ChIJa8l-R64sDogRh2hoYLkljv8",
+    "city_slug": "chicago",
+    "listing_status": "active",
+    "website_url": "https://www.langhamhotels.com/en/the-langham/chicago/wellness/chuan-spa/"
+  },
+  {
+    "id": 648,
+    "name": "Wi Spa",
+    "address": "2700 Wilshire Blvd, Los Angeles, CA 90057",
+    "place_id": "ChIJ33ySYnbHwoARD9qfzHI_DzQ",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://wispausa.com"
+  },
+  {
+    "id": 649,
+    "name": "Spa Palace",
+    "address": "620 S Union Ave, Los Angeles, CA 90017",
+    "place_id": "ChIJed4cA6THwoARY0N9kV5dYRA",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://spapalacela.com"
+  },
+  {
+    "id": 650,
+    "name": "Olympic Spa",
+    "address": "3915 W Olympic Blvd, Los Angeles, CA 90019",
+    "place_id": "ChIJj_xq6X_HwoARZfl0Vnmpl0g",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://olympicspala.com"
+  },
+  {
+    "id": 651,
+    "name": "Beverly Wellness Hot Springs",
+    "address": "308 N Oxford Ave, Los Angeles, CA 90004",
+    "place_id": "ChIJy18OnKO4woARgIvfExBDk7g",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://beverlywellnesshotsprings.com/"
+  },
+  {
+    "id": 652,
+    "name": "Crystal Spa",
+    "address": "3500 W 6th St, Suite 321, Los Angeles, CA 90020",
+    "place_id": "ChIJRfL4Qn3HwoARsxeZESGrPq8",
+    "city_slug": "la",
+    "listing_status": "review",
+    "website_url": "https://crystalspala.com"
+  },
+  {
+    "id": 653,
+    "name": "Aroma Spa & Sports",
+    "address": "3680 Wilshire Blvd, Suite 301, Los Angeles, CA 90010",
+    "place_id": "ChIJo_XTkYS4woARIsB3odDcOBc",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://aromaresort.com"
+  },
+  {
+    "id": 654,
+    "name": "Century Day Spa",
+    "address": "4120 W Olympic Blvd, Los Angeles, CA 90019",
+    "place_id": "ChIJO3X3s4y4woARcdInY2ScvgM",
+    "city_slug": "la",
+    "listing_status": "review",
+    "website_url": "https://centurydayspa.com"
+  },
+  {
+    "id": 655,
+    "name": "Daengki Spa",
+    "address": "4245 W 3rd St, Los Angeles, CA 90020",
+    "place_id": "ChIJL9qxFZm4woAR88IWJYr3JaU",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://daengkispa.com"
+  },
+  {
+    "id": 656,
+    "name": "Queen Spa & Sauna",
+    "address": "932 S Vermont Ave, Los Angeles, CA 90006",
+    "place_id": "ChIJFwgXXYLHwoARAGs8YlkErTw",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://queenspala.com"
+  },
+  {
+    "id": 657,
+    "name": "Voda Spa",
+    "address": "7700 Santa Monica Blvd, West Hollywood, CA 90046",
+    "place_id": "ChIJv_f1DNC-woARhabRPBoZcxE",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://vodaspa.com"
+  },
+  {
+    "id": 658,
+    "name": "The Raven Spa",
+    "address": "2910 Rowena Ave, Los Angeles, CA 90039",
+    "place_id": "ChIJLSyYns7AwoARsB-5WHxr2yY",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://theravenspa.com"
+  },
+  {
+    "id": 659,
+    "name": "Teddy's Hot House",
+    "address": "1915 Lincoln Blvd, Los Angeles, CA 90291",
+    "place_id": "ChIJUXTacPW7woARhdzhtfIF-TY",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://teddyshothouse.com"
+  },
+  {
+    "id": 660,
+    "name": "Riviera Health Spa",
+    "address": "3601 Lomita Blvd, Suite 100, Torrance, CA 90505",
+    "place_id": "ChIJe28plB9L3YARA1cjMDVdpEE",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://rivierakoreanspa.com"
+  },
+  {
+    "id": 661,
+    "name": "Spa Montage Beverly Hills",
+    "address": "225 N Canon Dr, Beverly Hills, CA 90210",
+    "place_id": "ChIJ7RAtscq7woARx6BVEtEtjg0",
+    "city_slug": "la",
+    "listing_status": "review",
+    "website_url": "https://montagehotels.com/beverlyhills/spa"
+  },
+  {
+    "id": 662,
+    "name": "Burke Williams Day Spa",
+    "address": "925 N La Brea Ave, Hollywood, CA 90038",
+    "place_id": "ChIJZ3QmPCq_woARB0Re8uk1NLc",
+    "city_slug": "la",
+    "listing_status": "review",
+    "website_url": "https://burkewilliams.com"
+  },
+  {
+    "id": 663,
+    "name": "CHICAGO BATH HOUSE",
+    "address": "1914 W Division St, Chicago, IL 60622, USA",
+    "place_id": "ChIJu1U9qsnSD4gRu1jZ4n1kTNY",
+    "city_slug": "chicago",
+    "listing_status": "review",
+    "website_url": "https://www.bathhousechicago.com/index.html"
+  },
+  {
+    "id": 664,
+    "name": "Watershed Spa",
+    "address": "514 2nd St SE, Minneapolis, MN 55414",
+    "place_id": "ChIJ2xjf2jIts1IRtDCt-6HbRVY",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "https://www.watershedspa.com"
+  },
+  {
+    "id": 665,
+    "name": "PORTAL Thermaculture",
+    "address": "3120 Excelsior Blvd, Minneapolis, MN 55416",
+    "place_id": "ChIJXVmCuMUn9ocRhgg3rnkyDA0",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.portalthermaculture.com"
+  },
+  {
+    "id": 666,
+    "name": "Embrace North",
+    "address": "811 SE 9th St, Minneapolis, MN 55414",
+    "place_id": "ChIJ__-_DyUn9ocRALXf1RtqgWk",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://embracenorth.com"
+  },
+  {
+    "id": 667,
+    "name": "Cedar & Stone at Four Seasons",
+    "address": "245 Hennepin Ave, Minneapolis, MN 55401",
+    "place_id": "ChIJqRZPqOwzs1IR4fmluJgJK2k",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "https://cedarandstonesauna.com/minneapolis"
+  },
+  {
+    "id": 668,
+    "name": "Sauna Strong",
+    "address": "4420 Drew Ave S, Minneapolis, MN 55410",
+    "place_id": "ChIJhUWBYQ4n9ocR00Q7XcrUkhs",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://saunastrong.com"
+  },
+  {
+    "id": 669,
+    "name": "The Yard at Superior Sauna & Steam",
+    "address": "4355 Nicollet Ave, Minneapolis, MN 55409",
+    "place_id": "ChIJ_6vWr_4n9ocRDtHaFgOYpk4",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://superiorsaunas.com/pages/events"
+  },
+  {
+    "id": 670,
+    "name": "612 Sauna Cooperative",
+    "address": "1221 Theodore Wirth Pkwy, Minneapolis, MN 55422",
+    "place_id": "ChIJR5VLsrQzs1IRMEuPIjnESD0",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://612saunasociety.com"
+  },
+  {
+    "id": 671,
+    "name": "Relaxing Healthy Center",
+    "address": "7827 Portland Ave S, Bloomington, MN 55420",
+    "place_id": "ChIJ_yO2v_Il9ocRi74pINAabDQ",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.relaxinghealthy.center"
+  },
+  {
+    "id": 672,
+    "name": "Aurora Spa",
+    "address": "1609 W Lake St, Minneapolis, MN 55408",
+    "place_id": "ChIJcUdAg1Yn9ocRpp3QgCQ6Rv0",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.auroraspaonline.com"
+  },
+  {
+    "id": 673,
+    "name": "Hewing Hotel Rooftop Spa",
+    "address": "300 N Washington Ave, Minneapolis, MN 55401",
+    "place_id": "ChIJZ46UXI8ys1IRX9CU03ozBKA",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "https://hewinghotel.com/rooftop/"
+  },
+  {
+    "id": 674,
+    "name": "Vita Day Spa",
+    "address": "5999 Rice Creek Pkwy, Suite 107, Shoreview, MN 55126",
+    "place_id": "ChIJs6_KyhIms1IR3fC_NhifaZo",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.vitadayspa.com"
+  },
+  {
+    "id": 676,
+    "name": "Löyly Sauna",
+    "address": "2713 SE 21st Ave, Portland, OR 97202",
+    "place_id": "ChIJ3QdQm3gKlVQRkdLimYiRWXA",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.loyly.net"
+  },
+  {
+    "id": 677,
+    "name": "Knot Springs Social Club",
+    "address": "33 NE 3rd Ave, Portland, OR 97232",
+    "place_id": "ChIJB9valqiglVQRYZgiKdVoL0I",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.knotsprings.com"
+  },
+  {
+    "id": 678,
+    "name": "The Everett House",
+    "address": "2927 NE Everett St, Portland, OR 97232",
+    "place_id": "ChIJaShRimOhlVQRZ0zzEc6jo4o",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.everetthousecommunityhealingcenter.com"
+  },
+  {
+    "id": 679,
+    "name": "Common Ground Wellness Cooperative",
+    "address": "5010 NE 33rd Ave, Portland, OR 97211",
+    "place_id": "ChIJVZWVrMCglVQRVzL2G9mKO3U",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.cgwc.org"
+  },
+  {
+    "id": 680,
+    "name": "CASCADA Thermal Springs",
+    "address": "1150 NE Alberta St, Portland, OR 97211",
+    "place_id": "ChIJ148ReI-nlVQRZNVS8Pfzf2c",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://cascada.me"
+  },
+  {
+    "id": 681,
+    "name": "Haven Forest Sauna",
+    "address": "9644 SW West Haven Dr, Portland, OR 97225",
+    "place_id": "ChIJJdc8MoMJlVQR1qQUrA1Iq7c",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "http://forestsaunapdx.com"
+  },
+  {
+    "id": 682,
+    "name": "Bear Banya",
+    "address": "2130 SE 96th Ave, Portland, OR 97216",
+    "place_id": "ChIJDdCCrRehlVQRA0Z_WY7fT4I",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.bearbanya.com"
+  },
+  {
+    "id": 683,
+    "name": "SaunaGlo",
+    "address": "1915 SE Jefferson St, Milwaukie, OR 97222",
+    "place_id": "ChIJX2Hv54x1lVQRaSK2IrTSXcw",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.saunaglo.com"
+  },
+  {
+    "id": 684,
+    "name": "Koti Sauna",
+    "address": "4128 SE Jefferson St, Milwaukie, OR 97222",
+    "place_id": "ChIJFapV7Cp1lVQR87Lm3SeE8UM",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.kotisauna.com"
+  },
+  {
+    "id": 685,
+    "name": "Pure Sweat Sauna Studio",
+    "address": "4019 N Williams Ave, Portland, OR 97227",
+    "place_id": "ChIJh3Uisy-nlVQRKvbb9C7uLEo",
+    "city_slug": "portland",
+    "listing_status": "review",
+    "website_url": "https://www.puresweatstudios.com/portland-or"
+  },
+  {
+    "id": 686,
+    "name": "Lloyd Athletic Club",
+    "address": "815 NE Halsey St, Portland, OR 97232",
+    "place_id": "ChIJDaFWq0ynlVQRZSLwseuGOtw",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://lloydathleticclub.com"
+  },
+  {
+    "id": 687,
+    "name": "RÖK Spas",
+    "address": "2025 17th St, Denver, CO 80202",
+    "place_id": "ChIJAfeU6d55bIcRhkQtys2CG24",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://rokspas.com/"
+  },
+  {
+    "id": 688,
+    "name": "Lake Steam Baths",
+    "address": "3540 W Colfax Ave, Denver, CO 80204",
+    "place_id": "ChIJRfjCsFeHa4cRzLaMRNosnz4",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://www.lakesteam.com/"
+  },
+  {
+    "id": 689,
+    "name": "Portal Thermaculture",
+    "address": "2949 Federal Blvd, Denver, CO 80211",
+    "place_id": "ChIJR7QL-rt5bIcR20PAeqDN8dI",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://www.portalthermaculture.com/"
+  },
+  {
+    "id": 690,
+    "name": "Garden Sauna",
+    "address": "1407 N Ogden St, Denver, CO 80218",
+    "place_id": "ChIJa6AlODR_bIcRMbsyqShEU5w",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://www.gardensaunadenver.com/"
+  },
+  {
+    "id": 691,
+    "name": "Red Rock Sauna",
+    "address": "4460 W 29th Ave, Denver, CO 80212",
+    "place_id": "ChIJOYutfKWZC0oRuYil2UnTrrA",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://redrocksauna.com/"
+  },
+  {
+    "id": 692,
+    "name": "The Cove",
+    "address": "1361 S Broadway, Denver, CO 80210",
+    "place_id": "ChIJn3Rgf-R_bIcRBvRpPd6EF1o",
+    "city_slug": "denver",
+    "listing_status": "hidden",
+    "website_url": "https://thecovesauna.com/"
+  },
+  {
+    "id": 693,
+    "name": "Sway Wellness Club — RiNo (formerly Upswell)",
+    "address": "3636 Blake St, Denver, CO 80205",
+    "place_id": "ChIJSYpObGF5bIcRFVlb08RlL8I",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://upswellstudio.com/"
+  },
+  {
+    "id": 694,
+    "name": "Havana Health Sauna",
+    "address": "2020 S Havana St, Aurora, CO 80014",
+    "place_id": "ChIJw0kutV19bIcRcgYj5miDUqo",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://www.havanahealthsauna.com/"
+  },
+  {
+    "id": 695,
+    "name": "Denver Sports Recovery",
+    "address": "2242 W 29th Ave, Denver, CO 80211",
+    "place_id": "ChIJawwfI5R4bIcR379YjUPn6iU",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://www.denversportsrecovery.com/"
+  },
+  {
+    "id": 696,
+    "name": "5 Star Salt Caves",
+    "address": "722 S Pearl St, Denver, CO 80209",
+    "place_id": "ChIJTZmsrv5-bIcRR3Fg9eloPJE",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://5starsaltcaves.com/"
+  },
+  {
+    "id": 697,
+    "name": "Sapa Spa & Wellness",
+    "address": "344 E 7th Ave, Denver, CO 80203",
+    "place_id": "ChIJKQH3nwwnuYQRUvx74B7wn44",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://sapa-spa.com/"
+  },
+  {
+    "id": 698,
+    "name": "SweatHouz — South Broadway",
+    "address": "2101 S Broadway, Denver, CO 80210",
+    "place_id": "ChIJjSKQ1vp_bIcRE25V3ev25-4",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/south-broadway-book-now/"
+  },
+  {
+    "id": 701,
+    "name": "NAOSU SAUNA",
+    "address": "3145 Larimer St, Denver, CO 80205, USA",
+    "place_id": "ChIJL6eMQh95bIcRNmVnsIVaGwA",
+    "city_slug": "denver",
+    "listing_status": "active",
+    "website_url": "https://naosusauna.com/"
+  },
+  {
+    "id": 702,
+    "name": "Löyly Sauna Lounge",
+    "address": "1210 W Clay St #18, Houston, TX 77019, USA",
+    "place_id": "ChIJ__4jVnvkLEARWpPp8R185CU",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.loylysaunalounge.com/"
+  },
+  {
+    "id": 703,
+    "name": "Sudor Sauna Studio",
+    "address": "3515 W Dallas St Suite 400, Houston, TX 77019, USA",
+    "place_id": "ChIJ2RKNlvXBQIYRzdKSzmthSgc",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.sudorsauna.com/"
+  },
+  {
+    "id": 704,
+    "name": "Perspire Sauna Studio",
+    "address": "1111 Shepherd Dr ste 500, Houston, TX 77007, USA",
+    "place_id": "ChIJ3R2G187HQIYRfM8X9-RW3lA",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/the-heights/"
+  },
+  {
+    "id": 705,
+    "name": "Spa World Houston - Korean Spa & Sauna",
+    "address": "929 Westgreen Blvd, Katy, TX 77450, USA",
+    "place_id": "ChIJXaceI7AnQYYRapUwtTXMEeo",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://spaworldhouston.com/?utm_source=googlebusinessprofile&utm_medium=organic&utm_campaign=google_business_profile"
+  },
+  {
+    "id": 706,
+    "name": "beem Light Sauna River Oaks",
+    "address": "2800 Kirby Dr suite b 116, Houston, TX 77098, USA",
+    "place_id": "ChIJAZym-kvBQIYR8GI-eIaUtGc",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://beemlightsauna.com/location/river-oaks"
+  },
+  {
+    "id": 707,
+    "name": "Restore Hyper Wellness",
+    "address": "1944 W Gray St, Houston, TX 77019, USA",
+    "place_id": "ChIJe46Cn7zAQIYRrLWC7MokfzY",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.restore.com/locations/tx-houston-river-oaks-tx007?utm_source=gmb&utm_medium=Yext&y_source=1_MzE2Mjk5MjktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 708,
+    "name": "Houston's Sauna & Spa",
+    "address": "903 Bay Area Blvd C, Houston, TX 77058, USA",
+    "place_id": "ChIJS5MSYUWdQIYRCF4JL8gXmcI",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "http://www.houstonsaunaspa.com/"
+  },
+  {
+    "id": 709,
+    "name": "The Spa & Fitness Center at Four Seasons Hotel Houston",
+    "address": "1300 Lamar St, Houston, TX 77010, USA",
+    "place_id": "ChIJeXAOyzy_QIYRaiFkdW-MCBQ",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.fourseasons.com/houston/spa/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-hfs-spa-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 710,
+    "name": "Mokara Spa",
+    "address": "4 Riverway Dr, Houston, TX 77056, USA",
+    "place_id": "ChIJ01CO_UjBQIYR7Yr4k2MkHXk",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.omnihotels.com/hotels/houston/spa?utm_source=gmblisting&utm_medium=organic"
+  },
+  {
+    "id": 711,
+    "name": "Oasis Moroccan Bath",
+    "address": "3208 S Shepherd Dr A, Houston, TX 77098, USA",
+    "place_id": "ChIJbZvUzHvBQIYRAD8bD6eXJKc",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://oasismoroccanbath.com/"
+  },
+  {
+    "id": 712,
+    "name": "Moroccan Hammam Spa & Bath حمام مغربي ٠",
+    "address": "6509 Westheimer Rd ste c, Houston, TX 77057, USA",
+    "place_id": "ChIJTeMfG3bDQIYRGe14Ce3Kdqc",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "http://www.thehammamspa.com/"
+  },
+  {
+    "id": 713,
+    "name": "Life Time",
+    "address": "1201 Main St, Houston, TX 77002, USA",
+    "place_id": "ChIJw_AAz9-_QIYRn5WhtcXjQuA",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/tx/greenstreet.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 714,
+    "name": "Restore Hyper Wellness",
+    "address": "2715 Bissonnet St Suite #140, Houston, TX 77005, USA",
+    "place_id": "ChIJo7foe2vBQIYRCyaYP3TDOik",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.restore.com/locations/tx-houston-west-university-tx012?utm_source=gmb&utm_medium=Yext&y_source=1_MzE2Mjk5MzQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 715,
+    "name": "The Spa at The Post Oak Hotel",
+    "address": "1600 W Loop S 5th Floor, Houston, TX 77027, USA",
+    "place_id": "ChIJLQCX01nBQIYRbSUOcWV-FCQ",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.thepostoakhotel.com/wellness/spa/"
+  },
+  {
+    "id": 717,
+    "name": "The Houstonian Hotel, Club & Spa",
+    "address": "111 N Post Oak Ln, Houston, TX 77024, USA",
+    "place_id": "ChIJ3_Hpw0rBQIYRsYcKgCYVm1o",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.houstonian.com/?utm_source=GMB&utm_medium=Search&utm_campaign=Hotel"
+  },
+  {
+    "id": 718,
+    "name": "Omni Houston Hotel",
+    "address": "4 Riverway Dr, Houston, TX 77056, USA",
+    "place_id": "ChIJ01CO_UjBQIYRkIIPxqlpUoU",
+    "city_slug": "houston",
+    "listing_status": "duplicate",
+    "website_url": "https://www.omnihotels.com/hotels/houston?utm_source=gmblisting&utm_medium=organic"
+  },
+  {
+    "id": 720,
+    "name": "Hotel ZaZa Houston Museum District",
+    "address": "5701 Main St, Houston, TX 77005, USA",
+    "place_id": "ChIJTeRJv4G_QIYRi40tu_gfEsk",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.hotelzaza.com/houston-museum-district?utm_campaign=Google%20My%20Business&utm_source=google&utm_medium=Local%20Search"
+  },
+  {
+    "id": 721,
+    "name": "Houston Grand Hotel - River Oaks",
+    "address": "1919 Briar Oaks Ln, Houston, TX 77027, USA",
+    "place_id": "ChIJ1wqP7D3BQIYRN9xCJrWmj9M",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/houlx-houston-grand-hotel-river-oaks/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 722,
+    "name": "Hotel ZaZa Houston Memorial City",
+    "address": "9787 Katy Fwy, Houston, TX 77024, USA",
+    "place_id": "ChIJxbHmZ5HEQIYRt2eCx7rSRwY",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.hotelzaza.com/houston-memorial-city?utm_campaign=Google%20My%20Business&utm_source=google&utm_medium=Local%20Search"
+  },
+  {
+    "id": 723,
+    "name": "Thompson Houston, by Hyatt",
+    "address": "1717 Allen Pkwy, Houston, TX 77019, USA",
+    "place_id": "ChIJPxTTzSG_QIYR8xhv1bdxMdI",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/thompson-hotels/en-US/iahth-thompson-houston?src=corp_lclb_google_seo_iahth&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 724,
+    "name": "Hilton Americas-Houston",
+    "address": "1600 Lamar St, Houston, TX 77010, USA",
+    "place_id": "ChIJS0Um9CK_QIYRMZIoGPpdjTE",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.hilton.com/en/hotels/houcvhh-hilton-americas-houston/?SEO_id=GMB-AMER-HH-HOUCVHH&y_source=1_MTIyMDc5OS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+  },
+  {
+    "id": 725,
+    "name": "JW Marriott Houston Downtown",
+    "address": "806 Main St, Houston, TX 77002, USA",
+    "place_id": "ChIJ0Rh_Hju_QIYRaJoxeqETHd8",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/houdj-jw-marriott-houston-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 726,
+    "name": "Four Seasons Hotel Houston",
+    "address": "1300 Lamar St, Houston, TX 77010, USA",
+    "place_id": "ChIJ3_iTyzy_QIYRxx2lem4-UTk",
+    "city_slug": "houston",
+    "listing_status": "duplicate",
+    "website_url": "https://www.fourseasons.com/houston/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-hfs-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 727,
+    "name": "The Laura Hotel, Houston Downtown, Autograph Collection",
+    "address": "1070 Dallas St, Houston, TX 77002, USA",
+    "place_id": "ChIJYZdED42_QIYRhM-eUoEpyRI",
+    "city_slug": "houston",
+    "listing_status": "duplicate",
+    "website_url": "https://www.marriott.com/en-us/hotels/houkd-the-laura-hotel-houston-downtown-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 729,
+    "name": "The Woodlands Waterway Marriott Hotel & Convention Center",
+    "address": "1601 Lake Robbins Dr, The Woodlands, TX 77380, USA",
+    "place_id": "ChIJj4KNf8A2R4YRn0xb4Y2z4X4",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/houmw-the-woodlands-waterway-marriott-hotel-and-convention-center/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 730,
+    "name": "Crowne Plaza Houston Med Ctr-Galleria Area by IHG",
+    "address": "2712 Southwest Fwy, Houston, TX 77098, USA",
+    "place_id": "ChIJFaq-RvHAQIYRkWjwi4nyTKw",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.ihg.com/crowneplaza/hotels/us/en/houston/hougp/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-US-_-HOUGP"
+  },
+  {
+    "id": 732,
+    "name": "Comfort Suites Houston IAH Airport - Beltway 8",
+    "address": "1350 N Sam Houston Pkwy E, Houston, TX 77032, USA",
+    "place_id": "ChIJlypi92i2QIYREhikIW9JlUU",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.choicehotels.com/texas/houston/comfort-suites-hotels/txa20?mc=llgoxxpx"
+  },
+  {
+    "id": 733,
+    "name": "La Quinta Inn & Suites by Wyndham Houston Energy Corridor",
+    "address": "2451 Shadow View Ln, Houston, TX 77077, USA",
+    "place_id": "ChIJL62i_PTcQIYRapyaafbK-mc",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.wyndhamhotels.com/laquinta/houston-texas/la-quinta-houston-energy-corridor/overview?CID=LC:6ysy27krtpcrqev:53182&iata=00093796"
+  },
+  {
+    "id": 734,
+    "name": "True REST Float Spa",
+    "address": "5190 Buffalo Speedway, Houston, TX 77005, USA",
+    "place_id": "ChIJWbUY_fjAQIYRbJ6Ei5sCeLI",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.truerest.com/houston"
+  },
+  {
+    "id": 735,
+    "name": "The Spa at The Laura Hotel",
+    "address": "1070 Dallas St, Houston, TX 77002, USA",
+    "place_id": "ChIJQSuRjfu_QIYRD4nit8kMG78",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://thelauraspa.com/"
+  },
+  {
+    "id": 736,
+    "name": "UHD Wellness and Success Center",
+    "address": "1000 Naylor St, Houston, TX 77002, USA",
+    "place_id": "ChIJ-6prIYq_QIYR4fdbBkRl_Os",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.uhd.edu/sssl/sports-fitness/"
+  },
+  {
+    "id": 737,
+    "name": "Life Time",
+    "address": "1 Healthy Way, Houston, TX 77046, USA",
+    "place_id": "ChIJITHJ0hrBQIYRA-qBeNAYXUY",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/tx/greenway.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 739,
+    "name": "Equinox River Oaks",
+    "address": "4444 Westheimer Rd, Houston, TX 77027, USA",
+    "place_id": "ChIJv_D3aRTBQIYRyidaq5KZRog",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.equinox.com/clubs/texas/riveroaks?cid=gmb"
+  },
+  {
+    "id": 741,
+    "name": "Life Time",
+    "address": "5100 W Alabama St, Houston, TX 77056, USA",
+    "place_id": "ChIJe0YosG7BQIYRtU1xC1yQaOg",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/tx/galleria-tennis-houston.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 742,
+    "name": "Gibbs Recreation and Wellness Center",
+    "address": "6100 Main St, Houston, TX 77005, USA",
+    "place_id": "ChIJ3V8CR3vAQIYR2WHOXhByqO8",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "http://recreation.rice.edu/"
+  },
+  {
+    "id": 743,
+    "name": "Memorial Athletic Club and Aquatic Center",
+    "address": "14690 Memorial Dr, Houston, TX 77079, USA",
+    "place_id": "ChIJb-l6cIPbQIYReGBhMmTrrOE",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "http://www.fitmac.com/"
+  },
+  {
+    "id": 744,
+    "name": "Memorial Athletic Club for Women",
+    "address": "14633 Memorial Dr, Houston, TX 77079, USA",
+    "place_id": "ChIJ-eDe6oPbQIYRlEYGHWVve-U",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://fitmac.com/"
+  },
+  {
+    "id": 745,
+    "name": "Tech Sauna Spa",
+    "address": "21777 Merchants Way #330, Katy, TX 77449, USA",
+    "place_id": "ChIJO1yfpycnQYYRi_UB5laXTH8",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.techsaunaspa.com/"
+  },
+  {
+    "id": 746,
+    "name": "Restore Hyper Wellness",
+    "address": "23116 Cinco Ranch Blvd, Katy, TX 77494, USA",
+    "place_id": "ChIJMeoQ4HshQYYR3el7GJVk-f4",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.restore.com/locations/tx-katy-tx014?utm_source=gmb&utm_medium=Yext&y_source=1_MzE2Mjk5MzUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 748,
+    "name": "Villa Sport Athletic Club",
+    "address": "9930 Gaston Rd, Katy, TX 77494, USA",
+    "place_id": "ChIJT4pBJuMhQYYR7Fp85zT0DFo",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.villasport.com/cinco-ranch/"
+  },
+  {
+    "id": 749,
+    "name": "Restore Hyper Wellness",
+    "address": "15890 Southwest Fwy # 200, Sugar Land, TX 77478, USA",
+    "place_id": "ChIJM7Fp1urmQIYR_rl5_fR60MM",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.restore.com/locations/tx-sugar-land-tx004?utm_source=gmb&utm_medium=Yext&y_source=1_MzE2Mjk5MjYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 750,
+    "name": "Life Time",
+    "address": "1331 Hwy 6, Sugar Land, TX 77478, USA",
+    "place_id": "ChIJSR5XiMbmQIYR9RHyZ16IXDI",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/tx/sugar-land.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 751,
+    "name": "TheVillageEnergySpa Wellness & Meditation Center - UNIFYD Healing Center",
+    "address": "12440 Emily Ct store 903, Sugar Land, TX 77478, USA",
+    "place_id": "ChIJ7c2uJKTnQIYRYscPibLDao0",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.villageenergyspa.com/"
+  },
+  {
+    "id": 752,
+    "name": "Life Spa and Salon",
+    "address": "1331 Hwy 6, Sugar Land, TX 77478, USA",
+    "place_id": "ChIJV0S6gMbmQIYRyTrJW9otALg",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://my.lifetime.life/clubs/tx/sugar-land/services/lifespa.html"
+  },
+  {
+    "id": 754,
+    "name": "Perspire Sauna Studio",
+    "address": "10720 Kuykendahl Rd Ste C2, The Woodlands, TX 77381, USA",
+    "place_id": "ChIJse7mG4UxR4YRStECrHvaTIM",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/tx/the-woodlands/"
+  },
+  {
+    "id": 755,
+    "name": "beem Light Sauna - The Woodlands, Tx",
+    "address": "6700 Woodlands Pkwy #130, The Woodlands, TX 77382, USA",
+    "place_id": "ChIJJYC-anUxR4YRaWsnrFYxq7k",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.beemlightsauna.com/location/the-woodlands"
+  },
+  {
+    "id": 756,
+    "name": "Blissful Waters Float & Wellness Center",
+    "address": "2408 Timberloch Pl suite D4, The Woodlands, TX 77380, USA",
+    "place_id": "ChIJVVWV5sk2R4YR5jdSWjvW7To",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://blissfulwatersfloat.com/"
+  },
+  {
+    "id": 757,
+    "name": "Whole Body Cryo-Salt-Sauna-massage-body contouring",
+    "address": "26730 Interstate 45 N, Spring, TX 77386, USA",
+    "place_id": "ChIJ1Yd_N5A2R4YR8hPCey3OZlI",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "http://www.wholebodytherapies.com/"
+  },
+  {
+    "id": 758,
+    "name": "Villa Sport Athletic Club",
+    "address": "4141 Technology Forest Blvd, The Woodlands, TX 77381, USA",
+    "place_id": "ChIJ14pJpNUwR4YRptOqaSDJQaY",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.villasport.com/the-woodlands/"
+  },
+  {
+    "id": 759,
+    "name": "The Woodlands® Resort, Curio Collection by Hilton",
+    "address": "2301 N Millbend Dr, The Woodlands, TX 77380, USA",
+    "place_id": "ChIJtRKe-as2R4YRoYiSSt9qMjg",
+    "city_slug": "houston",
+    "listing_status": "review",
+    "website_url": "https://www.hilton.com/en/hotels/iahwrqq-the-woodlands-resort/?SEO_id=GMB-AMER-QQ-IAHWRQQ&y_source=1_Mjc3Mjg5MTctNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 760,
+    "name": "Life Time",
+    "address": "9000 Six Pines Dr, Shenandoah, TX 77380, USA",
+    "place_id": "ChIJeSb8S8A3R4YR0PDELWYSIeY",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/tx/shenandoah.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 763,
+    "name": "Quapaw Baths & Spa",
+    "address": "413 Central Ave, Hot Springs National Park, AR 71901, USA",
+    "place_id": "ChIJ-73AeAcrzYcRfOs6SWymLOA",
+    "city_slug": "houston",
+    "listing_status": "hidden",
+    "website_url": "http://quapawbaths.com/"
+  },
+  {
+    "id": 764,
+    "name": "Buckstaff Bathhouse",
+    "address": "509 Central Ave, Hot Springs, AR 71901, USA",
+    "place_id": "ChIJ-73AeAcrzYcRw588v_jg_rQ",
+    "city_slug": "houston",
+    "listing_status": "hidden",
+    "website_url": "https://buckstaffbaths.com/"
+  },
+  {
+    "id": 765,
+    "name": "The Old Roman Bath House",
+    "address": "2 S Washington St, Berkeley Springs, WV 25411, USA",
+    "place_id": "ChIJ-0VDcooTyokRkm_qdPb6EHo",
+    "city_slug": "houston",
+    "listing_status": "hidden",
+    "website_url": "https://wvstateparks.com/park/berkeley-springs-state-park/"
+  },
+  {
+    "id": 776,
+    "name": "Hastings Spa Reflexology Sauna",
+    "address": "766 E Hastings St, Vancouver, BC V6A 1R5, Canada",
+    "place_id": "ChIJGx1sdW1xhlQRUe6wICTT-Ek",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://hastingsspa.com/"
+  },
+  {
+    "id": 777,
+    "name": "Kolm Kontrast",
+    "address": "525 W 8th Ave, Vancouver, BC V5Z 1C6, Canada",
+    "place_id": "ChIJlfwKXg1zhlQRUiRUpMiCV2Y",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://kolmkontrast.com/?UTM_source=GMB_listing&UTM_medium=organic"
+  },
+  {
+    "id": 778,
+    "name": "Steamworks Baths Vancouver",
+    "address": "123 W Pender St, Vancouver, BC V6B 1S5, Canada",
+    "place_id": "ChIJXwgPO4FxhlQR4VwkBZ0dCqo",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.steamworksbaths.com/"
+  },
+  {
+    "id": 779,
+    "name": "The Good Sauna",
+    "address": "Container Brewing, 1216 Franklin St, Vancouver, BC V6A 1K1, Canada",
+    "place_id": "ChIJ0-wTV4txhlQRaZTsi0QDXoE",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "http://www.thegoodsauna.com/"
+  },
+  {
+    "id": 780,
+    "name": "Float House Vancouver",
+    "address": "70 W Cordova St, Vancouver, BC V6B 1C9, Canada",
+    "place_id": "ChIJi2Iq5XlxhlQRyHaA5LbCeW8",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "http://www.floathouse.ca/"
+  },
+  {
+    "id": 781,
+    "name": "Equinox West Georgia Street",
+    "address": "1131 W Georgia St, Vancouver, BC V6E 3G4, Canada",
+    "place_id": "ChIJqYQr8IBxhlQRgjKMZbjT0XA",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.equinox.com/clubs/canada/vancouver/westgeorgiast"
+  },
+  {
+    "id": 782,
+    "name": "Art of Sauna (Massage & Wellness Spa)",
+    "address": "7818 6th St, Burnaby, BC V3N 4N8, Canada",
+    "place_id": "ChIJ12AkKcN3hlQRMeGDlyxzyy4",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://artofsauna.ca/"
+  },
+  {
+    "id": 783,
+    "name": "Vancouver Sauna",
+    "address": "155 1st St E, North Vancouver, BC V7L 1B2, Canada",
+    "place_id": "ChIJr5Al54lwhlQRola_WTPy1uo",
+    "city_slug": "vancouver",
+    "listing_status": "hidden",
+    "website_url": "http://vancouversauna.ca/"
+  },
+  {
+    "id": 784,
+    "name": "Miraj Hammam Spa",
+    "address": "1495 W 6th Ave, Vancouver, BC V6H 4G1, Canada",
+    "place_id": "ChIJzWM5gshzhlQR__mXRd2KFUw",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "http://www.mirajhammam.com/"
+  },
+  {
+    "id": 785,
+    "name": "Halsa Float Spa- Kitsilano, Vancouver",
+    "address": "2028 W 4th Ave, Vancouver, BC V6J 1M9, Canada",
+    "place_id": "ChIJa5BHK7RzhlQRaDgkLphyUmQ",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://halsa.ca/"
+  },
+  {
+    "id": 786,
+    "name": "The Finnish Sauna",
+    "address": "60001 Squamish Valley Rd, Squamish, BC V0N 1H0, Canada",
+    "place_id": "ChIJX5PyVm5zhlQRPku8lGBHy2g",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.thefinnishsauna.ca/squamish"
+  },
+  {
+    "id": 787,
+    "name": "Pan Pacific Vancouver",
+    "address": "999 Canada Pl #300, Vancouver, BC V6C 3B5, Canada",
+    "place_id": "ChIJ18-j2oJxhlQRnsW7wcnQG1E",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.panpacific.com/en/hotels-and-resorts/pp-vancouver.html?utm_source=google&utm_medium=business_listing&utm_campaign=googlemybusiness"
+  },
+  {
+    "id": 788,
+    "name": "The Westin Bayshore, Vancouver",
+    "address": "1601 Bayshore Dr., Vancouver, BC V6G 2V4, Canada",
+    "place_id": "ChIJrxk4oohxhlQRf7dlfHOvbq8",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/yvrwi-the-westin-bayshore-vancouver/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 789,
+    "name": "Georgian Court Hotel, WorldHotels Elite",
+    "address": "773 Beatty St, Vancouver, BC V6B 2M4, Canada",
+    "place_id": "ChIJNao9SXxxhlQRHO2SUhKSaFA",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.georgiancourthotelvancouver.com/"
+  },
+  {
+    "id": 790,
+    "name": "Rosewood Hotel Georgia",
+    "address": "801 W Georgia St, Vancouver, BC V6C 1P7, Canada",
+    "place_id": "ChIJgQmKXX9xhlQRXmNfRsbZ4w4",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.rosewoodhotels.com/en/hotel-georgia-vancouver/offers"
+  },
+  {
+    "id": 791,
+    "name": "Loden Hotel",
+    "address": "1177 Melville St, Vancouver, BC V6E 4C4, Canada",
+    "place_id": "ChIJc0kRT4FxhlQRlW6SuJBUJE4",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "http://theloden.com/"
+  },
+  {
+    "id": 792,
+    "name": "Hyatt Regency Vancouver",
+    "address": "655 Burrard St, Vancouver, BC V6C 2R7, Canada",
+    "place_id": "ChIJ0xgBlYFxhlQR37h9Wi6s02Q",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/hyatt-regency/en-US/yvrrv-hyatt-regency-vancouver?src=corp_lclb_google_seo_yvrrv&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 793,
+    "name": "Hyatt Vancouver Downtown Alberni",
+    "address": "1128 W Georgia St, Vancouver, BC V6E 0A8, Canada",
+    "place_id": "ChIJh5zwBIFxhlQR_QjeJp-g8AU",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.hyatt.com/hyatt-hotels/en-US/yvrph-hyatt-vancouver-downtown-alberni?src=corp_lclb_google_seo_yvrph&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 794,
+    "name": "Seaside Hotel North Vancouver - An Executive Hotel",
+    "address": "125 Victory Ship Way #130, North Vancouver, BC V7L 0G5, Canada",
+    "place_id": "ChIJHwLe1PtxhlQRrj-tAEyOB1E",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "http://seasidehotelvancouver.com/"
+  },
+  {
+    "id": 795,
+    "name": "Paradox Vancouver",
+    "address": "1161 W Georgia St, Vancouver, BC V6E 0C6, Canada",
+    "place_id": "ChIJ6yR2F4FxhlQR1HIg6IrTok4",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "http://www.paradoxhotels.com/vancouver"
+  },
+  {
+    "id": 796,
+    "name": "Sutton Place Hotel Vancouver",
+    "address": "845 Burrard St, Vancouver, BC V6Z 2K6, Canada",
+    "place_id": "ChIJafZgg8dzhlQR-hTVpjumrmg",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.suttonplace.com/vancouver?utm_source=google&utm_medium=maps&utm_campaign=vancouver"
+  },
+  {
+    "id": 798,
+    "name": "Level Vancouver Yaletown - Seymour",
+    "address": "1022 Seymour St, Vancouver, BC V6B 0G1, Canada",
+    "place_id": "ChIJH3lbwNVzhlQRb_ceWGtYqM0",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.stayinglevel.com/destinations/vancouver/seymour/"
+  },
+  {
+    "id": 799,
+    "name": "Coast Coal Harbour Vancouver Hotel by APA",
+    "address": "1180 W Hastings St, Vancouver, BC V6E 4R5, Canada",
+    "place_id": "ChIJJbA--INxhlQRvSmmOz3pfFQ",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.coasthotels.com/coast-coal-harbour-vancouver-hotel-by-apa"
+  },
+  {
+    "id": 800,
+    "name": "La Grande Résidence at Sutton Place Hotel Vancouver",
+    "address": "855 Burrard St, Vancouver, BC V6Z 2K6, Canada",
+    "place_id": "ChIJFXu7BoBxhlQRuYwcJCpCDhs",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.suttonplace.com/la-grande-residence?utm_source=google&utm_medium=maps&utm_campaign=vancouver_la_grande_residence"
+  },
+  {
+    "id": 801,
+    "name": "the DOUGLAS, Autograph Collection",
+    "address": "45 Smithe St, Vancouver, BC V6B 0R3, Canada",
+    "place_id": "ChIJEXO2cX1xhlQR0HS-Wy_Vqxk",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/yvrps-the-douglas-autograph-collection/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 802,
+    "name": "Ritual Urban Retreat - Wellness studio Yoga, Pilates, Sound Bath, Breathwork",
+    "address": "689 Denman St, Vancouver, BC V6G 2L3, Canada",
+    "place_id": "ChIJPwA3Wz5xhlQRMGwCBbj-uiU",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.ritualurbanretreat.com/"
+  },
+  {
+    "id": 807,
+    "name": "Drift Sauna",
+    "address": "17110 Parkinson Rd, Port Renfrew, BC V0S 1K0, Canada",
+    "place_id": "ChIJz0MyKGjRjlQRI9iIi5l5fSg",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.pacificgatewaymarina.ca/drift"
+  },
+  {
+    "id": 808,
+    "name": "Uptown Sauna House",
+    "address": "414 W 23rd St, Vancouver, WA 98660, USA",
+    "place_id": "ChIJocE6sXyplVQRE6E0U13oSiY",
+    "city_slug": "portland",
+    "listing_status": "active",
+    "website_url": "https://www.uptownsaunahouse.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=18051325068117505311"
+  },
+  {
+    "id": 810,
+    "name": "Obsidian Athletic Club",
+    "address": "949 3rd St W #125, North Vancouver, BC V7P 3P7, Canada",
+    "place_id": "ChIJezQrZcxxhlQRiFcWnk4QK0A",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "http://obsidianathleticclub.com/"
+  },
+  {
+    "id": 811,
+    "name": "Fitness 2000 Athletic Club",
+    "address": "9304 Salish Ct, Burnaby, BC V3J 7B5, Canada",
+    "place_id": "ChIJfeJ_CTB4hlQRu1IoDqXF-mk",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "http://fitness2000.ca/"
+  },
+  {
+    "id": 814,
+    "name": "Absolute Spa at River Rock Casino Resort",
+    "address": "8811 River Rd, Richmond, BC V6X 3P8, Canada",
+    "place_id": "ChIJoQrfp5x1hlQRicDInfJ2TL0",
+    "city_slug": "vancouver",
+    "listing_status": "review",
+    "website_url": "https://www.absolutespa.com/river-rock-casino-resort/"
+  },
+  {
+    "id": 818,
+    "name": "Löyly Floating Sauna",
+    "address": "275 Queens Quay W, Toronto, ON M5V 1A2, Canada",
+    "place_id": "ChIJS34fElM1K4gR-QJPhMiAodY",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.loylyfloatingsauna.ca/toronto-1"
+  },
+  {
+    "id": 819,
+    "name": "Steamworks Baths",
+    "address": "540 Church St, Toronto, ON M4Y 2E1, Canada",
+    "place_id": "ChIJs7wDL7M0K4gRC0uidQzK8W0",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "http://www.swbaths.ca/"
+  },
+  {
+    "id": 820,
+    "name": "AIRE Ancient Baths Toronto",
+    "address": "Side Door, 510A Front St W, Toronto, ON M5V 1B8, Canada",
+    "place_id": "ChIJ8Z04a_JtZYcRywLsYNT5e88",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://beaire.com/en/aire-ancient-baths-toronto"
+  },
+  {
+    "id": 821,
+    "name": "Othership Yorkville",
+    "address": "110 Bloor St W, Toronto, ON M5S 2W7, Canada",
+    "place_id": "ChIJUS2HkIs1K4gR6mRrnqwpaX0",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.othership.us/"
+  },
+  {
+    "id": 822,
+    "name": "Othership Adelaide",
+    "address": "425 Adelaide St W, Toronto, ON M5V 3C1, Canada",
+    "place_id": "ChIJbyKxum41K4gRenoEfdsHrqo",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "http://www.othership.us/adelaide"
+  },
+  {
+    "id": 823,
+    "name": "Hammam Spa (King West)",
+    "address": "602 King St W, Toronto, ON M5V 1M6, Canada",
+    "place_id": "ChIJBXrMXt40K4gRMXDfeVIucgA",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://hammamspa.ca/"
+  },
+  {
+    "id": 824,
+    "name": "Equinox Bay Street",
+    "address": "199 Bay St., Toronto, ON M5L 1G5, Canada",
+    "place_id": "ChIJs5ItnjLL1IkRdPZ9f_UvDpw",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.equinox.com/clubs/toronto/bayst?cid=gmb"
+  },
+  {
+    "id": 825,
+    "name": "Miraj Hammam Spa",
+    "address": "188 University Ave, Toronto, ON M5H 0A3, Canada",
+    "place_id": "ChIJi0ZX_tE0K4gRo8c-F5R8Ktk",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://mirajhammamtoronto.com/"
+  },
+  {
+    "id": 826,
+    "name": "Element Outdoor Sauna",
+    "address": "257 Danforth Ave, Toronto, ON M4K 1N2, Canada",
+    "place_id": "ChIJAYSh0hzN1IkR4IN4bP1pZtM",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "http://www.elementoutdoorsauna.com/"
+  },
+  {
+    "id": 827,
+    "name": "SPLASH STEAM AND SAUNA",
+    "address": "1610 Dundas St W, Toronto, ON M6K 1T8, Canada",
+    "place_id": "ChIJXayw7VE0K4gRSbn_j3cWJbY",
+    "city_slug": "toronto",
+    "listing_status": "hidden",
+    "website_url": "https://splashsteamandsauna.com/"
+  },
+  {
+    "id": 828,
+    "name": "Banya Richmond Hill",
+    "address": "13110 Yonge St #1, Richmond Hill, ON L4E 1A3, Canada",
+    "place_id": "ChIJvUEISsfVKogR3YTuVg-GKQM",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://banyarichmondhill.ca/"
+  },
+  {
+    "id": 829,
+    "name": "South-Western Bathhouse",
+    "address": "2200 Dundas St E, Mississauga, ON L4X 2V3, Canada",
+    "place_id": "ChIJJWLgegM4K4gROqWXj7McBOQ",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "http://banya.ca/"
+  },
+  {
+    "id": 830,
+    "name": "Steamul Sauna Richmond Hill",
+    "address": "9688 Leslie St, Richmond Hill, ON L4B 4C4, Canada",
+    "place_id": "ChIJp6Oow9AqK4gRXhR9ZLYeec0",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://steamulsauna.com/"
+  },
+  {
+    "id": 831,
+    "name": "Hammam Spa by Céla",
+    "address": "2901 Bayview Avenue Bayview Village Shopping Centre, North York, ON M2K 1E6, Canada",
+    "place_id": "ChIJ51F9EqAtK4gRbgNa7GkDPS4",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "http://www.hammamspa.ca/"
+  },
+  {
+    "id": 832,
+    "name": "Old Mill Toronto Hotel",
+    "address": "9 Old Mill Rd, Etobicoke, ON M8X 1G5, Canada",
+    "place_id": "ChIJh2leSPU2K4gRyl33gw24rxQ",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://oldmilltorontohotel.com/"
+  },
+  {
+    "id": 833,
+    "name": "Hotel X Toronto, a Destination by Hyatt Hotel",
+    "address": "111 Princes' Blvd, Toronto, ON M6K 3C3, Canada",
+    "place_id": "ChIJ_-Chkho1K4gRpn1nMNMp0CM",
+    "city_slug": "toronto",
+    "listing_status": "duplicate",
+    "website_url": "https://www.hyatt.com/destination-by-hyatt/en-US/tordh-hotel-x-toronto?src=corp_lclb_google_seo_tordh&utm_source=google&utm_medium=organic&utm_campaign=lmr"
+  },
+  {
+    "id": 834,
+    "name": "InterContinental Toronto Centre by IHG",
+    "address": "225 Front St W, Toronto, ON M5V 2X3, Canada",
+    "place_id": "ChIJsaKz-NM0K4gRhHHTYt3SZps",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.ihg.com/intercontinental/hotels/us/en/toronto/yyztc/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-CA-_-YYZTC"
+  },
+  {
+    "id": 835,
+    "name": "Executive Hotel Cosmopolitan Toronto",
+    "address": "8 Colborne St, Toronto, ON M5E 1E1, Canada",
+    "place_id": "ChIJ9VBjeDLL1IkR0cbQyZDDhAA",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.cosmotoronto.com/"
+  },
+  {
+    "id": 836,
+    "name": "The Omni King Edward Hotel",
+    "address": "37 King St E, Toronto, ON M5C 1E9, Canada",
+    "place_id": "ChIJ4z93DtkwK4gREn_Ps_Y7Cfs",
+    "city_slug": "toronto",
+    "listing_status": "duplicate",
+    "website_url": "https://www.omnihotels.com/hotels/toronto-king-edward?utm_source=gmblisting&utm_medium=organic"
+  },
+  {
+    "id": 837,
+    "name": "The St. Regis Toronto",
+    "address": "325 Bay St., Toronto, ON M5H 4G3, Canada",
+    "place_id": "ChIJOaZGKvTL1IkR8aw3x1f3Ukc",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/yyzxr-the-st-regis-toronto/overview/?cid=NAT_google_hotel_url"
+  },
+  {
+    "id": 838,
+    "name": "The Ritz-Carlton, Toronto",
+    "address": "181 Wellington St W, Toronto, ON M5V 0A1, Canada",
+    "place_id": "ChIJgwWVR9E0K4gR1sDNta9PIL0",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.ritzcarlton.com/en/hotels/yyzrz-the-ritz-carlton-toronto/overview/?cid=NAT_google_hotel_url"
+  },
+  {
+    "id": 839,
+    "name": "Four Seasons Hotel Toronto",
+    "address": "60 Yorkville Ave, Toronto, ON M4W 0A4, Canada",
+    "place_id": "ChIJ9RKx2KQ0K4gRT1k8DuHyJkM",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.fourseasons.com/toronto/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-tfy-hre-mid-seo-na&utm_content=na-na&utm_term=na"
+  },
+  {
+    "id": 840,
+    "name": "The Ivy At Verity",
+    "address": "111d Queen St E, Toronto, ON M5C 1S2, Canada",
+    "place_id": "ChIJMbvGqzbL1IkRjqFPAz9B6aI",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.theivyatverity.com/"
+  },
+  {
+    "id": 841,
+    "name": "The Hazelton Hotel Toronto",
+    "address": "118 Yorkville Ave, Toronto, ON M5R 1H5, Canada",
+    "place_id": "ChIJMWEgGqU0K4gRm6sRCvT5vQY",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.thehazeltonhotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=the-hazelton-hotel-toronto"
+  },
+  {
+    "id": 843,
+    "name": "Delta Hotels Toronto Airport & Conference Centre",
+    "address": "655 Dixon Rd, Etobicoke, ON M9W 1J3, Canada",
+    "place_id": "ChIJyfqo4fM5K4gRX5suhd81C50",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/yyzda-delta-hotels-toronto-airport-and-conference-centre/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 845,
+    "name": "Sheraton Parkway Toronto North Hotel & Suites",
+    "address": "600 Hwy 7, Richmond Hill, ON L4B 1B2, Canada",
+    "place_id": "ChIJO08zIUsrK4gRmlLiMy08naQ",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/yyzsi-sheraton-parkway-toronto-north-hotel-and-suites/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 848,
+    "name": "Float Toronto",
+    "address": "1159 Queen St W, Toronto, ON M6J 1J4, Canada",
+    "place_id": "ChIJ4bcro6o1K4gR1km9RvkKQX4",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://float-toronto.com/"
+  },
+  {
+    "id": 849,
+    "name": "Mokara Spa at OMNI King Edward Hotel",
+    "address": "37 King St E, Toronto, ON M5C 1E9, Canada",
+    "place_id": "ChIJN78oMBfL1IkR4efw_7bs3To",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.omnihotels.com/hotels/toronto-king-edward/spa?utm_source=gmblisting&utm_medium=organic"
+  },
+  {
+    "id": 850,
+    "name": "Sound Baths & Somatics by Jungle Flower",
+    "address": "52 St Lawrence St, Toronto, ON M5A 3N1, Canada",
+    "place_id": "ChIJwZYQhZU1K4gRfPnDB-2U1jw",
+    "city_slug": "toronto",
+    "listing_status": "hidden",
+    "website_url": "https://linktr.ee/jungleflowerwellness"
+  },
+  {
+    "id": 851,
+    "name": "Toronto Sauna Festival",
+    "address": "550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
+    "place_id": "ChIJF9JQDV3N1IkRoWKnTaG4OHI",
+    "city_slug": "toronto",
+    "listing_status": "seasonal_closed",
+    "website_url": "https://www.torontosaunafestival.com/"
+  },
+  {
+    "id": 852,
+    "name": "Totum Life Science @ The St. Regis Hotel",
+    "address": "325 Bay St. 31st floor, Toronto, ON M5H 4G3, Canada",
+    "place_id": "ChIJq6qqNc00K4gRDDAIJpuc8z8",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://totum.ca/"
+  },
+  {
+    "id": 853,
+    "name": "One King West Hotel & Residence",
+    "address": "1 King St W, Toronto, ON M5H 1A1, Canada",
+    "place_id": "ChIJG74DgzLL1IkRu7-_ro1TbdY",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.onekingwest.com/"
+  },
+  {
+    "id": 854,
+    "name": "Equinox Yorkville",
+    "address": "55 Avenue Rd, Toronto, ON M5R 1B9, Canada",
+    "place_id": "ChIJe0prWaQ0K4gROWkeqai0foE",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://www.equinox.com/clubs/canada/toronto/yorkville?cid=gmb"
+  },
+  {
+    "id": 855,
+    "name": "Spa by Valmont at The Hazelton Hotel",
+    "address": "118 Yorkville Ave, Toronto, ON M5R 1C2, Canada",
+    "place_id": "ChIJQ71W2KQ0K4gRCUyMcp4gfcM",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "https://thehazeltonhotel.com/wellness/"
+  },
+  {
+    "id": 858,
+    "name": "Kikospace - Sound Baths + Instrument Shop with Kiko",
+    "address": "2104 Dundas St W, Toronto, ON M6R 1W9, Canada",
+    "place_id": "ChIJ3QZBlYA1K4gRaqvPXq430Fg",
+    "city_slug": "toronto",
+    "listing_status": "hidden",
+    "website_url": "http://kikosounds.com/"
+  },
+  {
+    "id": 859,
+    "name": "Guerlain Spa at Hotel X Toronto",
+    "address": "111 Princes' Blvd, Toronto, ON M6K 3C3, Canada",
+    "place_id": "ChIJ7yJqkbw1K4gR-rk1MVhGf_M",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "http://spa.hotelxtoronto.com/"
+  },
+  {
+    "id": 861,
+    "name": "Water Qube Spa & Sauna",
+    "address": "7501 Woodbine Ave Unit 4B, Markham, ON L3R 2W1, Canada",
+    "place_id": "ChIJKWfVjJ3U1IkRkrXOkxe3WD4",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "http://waterq.ca/"
+  },
+  {
+    "id": 864,
+    "name": "Ryt Saunas",
+    "address": "160 Finchdene Square Unit 11, Scarborough, ON M1X 1B2, Canada",
+    "place_id": "ChIJCSjCeqbX1IkROPwA_XxRTTw",
+    "city_slug": "toronto",
+    "listing_status": "hidden",
+    "website_url": "https://www.rytsaunas.ca/"
+  },
+  {
+    "id": 868,
+    "name": "West End Athletic Club",
+    "address": "283 Bering Ave, Etobicoke, ON M8Z 3A5, Canada",
+    "place_id": "ChIJ6Z1uW7c3K4gRCbxjGh6spS4",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://westendac.com/"
+  },
+  {
+    "id": 869,
+    "name": "PowerHouse Gym Mississauga",
+    "address": "3450 Ridgeway Dr Unit #17, Mississauga, ON L5L 0A2, Canada",
+    "place_id": "ChIJtxArALVDK4gRUl8i16-RYSA",
+    "city_slug": "toronto",
+    "listing_status": "review",
+    "website_url": "http://powerhousegymmississauga.ca/"
+  },
+  {
+    "id": 873,
+    "name": "Float Valley",
+    "address": "5261 Hwy 7 C102, Markham, ON L3P 1B8, Canada",
+    "place_id": "ChIJ_cxJEHrW1IkR4BFsH-r3ElA",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://floatvalley.com/?utm_source=gmb&utm_medium=maps&utm_campaign=google"
+  },
+  {
+    "id": 874,
+    "name": "Unionville Athletic Club",
+    "address": "8500 Warden Ave., Markham, ON L6G 1A5, Canada",
+    "place_id": "ChIJsxyc41fU1IkREQJeObFdRP8",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.unionvilleac.com/"
+  },
+  {
+    "id": 879,
+    "name": "Perspire Sauna Studio",
+    "address": "3331 S La Cienega Blvd, Los Angeles, CA 90016, USA",
+    "place_id": "ChIJLVX_1165woAR5kTDhpYphUU",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ca/culver-city"
+  },
+  {
+    "id": 880,
+    "name": "Burbank Infrared Sauna",
+    "address": "2310 W Burbank Blvd, Burbank, CA 91506, USA",
+    "place_id": "ChIJt4qj116VwoAR2arht3PejAs",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://burbankinfraredsauna.com/"
+  },
+  {
+    "id": 881,
+    "name": "Elev8 Infrared Sauna Studio",
+    "address": "8130 W 3rd St, Los Angeles, CA 90048, USA",
+    "place_id": "ChIJoWK-WgC5woARDxuCTz3VMyk",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.elev8infrared.com/"
+  },
+  {
+    "id": 882,
+    "name": "Restore Hyper Wellness",
+    "address": "4635 Admiralty Way Suite 101, Marina Del Rey, CA 90292, USA",
+    "place_id": "ChIJdYhy46G7woARUwiW0En2Dm0",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://www.restore.com/locations/ca-marina-del-rey-ca016?utm_source=gmb&utm_medium=Yext&y_source=1_ODAwNDQ3MTktNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 883,
+    "name": "Love Your Body: ICOONE, Endermologie, Endospheres, Red Light Therapy, Microcurrent, Infrared Sauna",
+    "address": "1106 N La Cienega Blvd #207, West Hollywood, CA 90069, USA",
+    "place_id": "ChIJcZKWN7q-woARSz-xH8gANzI",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://loveyourbodystudios.com/"
+  },
+  {
+    "id": 884,
+    "name": "IcePass Cold Plunge & Sauna @ Blue Republic Crossfit",
+    "address": "3328 Pico Blvd, Santa Monica, CA 90405, USA",
+    "place_id": "ChIJmw9lMmK7woAR83Raaql2sf4",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.icepassla.com/"
+  },
+  {
+    "id": 885,
+    "name": "IcePass Cold Plunge & Sauna Club & Saba Cafe",
+    "address": "12912 Venice Blvd., Los Angeles, CA 90066, USA",
+    "place_id": "ChIJFXt2hy67woARE1intyl6KZ8",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.icepassla.com/"
+  },
+  {
+    "id": 886,
+    "name": "RVIVL",
+    "address": "12746 W Jefferson Blvd Suite 3-3110, Playa Vista, CA 90094, USA",
+    "place_id": "ChIJiXyy6K6xwoAR84AacdREH-4",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://rvivl.co/"
+  },
+  {
+    "id": 890,
+    "name": "Perspire Sauna Studio",
+    "address": "924 Montana Ave, Santa Monica, CA 90403, USA",
+    "place_id": "ChIJy0dD57SlwoARmy4OBrWvyCU",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://www.perspiresaunastudio.com/ca/santa-monica"
+  },
+  {
+    "id": 891,
+    "name": "Restore Hyper Wellness",
+    "address": "1031 Montana Ave, Santa Monica, CA 90403, USA",
+    "place_id": "ChIJBbh-pcSlwoAR-i6AU1DydJU",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://www.restore.com/locations/ca-santa-monica-ca025?utm_source=gmb&utm_medium=Yext&y_source=1_Nzg4OTMyMzUtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+  },
+  {
+    "id": 892,
+    "name": "Perspire Sauna Studio",
+    "address": "11819 Wilshire Blvd Ste 207, Los Angeles, CA 90025, USA",
+    "place_id": "ChIJl3J_Clm7woARG4D2RZCDZNQ",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ca/brentwood"
+  },
+  {
+    "id": 893,
+    "name": "Red Diamond Yoga + Infrared Sauna",
+    "address": "11924 W Washington Blvd Suite A, Los Angeles, CA 90066, USA",
+    "place_id": "ChIJSZBYH4a6woARds0idUj26rg",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://www.reddiamondyoga.com/"
+  },
+  {
+    "id": 895,
+    "name": "Haute Infrared Studio",
+    "address": "3704 Park Pl, Montrose, CA 91020, USA",
+    "place_id": "ChIJTet0KxXrwoARuNqIZBZVvFQ",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "http://hauteinfraredstudio.com/"
+  },
+  {
+    "id": 896,
+    "name": "Cedar and Stone Nordic Sauna — Minneapolis",
+    "address": "245 Hennepin Ave, Minneapolis, MN 55401, USA",
+    "place_id": "ChIJw6ygi2Izs1IR-skW7Bgr-Rk",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "https://cedarandstonesauna.com/minneapolis"
+  },
+  {
+    "id": 898,
+    "name": "Perspire Sauna Studio",
+    "address": "7808 Main St, Maple Grove, MN 55369, USA",
+    "place_id": "ChIJPXvUVGxJs1IRGzomuTUDY2s",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/mn/maple-grove/"
+  },
+  {
+    "id": 899,
+    "name": "Sauna Camp",
+    "address": "3425 Ihduhapi Trail, Loretto, MN 55357, USA",
+    "place_id": "ChIJaexzzpYD9ocRcTCPqJmaYSA",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "http://saunacamps.com/"
+  },
+  {
+    "id": 901,
+    "name": "St. Croix Sauna",
+    "address": "6428 Manning Ave N, Stillwater, MN 55082, USA",
+    "place_id": "ChIJ_W98Ay3f94cRydDWWZjduTA",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.stcroixsauna.com/"
+  },
+  {
+    "id": 902,
+    "name": "Cedar and Stone Nordic Sauna",
+    "address": "800 W Railroad St, Duluth, MN 55802, USA",
+    "place_id": "ChIJgXugbLVTrlIR5ZT6jCVfd0I",
+    "city_slug": "minneapolis",
+    "listing_status": "hidden",
+    "website_url": "https://cedarandstonesauna.com/"
+  },
+  {
+    "id": 903,
+    "name": "Perspire Sauna Studio",
+    "address": "3225 Vicksburg Ln N suite a, Plymouth, MN 55447, USA",
+    "place_id": "ChIJ1ZBT-3FLs1IRES0WOC5mZ68",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/mn/plymouth/"
+  },
+  {
+    "id": 904,
+    "name": "Life Time",
+    "address": "600 N 1st Ave, Minneapolis, MN 55403, USA",
+    "place_id": "ChIJe1j2u5Eys1IR31kGana1fnA",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/mn/minneapolis-target-center.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club"
+  },
+  {
+    "id": 906,
+    "name": "Saunable",
+    "address": "860 Cliff Rd, Eagan, MN 55123, USA",
+    "place_id": "ChIJJ_ul56ldcQwRn2_g1V3pRq4",
+    "city_slug": "minneapolis",
+    "listing_status": "review",
+    "website_url": "http://www.saunable.com/"
+  },
+  {
+    "id": 909,
+    "name": "LÜTSAUNA",
+    "address": "9743 Humboldt Ave S Rear Unit, Bloomington, MN 55431, USA",
+    "place_id": "ChIJz5kCn9kn9ocRwWWB4NblFZI",
+    "city_slug": "minneapolis",
+    "listing_status": "hidden",
+    "website_url": "https://www.lutsauna.com/"
+  },
+  {
+    "id": 910,
+    "name": "beem® Light Sauna Excelsior",
+    "address": "355 2nd St suite 400, Excelsior, MN 55331, USA",
+    "place_id": "ChIJpeiygAAd9ocR1ZyqvS25CiU",
+    "city_slug": "minneapolis",
+    "listing_status": "active",
+    "website_url": "https://beemlightsauna.com/locations/excelsior/"
+  },
+  {
+    "id": 913,
+    "name": "Duluth Family Sauna",
+    "address": "18 N 1st Ave E, Duluth, MN 55802, USA",
+    "place_id": "ChIJGWm5kb9SrlIR7EzkfRvspsw",
+    "city_slug": "minneapolis",
+    "listing_status": "hidden",
+    "website_url": "https://duluthsauna.com/"
+  },
+  {
+    "id": 914,
+    "name": "Kove Studio East Village",
+    "address": "268 E 7th St, New York, NY 10009",
+    "place_id": "ChIJ37aNselZwokR08dHzsPE4BE",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://kove.studio"
+  },
+  {
+    "id": 915,
+    "name": "Kove Studio Williamsburg",
+    "address": "189 N 9th St, Brooklyn, NY 11211",
+    "place_id": "ChIJHRh5TmdZwokRXj6_FGcZFr0",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://kove.studio"
+  },
+  {
+    "id": 916,
+    "name": "Othership Williamsburg",
+    "address": "25 Kent Ave, Brooklyn, NY 11249, USA",
+    "place_id": "ChIJGakjPLVZwokRVwUuwN_dxkU",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://othership.us/williamsburg"
+  },
+  {
+    "id": 917,
+    "name": "Perspire Sauna Studio Flatiron",
+    "address": "50 W 23rd St, New York, NY 10010, USA",
+    "place_id": "ChIJZRUpK31ZwokRelH9J1ARTN4",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/ny/flatiron/"
+  },
+  {
+    "id": 918,
+    "name": "Bathhouse Atlantic Ave",
+    "address": "540 Atlantic Ave, Brooklyn, NY 11217, USA",
+    "place_id": "ChIJv0mlV4JbwokRHAw1FiNWnKI",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.abathhouse.com/atlantic-ave"
+  },
+  {
+    "id": 919,
+    "name": "Sage + Sound",
+    "address": "1481 3rd Ave, New York, NY 10028, USA",
+    "place_id": "ChIJ03-PM7hZwokR5T8Vop9drIo",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://www.sage-sound.com/"
+  },
+  {
+    "id": 921,
+    "name": "Healing Spa Woori NY",
+    "address": "157-16B Northern Blvd, Flushing, NY 11354, USA",
+    "place_id": "ChIJCfpAkyVgwokRxS-LjDiCXgY",
+    "city_slug": "nyc",
+    "listing_status": "review",
+    "website_url": "https://healingspa.nyc/"
+  },
+  {
+    "id": 922,
+    "name": "Sui Spa",
+    "address": "180 6th Ave, New York, NY 10013, USA",
+    "place_id": "ChIJA9R9q9VZwokR0gr7pUhcIrc",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "http://www.suiyoga.com/"
+  },
+  {
+    "id": 923,
+    "name": "Avanto Cold Plunge & Sauna",
+    "address": "1612 W Ute Blvd Ste 108B, Park City, UT 84098, USA",
+    "place_id": "ChIJO_i2bnRrUocRhicWvn8tbos",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://avantoparkcity.com/"
+  },
+  {
+    "id": 924,
+    "name": "Silver Mountain Sports Club & Spa",
+    "address": "2080 Gold Dust Ln STE. B, Park City, UT 84060, USA",
+    "place_id": "ChIJfZjCdlxtUocRyQNOzkWpr0E",
+    "city_slug": "park-city",
+    "listing_status": "hidden",
+    "website_url": "http://www.silvermountainspa.com/#new-page"
+  },
+  {
+    "id": 925,
+    "name": "Center For Better Living | Float Spa and Massage",
+    "address": "1912 Sidewinder Dr Ste. 107, Park City, UT 84060, USA",
+    "place_id": "ChIJbYXQNZNtUocRkyFo0uhi34E",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://enlighten-wellness.com/"
+  },
+  {
+    "id": 926,
+    "name": "The Spa at Stein Eriksen Lodge",
+    "address": "7700 Stein Way, Park City, UT 84060, USA",
+    "place_id": "ChIJ0yfqoNlyUocRM9ADDZjbpAA",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "http://www.steinlodge.com/spa/?utm_source=local-directories&utm_medium=organic&utm_campaign=travelclick-localconnect"
+  },
+  {
+    "id": 927,
+    "name": "Soho Saunas",
+    "address": "2002 W Soldier Holw Ln, Midway, UT 84049, USA",
+    "place_id": "ChIJL9HHcGSLTYcR8M8Xqs-GpwQ",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.sohosaunas.com/"
+  },
+  {
+    "id": 928,
+    "name": "Wasatch Mountain Sauna",
+    "address": "1281 Warm Springs Rd, Midway, UT 84049, USA",
+    "place_id": "ChIJQ_YJ5S91UocRpHbery9kn8E",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "http://www.wasatchmountainsauna.com/"
+  },
+  {
+    "id": 929,
+    "name": "Westgate Park City Resort & Spa",
+    "address": "3000 Canyons Resort Dr, Park City, UT 84098, USA",
+    "place_id": "ChIJ7-7pOjNsUocREikUnVe_18U",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.westgateresorts.com/hotels/utah/park-city/westgate-park-city-resort/?y_source=1_OTc1MjIwOS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D"
+  },
+  {
+    "id": 930,
+    "name": "Montage Deer Valley",
+    "address": "9100 Marsac Ave, Park City, UT 84060, USA",
+    "place_id": "ChIJX4wqEkJzUocROz0EtRH_Q4o",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.montage.com/deervalley/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile&utm_content=website_button"
+  },
+  {
+    "id": 931,
+    "name": "The Chateaux Deer Valley",
+    "address": "7815 Royal St, Park City, UT 84060, USA",
+    "place_id": "ChIJ4eHHktlyUocRdBL9hhJKIJ0",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.the-chateaux.com/?utm_source=local-directories&utm_medium=organic&utm_campaign=travelclick-localconnect"
+  },
+  {
+    "id": 932,
+    "name": "Hatu Plunge Spa",
+    "address": "1095 S Main St, Heber City, UT 84032, USA",
+    "place_id": "ChIJSRoo0_L1TYcRDM_ALUSQ828",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "http://hatuspa.com/"
+  },
+  {
+    "id": 933,
+    "name": "Orangetheory Fitness",
+    "address": "1678 Redstone Center Dr, Park City, UT 84098, USA",
+    "place_id": "ChIJ6cBqDHRsUocRYMtyeOeG0JA",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.orangetheory.com/en-us/locations/park-city-utah-0518?utm_medium=seo&utm_source=gg&utm_term=corporate&utm_campaign=soci"
+  },
+  {
+    "id": 934,
+    "name": "Black Diamond Lodge",
+    "address": "2280 Deer Valley Dr E, Park City, UT 84060, USA",
+    "place_id": "ChIJrwrrAstyUocRvTJRGAJdpQc",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.deervalley.com/plan-your-trip/hotels-lodging/black-diamond-lodge?utm_source=google&utm_medium=organic&utm_campaign=gbp-black-diamond-lodge&utm_content=website-link"
+  },
+  {
+    "id": 935,
+    "name": "The St. Regis Deer Valley",
+    "address": "2300 Deer Valley Dr E, Park City, UT 84060, USA",
+    "place_id": "ChIJ4dpTziQNUocRziUpSCuW9gk",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/slcxr-the-st-regis-deer-valley/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 936,
+    "name": "Silverado Lodge",
+    "address": "2669 Canyons Resort Dr, Park City, UT 84098, USA",
+    "place_id": "ChIJu7YYrjVsUocR-x7C0CBfl0w",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.parkcitymountain.com/Plan-Your-Trip/stay/details/silverado-lodge?location=50016553"
+  },
+  {
+    "id": 937,
+    "name": "Canyon Haus by All Seasons Resort Lodging",
+    "address": "2670 Canyons Resort Dr, Park City, UT 84098, USA",
+    "place_id": "ChIJNwRxpjttUocR4ggOFMzhqTo",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.canyonhausparkcity.com/"
+  },
+  {
+    "id": 938,
+    "name": "Grand Summit Hotel",
+    "address": "4000 Canyons Resort Dr, Park City, UT 84098, USA",
+    "place_id": "ChIJMVFWfTRsUocR5pil2nATN-M",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.parkcitymountain.com/"
+  },
+  {
+    "id": 939,
+    "name": "Marriott's Summit Watch",
+    "address": "780 Main St, Park City, UT 84060, USA",
+    "place_id": "ChIJacPUyqJyUocR_hr0AC_TWQs",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.marriott.com/en-us/hotels/slcvi-marriotts-summit-watch/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  },
+  {
+    "id": 940,
+    "name": "The Spa at Zermatt",
+    "address": "784 Resort Dr, Midway, UT 84049, USA",
+    "place_id": "ChIJYdA0rzl1UocRG-j5XyRtb2E",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://zermattresort.com/utah-spa-resorts/the-spa/"
+  },
+  {
+    "id": 941,
+    "name": "Homestead Midway Utah",
+    "address": "700 Homestead Dr, Midway, UT 84049, USA",
+    "place_id": "ChIJA4iPK711UocRdUvH9Y-tMM8",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://homesteadmidwayutah.com/"
+  },
+  {
+    "id": 942,
+    "name": "Zermatt Utah Resort & Spa",
+    "address": "784 W Resort Dr, Midway, UT 84049, USA",
+    "place_id": "ChIJUdUo0zl1UocRynZg5mmD434",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://zermattresort.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb-midway-utah"
+  },
+  {
+    "id": 943,
+    "name": "Black Rock Mountain Resort",
+    "address": "909 W Peace Tree Trail., Heber City, UT 84032, USA",
+    "place_id": "ChIJRcUMr_0TUocRmhI0Ezz0hcI",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "https://www.blackrockmountainresort.com/"
+  },
+  {
+    "id": 944,
+    "name": "Invited Inn Bed & Breakfast",
+    "address": "1045 N, Homestead Dr, Midway, UT 84049, USA",
+    "place_id": "ChIJmaqmAzp1UocRJtk__G_bEe4",
+    "city_slug": "park-city",
+    "listing_status": "review",
+    "website_url": "http://www.invitedinn.com/"
+  },
+  {
+    "id": 945,
+    "name": "Anytime Fitness",
+    "address": "1099 S Main St Ste 160, Heber City, UT 84032, USA",
+    "place_id": "ChIJ3f0B0pf1TYcRfGtS0v2HsLY",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.anytimefitness.com/locations/heber-city-utah-5611/?utm_source=google&utm_medium=organic-businesslisting&utm_campaign=gbp-listing&utm_content=6511"
+  },
+  {
+    "id": 946,
+    "name": "Saunawelt European Sauna House",
+    "address": "18313A Egret Bay Blvd, Houston, TX 77058",
+    "place_id": "ChIJG2DAh72dQIYRDSxO_xQpGiM",
+    "city_slug": "houston",
+    "listing_status": "active",
+    "website_url": "https://www.saunawelt.com/"
+  },
+  {
+    "id": 947,
+    "name": "Circle Wellness Seattle",
+    "address": "1326 N Northlake Way, Seattle, WA 98103",
+    "place_id": "ChIJv1UKeeYVkFQRya5MBtw7I1o",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://circlewellnessspas.com/locations/seattle/"
+  },
+  {
+    "id": 948,
+    "name": "Remedy Place SoHo",
+    "address": "11 Greene St, New York, NY 10013",
+    "place_id": "ChIJE4Zm12FZwokRujB68vExqV8",
+    "city_slug": "nyc",
+    "listing_status": "active",
+    "website_url": "https://www.remedyplace.com/clubs/soho"
+  },
+  {
+    "id": 949,
+    "name": "Remedy Place West Hollywood",
+    "address": "8305 Sunset Blvd, West Hollywood, CA 90069",
+    "place_id": "ChIJhw7fURm_woARvFIQjJ7XGMM",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://www.remedyplace.com/clubs/weho"
+  },
+  {
+    "id": 950,
+    "name": "The Spa Hyu",
+    "address": "1140 Coiner Ct, City of Industry, CA 91748",
+    "place_id": "ChIJbw-l_Fsqw4AR4ZPjyhnx9j4",
+    "city_slug": "la",
+    "listing_status": "active",
+    "website_url": "https://kspala.com/"
+  },
+  {
+    "id": 951,
+    "name": "Sauna Moon",
+    "address": "2665 Alki Ave SW, Seattle, WA 98116",
+    "place_id": "ChIJicl7zTxBkFQRksoQpvk_q34",
+    "city_slug": "seattle",
+    "listing_status": "active",
+    "website_url": "https://www.hotrockssaunaclub.com/"
+  },
+  {
+    "id": 952,
+    "name": "Sauna Public",
+    "address": "1952 E 2700 S, Salt Lake City, UT 84106",
+    "place_id": "ChIJ2_6rK9thUocRl0EXAqUzgag",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.saunapublic.com/"
+  },
+  {
+    "id": 953,
+    "name": "Glow SLC",
+    "address": "730 W 900 S, Salt Lake City, UT 84104",
+    "place_id": "ChIJq44Mnbj1UocRF1LpLg7MUk0",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.glowslc.com/"
+  },
+  {
+    "id": 954,
+    "name": "Elemntal Wellness",
+    "address": "360 W Broadway #102, Salt Lake City, UT 84101",
+    "place_id": "ChIJx59JKrZhUocRqrWoTSOt6_I",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://elemntalwellness.com/"
+  },
+  {
+    "id": 955,
+    "name": "SWTHZ Sugar House",
+    "address": "1140 Wilmington Ave, Salt Lake City, UT 84106",
+    "place_id": "ChIJLYMV25iLUocRr6GyoK7wB70",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/sugar-house-book-now/"
+  },
+  {
+    "id": 956,
+    "name": "SLT Gym",
+    "address": "358 S 300 E, Salt Lake City, UT 84111",
+    "place_id": "ChIJnUkudgD1UocR4tU25Ll4f1A",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.sltgym.com/dropin"
+  },
+  {
+    "id": 957,
+    "name": "PLUNJ Salt Lake",
+    "address": "51 W Utopia Ave PLUNJ, South Salt Lake, UT 84115",
+    "place_id": "ChIJdQ3tBcGLUocR_IxXX8wj1-o",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.plunj.co/locations/salt-lake"
+  },
+  {
+    "id": 958,
+    "name": "Perspire Sauna Studio Holladay",
+    "address": "2250 E Murray Holladay Rd #106, Holladay, UT 84117",
+    "place_id": "ChIJOcvwggxjUocRKLrReGBr1No",
+    "city_slug": "park-city",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/locations/holladay"
+  },
+  {
+    "id": 959,
+    "name": "SANA",
+    "address": "211 Geary Ave, Toronto, ON M6H 2C1, Canada",
+    "place_id": "ChIJvaL3FwU1K4gR3xM0h0PDMUY",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.sanasana.ca/info"
+  },
+  {
+    "id": 960,
+    "name": "Trove Wellbeing",
+    "address": "426 Adelaide St W, Toronto, ON M5V 0M8, Canada",
+    "place_id": "ChIJI_lzILk1K4gRJSiw_mnsU1Q",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://trovewellbeing.com/infrared-sauna-and-cold-plunge/"
+  },
+  {
+    "id": 961,
+    "name": "Alter College West",
+    "address": "860 College St, Toronto, ON M6H 1A2, Canada",
+    "place_id": "ChIJ9976Omo1K4gRtmdVAP2mohU",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.alterwellness.ca/"
+  },
+  {
+    "id": 962,
+    "name": "Alter Leslieville",
+    "address": "988 Queen St E, Toronto, ON M4M 1K1, Canada",
+    "place_id": "ChIJ64roAevL1IkR2O6qwK2LV-Q",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.alterwellness.ca/"
+  },
+  {
+    "id": 963,
+    "name": "Tonic Spa at The Well",
+    "address": "Terrace Level, Sweat and Tonic at The Well, 486 Front St W Unit SF 32 and 33, Toronto, ON M5V 0V2, Canada",
+    "place_id": "ChIJtbzpgmU1K4gRm4YfjDdwyhY",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://sweatandtonic.com/pages/spa"
+  },
+  {
+    "id": 964,
+    "name": "RCVRI Toronto",
+    "address": "8 Mercer St, Toronto, ON M5V 0C4, Canada",
+    "place_id": "ChIJgzwNa6c1K4gRpA5F7ddxdWE",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.rcvri.co/en-ca/toronto/"
+  },
+  {
+    "id": 965,
+    "name": "10XTO Contrast Zone",
+    "address": "107 Princes' Blvd, Toronto, ON M6K 3C3, Canada",
+    "place_id": "ChIJzXHVjBo1K4gRZXGYUsIFXig",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.10xto.com/toronto-hot-cold-contrast-therapy"
+  },
+  {
+    "id": 966,
+    "name": "Tality Wellness Kitsilano",
+    "address": "3719 W Broadway, Vancouver, BC V6R 2B9, Canada",
+    "place_id": "ChIJrwpMt1pzhlQRWOE9kKRncuw",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.talitywellness.ca/locations/kitsilano"
+  },
+  {
+    "id": 967,
+    "name": "Tality Wellness Mount Pleasant",
+    "address": "Floor 5, 107 E 3rd Ave Buzzer 501, Vancouver, BC V5T 1C7, Canada",
+    "place_id": "ChIJfUgd10NxhlQRreBLzdPsNZI",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.talitywellness.ca/locations/mount-pleasant"
+  },
+  {
+    "id": 968,
+    "name": "Tality Wellness Shipyards",
+    "address": "125 Victory Ship Way Unit 240, North Vancouver, BC V7L 0B2, Canada",
+    "place_id": "ChIJ1wOln11xhlQRhnPA4_Ncn4I",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.talitywellness.ca/locations/shipyards"
+  },
+  {
+    "id": 969,
+    "name": "Tevah Wellness",
+    "address": "955 Pacific Blvd Unit 955, Vancouver, BC V6B 0P5, Canada",
+    "place_id": "ChIJj1nDWn1xhlQRzNRoh_a0oWQ",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.tevahwellness.com/location"
+  },
+  {
+    "id": 970,
+    "name": "AetherHaus",
+    "address": "1768 Davie St, Vancouver, BC V6G 1W2, Canada",
+    "place_id": "ChIJuZzhNq1zhlQRBbCsGo6Lfso",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://www.aetherhaus.ca/"
+  },
+  {
+    "id": 971,
+    "name": "Circle Wellness Granville Island",
+    "address": "1297 Johnston St, Vancouver, BC V6H 3R9, Canada",
+    "place_id": "ChIJPQElRGdxhlQRcIaheqTIUWQ",
+    "city_slug": "vancouver",
+    "listing_status": "active",
+    "website_url": "https://circlewellnessspas.com/locations/vancouver/"
+  },
+  {
+    "id": 972,
+    "name": "Cøntrast",
+    "address": "1915 E Martin Luther King Jr Blvd #101, Austin, TX 78702, USA",
+    "place_id": "ChIJFfDvqlC1RIYRW6-z08Ot3_I",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://contrastatx.com/"
+  },
+  {
+    "id": 973,
+    "name": "ULU Recovery & Wellness",
+    "address": "1600 S 1st St Ste 140, Austin, TX 78704, USA",
+    "place_id": "ChIJBYB52p-1RIYRgTCF0NPlxrU",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://uluwellness.com/treatments/"
+  },
+  {
+    "id": 974,
+    "name": "Sweatcity Health and Recovery",
+    "address": "1701 Toomey Rd, Austin, TX 78704, USA",
+    "place_id": "ChIJacNUkyBNW4YRis5q1h9PNz0",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.sweatcityatx.com/"
+  },
+  {
+    "id": 975,
+    "name": "Bathe",
+    "address": "2922 E Cesar Chavez St, Austin, TX 78702, USA",
+    "place_id": "ChIJ8zlCvXa1RIYRg1W9vQuip2s",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.batheaustin.com/first-timers"
+  },
+  {
+    "id": 976,
+    "name": "Sauna House Austin North Loop",
+    "address": "1507 W N Loop Blvd, Austin, TX 78756, USA",
+    "place_id": "ChIJO_bZSgDLRIYR8sZ7XbBIz4w",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.saunahouse.com/pages/austin-north-loop"
+  },
+  {
+    "id": 977,
+    "name": "SWEATLAND",
+    "address": "215 S Lamar Blvd, Austin, TX 78704, USA",
+    "place_id": "ChIJOX4n4Hm1RIYREc0wEX21Yco",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.thesweatland.com/"
+  },
+  {
+    "id": 978,
+    "name": "Ceremony",
+    "address": "1706 S Lamar Blvd, Austin, TX 78704, USA",
+    "place_id": "ChIJpc3cmPq0RIYRf-49OGSPB4k",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://ceremonyspa.com/"
+  },
+  {
+    "id": 979,
+    "name": "Cedar Banya",
+    "address": "753 S Bell Blvd, Cedar Park, TX 78613, USA",
+    "place_id": "ChIJXS_FJ_YtW4YR4q-Ck6uoe9U",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://cedarbanya.com/"
+  },
+  {
+    "id": 980,
+    "name": "Generator Athlete Lab",
+    "address": "2043 S Lamar Blvd Ste 2 100, Austin, TX 78704, USA",
+    "place_id": "ChIJzWI6LRC1RIYR_QGmkP5YID4",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.generatorathletelab.com/recover"
+  },
+  {
+    "id": 981,
+    "name": "SweatHouz The Grove",
+    "address": "2606 Perseverance Dr, Austin, TX 78731, USA",
+    "place_id": "ChIJC0tKw3DLRIYRtqzmVHhKUIk",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/the-grove-book-now/"
+  },
+  {
+    "id": 982,
+    "name": "SweatHouz Belterra",
+    "address": "12400 US-290 Ste 400, Austin, TX 78737, USA",
+    "place_id": "ChIJvyKPvWdHW4YRw1uoM8CrYVQ",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/belterra-book-now/"
+  },
+  {
+    "id": 983,
+    "name": "Perspire Sauna Studio Austin Triangle",
+    "address": "4601 N Lamar Blvd #501, Austin, TX 78751, USA",
+    "place_id": "ChIJaSTsDM3LRIYRK6fgUnOwSnw",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/locations/austin-triangle"
+  },
+  {
+    "id": 984,
+    "name": "Perspire Sauna Studio Austin Southwest",
+    "address": "4404 W William Cannon Dr Ste C, Austin, TX 78749, USA",
+    "place_id": "ChIJeXFPNxJLW4YRRgmCpIIVyv0",
+    "city_slug": "austin",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/locations/austin-southwest"
+  },
+  {
+    "id": 985,
+    "name": "Kotisauna at Evergreen Brick Works",
+    "address": "550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
+    "place_id": "ChIJr3mua57N1IkRBSZ80I5ftYw",
+    "city_slug": "toronto",
+    "listing_status": "active",
+    "website_url": "https://www.kotisauna.ca/"
+  },
+  {
+    "id": 986,
+    "name": "24 Hour Fitness — Balboa",
+    "address": "Vista Balboa Center, 7715 Balboa Ave, San Diego, CA 92111, USA",
+    "place_id": "ChIJBeryV5L_24ARofOLrbdars8",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/balboa-ultra-sport"
+  },
+  {
+    "id": 987,
+    "name": "24 Hour Fitness — Bonita",
+    "address": "870 Amena Ct, Chula Vista, CA 91910, USA",
+    "place_id": "ChIJP3OlPbpP2YARH9HdkTmjk9E",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/chula-vista-ca/bonita-sport"
+  },
+  {
+    "id": 988,
+    "name": "24 Hour Fitness — Carlsbad",
+    "address": "2501 El Camino Real, Carlsbad, CA 92008, USA",
+    "place_id": "ChIJb-AdgjmC4xQRTI1IKO_DKLk",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/carlsbad-ca/carlsbad-super-sport"
+  },
+  {
+    "id": 989,
+    "name": "24 Hour Fitness — Carlsbad Palomar Airport",
+    "address": "1265 Laurel Tree Ln Suite 100, Carlsbad, CA 92011, USA",
+    "place_id": "ChIJtT7EXxZz3IARFq8SMEEGH5o",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/carlsbad-ca/carlsbad-palomar-airport-sport"
+  },
+  {
+    "id": 990,
+    "name": "24 Hour Fitness — Carmel Mountain Ranch",
+    "address": "14331 Penasquitos Dr, San Diego, CA 92129, USA",
+    "place_id": "ChIJrc8uSAL524ARr5aBCEw5LJk",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/carmel-mountain-ranch-super-sport"
+  },
+  {
+    "id": 991,
+    "name": "24 Hour Fitness — Chula Vista",
+    "address": "1660 Broadway, Chula Vista, CA 91911, USA",
+    "place_id": "ChIJhx77Hp1O2YARWZOtkuBli90",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/chula-vista-ca/chula-vista-sport"
+  },
+  {
+    "id": 992,
+    "name": "24 Hour Fitness — College Grove",
+    "address": "6348 College Grove Way Ste 109, San Diego, CA 92115, USA",
+    "place_id": "ChIJGf7KoUpR2YARPphC6UegNuc",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/college-grove-super-sport"
+  },
+  {
+    "id": 993,
+    "name": "24 Hour Fitness — El Cajon Main St",
+    "address": "198 W Main St, El Cajon, CA 92020, USA",
+    "place_id": "ChIJnTqyjC1Y2YARB1c1ybQMX1k",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/el-cajon-ca/el-cajon-main-st-super-sport"
+  },
+  {
+    "id": 994,
+    "name": "24 Hour Fitness — Escondido La Terraza",
+    "address": "400 La Terraza Blvd, Escondido, CA 92025, USA",
+    "place_id": "ChIJCaDXmo7024AR2nFRmQilegw",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/escondido-ca/escondido-la-terraza-super-sport"
+  },
+  {
+    "id": 995,
+    "name": "24 Hour Fitness — Imperial Marketplace",
+    "address": "4345 Imperial Ave, San Diego, CA 92113, USA",
+    "place_id": "ChIJybh8cb9T2YARYRPVtFxBmL0",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/imperial-marketplace-super-sport"
+  },
+  {
+    "id": 996,
+    "name": "24 Hour Fitness — Mission Valley Center",
+    "address": "1640 Camino Del Rio N Ste 315, San Diego, CA 92108, USA",
+    "place_id": "ChIJs2n-qRlV2YARDmG-h8WkVgU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/mission-valley-center-super-sport"
+  },
+  {
+    "id": 997,
+    "name": "24 Hour Fitness — Navajo",
+    "address": "8876 Navajo Rd, San Diego, CA 92119, USA",
+    "place_id": "ChIJqSMKoDJX2YARQybyhFDDHM8",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/navajo-super-sport"
+  },
+  {
+    "id": 998,
+    "name": "24 Hour Fitness — Oceanside",
+    "address": "4655 Frazee Rd, Oceanside, CA 92057, USA",
+    "place_id": "ChIJWxtAIe9w3IAREMR2UPMdyTU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/oceanside-ca/oceanside-sport"
+  },
+  {
+    "id": 999,
+    "name": "24 Hour Fitness — Rancho Penasquitos",
+    "address": "10025 Carmel Mountain Rd, San Diego, CA 92129, USA",
+    "place_id": "ChIJwx2bvcb524ARUaOyVQstaVQ",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/rancho-penasquitos-sport"
+  },
+  {
+    "id": 1000,
+    "name": "24 Hour Fitness — Santee",
+    "address": "9906 Mission Gorge Rd, Santee, CA 92071, USA",
+    "place_id": "ChIJnyif6wBY2YARk1Fgo9tYoqE",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/santee-ca/santee-sport"
+  },
+  {
+    "id": 1001,
+    "name": "24 Hour Fitness — UTC",
+    "address": "4425 La Jolla Village Dr, San Diego, CA 92122, USA",
+    "place_id": "ChIJz1ztmi0H3IARLfm1FAUQ-QM",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.24hourfitness.com/gyms/san-diego-ca/utc-super-sport"
+  },
+  {
+    "id": 1002,
+    "name": "Aqua Day Spa",
+    "address": "4637 Convoy St, San Diego, CA 92111, USA",
+    "place_id": "ChIJ15C-G5T_24ARjS4_rCcbPVE",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.aquadayspaconvoy.com/about-us"
+  },
+  {
+    "id": 1003,
+    "name": "AquaVie Fitness + Wellness Club",
+    "address": "234 Broadway, San Diego, CA 92101, USA",
+    "place_id": "ChIJxXj3cahU2YARNBsbmwXUd_I",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.aquaviewellness.com/rooftop/"
+  },
+  {
+    "id": 1004,
+    "name": "Arcane Wellness",
+    "address": "401 W A St Ste 100, San Diego, CA 92101, USA",
+    "place_id": "ChIJN4Yn_kFV2YARKAWe7d685nQ",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.arcanewellness.com/"
+  },
+  {
+    "id": 1005,
+    "name": "Beauty Kliniek Aromatherapy Day Spa",
+    "address": "3282 Governor Dr, San Diego, CA 92122, USA",
+    "place_id": "ChIJyR_ahd4A3IARmQj0QGQ72po",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://beautykliniek.com/day-spa-services-san-diego/day-spa-escapes-san-diego/"
+  },
+  {
+    "id": 1006,
+    "name": "Bella Longevity Spa",
+    "address": "1763 S Oceanside Blvd Ste B, Oceanside, CA 92054, USA",
+    "place_id": "ChIJ-7wAjpVx3IARUZglscVdlpA",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://tour.bellalongevityspa.com/"
+  },
+  {
+    "id": 1007,
+    "name": "Body Beautiful Spa",
+    "address": "4295 Gesner St #2B, San Diego, CA 92117, USA",
+    "place_id": "ChIJEbI_UlQB3IARG__riJd2X8c",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.bodybspasd.com/"
+  },
+  {
+    "id": 1008,
+    "name": "Breathe Degrees — Carlsbad",
+    "address": "6965 El Camino Real Unit 107, Carlsbad, CA 92009, USA",
+    "place_id": "ChIJJakEX3wL3IARHeEVEYnMDWY",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://breathedegrees.com/"
+  },
+  {
+    "id": 1009,
+    "name": "Breathe Degrees — Liberty Station",
+    "address": "2560 Laning Rd Ste 103, San Diego, CA 92106, USA",
+    "place_id": "ChIJ9RQzqn-r3oARNTpmWxEdduc",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://breathedegrees.com/"
+  },
+  {
+    "id": 1010,
+    "name": "Cascade Spa",
+    "address": "3838 Fifth Ave, San Diego, CA 92103, USA",
+    "place_id": "ChIJhb2gLMVU2YARtqETQbT3fGo",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.cascadethespa.com/packages"
+  },
+  {
+    "id": 1011,
+    "name": "Catalyst — Point Loma Recovery Lounge",
+    "address": "4490 W Point Loma Blvd, San Diego, CA 92107, USA",
+    "place_id": "ChIJ5_B06Qir3oARuZAQSm_PAMQ",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://catalystptandwellness.com/wellness/recovery-lounges/"
+  },
+  {
+    "id": 1012,
+    "name": "Chuze Fitness — Chula Vista",
+    "address": "1030 3rd Ave, Chula Vista, CA 91911, USA",
+    "place_id": "ChIJG9vxhntO2YARYk1euSApY8Q",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/chula-vista/"
+  },
+  {
+    "id": 1013,
+    "name": "Chuze Fitness — Escondido",
+    "address": "409 W Felicita Ave, Escondido, CA 92025, USA",
+    "place_id": "ChIJ0a7flobz24ARkQGmQw450vU",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/escondido/"
+  },
+  {
+    "id": 1014,
+    "name": "Chuze Fitness — La Mesa",
+    "address": "5500 Grossmont Center Dr, La Mesa, CA 91942, USA",
+    "place_id": "ChIJDz1qQhJX2YARMhCMJLL-skg",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/la-mesa/"
+  },
+  {
+    "id": 1015,
+    "name": "Chuze Fitness — Mission Valley",
+    "address": "1233 Camino del Rio S, San Diego, CA 92108, USA",
+    "place_id": "ChIJlXEHySNV2YAR2J0Wr-brZN8",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/san-diego-mission-valley/"
+  },
+  {
+    "id": 1016,
+    "name": "Chuze Fitness — National City",
+    "address": "3007 Highland Ave #102, National City, CA 91950, USA",
+    "place_id": "ChIJYQfBxBpS2YARIdzzxZQiFWk",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/national-city/"
+  },
+  {
+    "id": 1017,
+    "name": "Chuze Fitness — Santee",
+    "address": "215 Town Center Pkwy, Santee, CA 92071, USA",
+    "place_id": "ChIJ9SeU3FT924AR_8aovGVIo-0",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://chuzefitness.com/gym-locations/ca/santee/"
+  },
+  {
+    "id": 1018,
+    "name": "Club House Enc",
+    "address": "449 S Coast Hwy 101, Encinitas, CA 92024, USA",
+    "place_id": "ChIJQy_uqLEN3IARni3QdPazIf0",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.clubhouse-enc.com/"
+  },
+  {
+    "id": 1019,
+    "name": "Conscious Body Recovery — San Diego",
+    "address": "4030b Sports Arena Blvd, San Diego, CA 92110, USA",
+    "place_id": "ChIJa9n42fKr3oARnXob2nWF3fM",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.consciousbodyrecovery.com/contact"
+  },
+  {
+    "id": 1020,
+    "name": "Cove Wellness",
+    "address": "7946 Ivanhoe Ave #202, La Jolla, CA 92037, USA",
+    "place_id": "ChIJ3fChY_wD3IARquLdBO_ytKA",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.covewellness.com/"
+  },
+  {
+    "id": 1021,
+    "name": "Crunch Fitness — Carmel Valley",
+    "address": "6025 Village Way, San Diego, CA 92130, USA",
+    "place_id": "ChIJiQDkvb0H3IARbxZ9nosIe9w",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.crunch.com/locations/carmel-valley"
+  },
+  {
+    "id": 1022,
+    "name": "Crunch Fitness — El Cajon Jamacha",
+    "address": "522 Jamacha Rd, El Cajon, CA 92019, USA",
+    "place_id": "ChIJHUrbtgxZ2YAR16x5X9u1dXk",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.crunch.com/locations/el-cajon-jamacha"
+  },
+  {
+    "id": 1023,
+    "name": "Drippin Detox",
+    "address": "8697 La Mesa Blvd Ste d, La Mesa, CA 91942, USA",
+    "place_id": "ChIJJXXfiKJX2YAR4l0zzO0alRU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.drippindetox.com/wellness-day-pass"
+  },
+  {
+    "id": 1024,
+    "name": "EōS Fitness — Sports Arena",
+    "address": "3156 Sports Arena Blvd, San Diego, CA 92110, USA",
+    "place_id": "ChIJ35idjeSq3oARlVBsAbFbXuQ",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.eosfitness.com/gym/sandiego"
+  },
+  {
+    "id": 1025,
+    "name": "Fire & Flow Hot Yoga",
+    "address": "3617 Ocean Ranch Blvd Ste 103, Oceanside, CA 92056, USA",
+    "place_id": "ChIJKwFt4EBx3IARXF1LcgrzD0c",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.fireandflowhotyoga.com/sauna-cold-plunge"
+  },
+  {
+    "id": 1026,
+    "name": "Fit — East Village",
+    "address": "350 Tenth Ave, San Diego, CA 92101, USA",
+    "place_id": "ChIJLd3sd1xT2YARof5bsg0HgB4",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.fitclubs.com/luxury-wellness-gym-san-diego/fitness-welllness-gym-east-village-san-diego/"
+  },
+  {
+    "id": 1027,
+    "name": "Fit — Little Italy",
+    "address": "405 W Ash St, San Diego, CA 92101, USA",
+    "place_id": "ChIJqzl6sc5V2YARS-7VaE2PUBU",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.fitclubs.com/luxury-wellness-gym-san-diego/fitness-welllness-gym-little-italy-san-diego/"
+  },
+  {
+    "id": 1028,
+    "name": "Fit — Mission Beach",
+    "address": "3115, Ocean Front Walk, San Diego, CA 92109, USA",
+    "place_id": "ChIJi9VQozir3oAR_0tzp6aglaE",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.fitclubs.com/luxury-wellness-gym-san-diego/fitness-welllness-gym-mission-beach/"
+  },
+  {
+    "id": 1029,
+    "name": "Hive Training Club",
+    "address": "625 Broadway Ste 110, San Diego, CA 92101, USA",
+    "place_id": "ChIJQVK0bgBV2YARbNywTiHRrgQ",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://hivetrainingclub.com/"
+  },
+  {
+    "id": 1030,
+    "name": "HOT HAVEN",
+    "address": "521 Grape Street, San Diego, CA 92101, USA",
+    "place_id": "ChIJWebbge1V2YAR5GpWMcxv8aU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.myhothaven.com/prices"
+  },
+  {
+    "id": 1031,
+    "name": "Karma Wellness",
+    "address": "3969 First Ave., San Diego, CA 92103, USA",
+    "place_id": "ChIJwUL-wtBU2YARgF3EmJJEepo",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.karma-wellness.com/"
+  },
+  {
+    "id": 1032,
+    "name": "LA Fitness — 4S Ranch",
+    "address": "16913 Dove Canyon Rd, San Diego, CA 92127, USA",
+    "place_id": "ChIJG9JSxh3324ARq25yp8mor5s",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=322"
+  },
+  {
+    "id": 1033,
+    "name": "LA Fitness — Eastlake",
+    "address": "2070 Otay Lakes Rd, Chula Vista, CA 91913, USA",
+    "place_id": "ChIJEylcpXNF2YARPtLFlpBIDUY",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=270"
+  },
+  {
+    "id": 1034,
+    "name": "LA Fitness — Encinitas",
+    "address": "201 S El Camino Real Ste A, Encinitas, CA 92024, USA",
+    "place_id": "ChIJm3WEe_IL3IARKMcC4iqdhG0",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=52"
+  },
+  {
+    "id": 1035,
+    "name": "LA Fitness — Escondido",
+    "address": "362 W El Norte Pkwy, Escondido, CA 92026, USA",
+    "place_id": "ChIJtdUFk7P024ARCmjORAKR9xU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=103"
+  },
+  {
+    "id": 1036,
+    "name": "LA Fitness — Kearny Mesa",
+    "address": "4984 Shawline St, San Diego, CA 92111, USA",
+    "place_id": "ChIJ5dwIrIX_24ARdrUzbQ9OVd4",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=104"
+  },
+  {
+    "id": 1037,
+    "name": "LA Fitness — National City",
+    "address": "1910 Sweetwater Rd, National City, CA 91950, USA",
+    "place_id": "ChIJLWa-pgJS2YARacLbmVqOHW4",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=831"
+  },
+  {
+    "id": 1038,
+    "name": "LA Fitness — Sorrento Valley",
+    "address": "10535 Heater Ct, San Diego, CA 92121, USA",
+    "place_id": "ChIJGTogc53424ARCkgZLSCoD74",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lafitness.com/Pages/clubhome.aspx?clubid=199"
+  },
+  {
+    "id": 1039,
+    "name": "Lagree + Versa Fit",
+    "address": "515 Vista Way, Oceanside, CA 92054, USA",
+    "place_id": "ChIJq6q6X_5x3IARQ4dk7jaBERQ",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lagreeandversafit.com/home"
+  },
+  {
+    "id": 1040,
+    "name": "Life Time — La Jolla",
+    "address": "1055 Wall St, La Jolla, CA 92037, USA",
+    "place_id": "ChIJVfsqawAD3IAR70OotsQ5Pno",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.lifetime.life/locations/ca/la-jolla.html"
+  },
+  {
+    "id": 1041,
+    "name": "Longevity Lounge",
+    "address": "4747 Mission Blvd #7, San Diego, CA 92109, USA",
+    "place_id": "ChIJsUPchY0B3IARekXPwPUQQDo",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.longevityloungespa.com/day-spa-services"
+  },
+  {
+    "id": 1042,
+    "name": "Magdalena Ecke Family YMCA",
+    "address": "200 Saxony Rd, Encinitas, CA 92024, USA",
+    "place_id": "ChIJ5druX2YM3IARLGuaDy_geNs",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.ymcasd.org/locations/magdalena-ecke-family-ymca"
+  },
+  {
+    "id": 1043,
+    "name": "Mesa Rim — Mira Mesa",
+    "address": "10110 Mesa Rim Rd, San Diego, CA 92121, USA",
+    "place_id": "ChIJ-SxzFmEH3IARJWH43YGWe5c",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://mesarim.com/miramesa/purchase-a-membership/"
+  },
+  {
+    "id": 1044,
+    "name": "Nalu Healing Arts",
+    "address": "2405 Morena Blvd, San Diego, CA 92110, USA",
+    "place_id": "ChIJD_yTT7IB3IARlB4YpwytyrU",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.naluhealingarts.com/services-1"
+  },
+  {
+    "id": 1045,
+    "name": "NXPT Fitness — La Mesa",
+    "address": "7450 University Ave, La Mesa, CA 91942, USA",
+    "place_id": "ChIJbczudcVX2YARjaTrS3sK2AE",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.nxptfit.com/"
+  },
+  {
+    "id": 1046,
+    "name": "Ocean Pacific Gym & Wellness",
+    "address": "4150 Mission Blvd Ste 242, San Diego, CA 92109, USA",
+    "place_id": "ChIJMb0BlTsB3IARu1xF3f9cucM",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://oceanpacificgym.com/"
+  },
+  {
+    "id": 1047,
+    "name": "Perspire Sauna Studio — 4S Ranch",
+    "address": "10436 Craftsman Way Ste 121, San Diego, CA 92127, USA",
+    "place_id": "ChIJm-r7o9H324ARiL5k7UV_G4g",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/locations/4s-ranch"
+  },
+  {
+    "id": 1048,
+    "name": "Perspire Sauna Studio — Del Mar",
+    "address": "12853 El Camino Real Ste 202, San Diego, CA 92130, USA",
+    "place_id": "ChIJ9RxSqG8J3IARjxe02H-posg",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.perspiresaunastudio.com/locations/del-mar"
+  },
+  {
+    "id": 1049,
+    "name": "Point Loma Sports Club",
+    "address": "2751 Roosevelt Rd #100, San Diego, CA 92106, USA",
+    "place_id": "ChIJ1_zpzAWr3oARsZ_QeHlzKr4",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://plsportsclub.com/plwellnesscenter/services/sauna/"
+  },
+  {
+    "id": 1050,
+    "name": "Pure Infrared Sauna Studio — Bankers Hill",
+    "address": "2665 Fifth Ave Unit 103, San Diego, CA 92103, USA",
+    "place_id": "ChIJh9dpqBBV2YARpEJHMl-qt5U",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://pureinfraredsaunastudio.com/faq"
+  },
+  {
+    "id": 1051,
+    "name": "Pure Infrared Sauna Studio — Solana Beach",
+    "address": "437 S Hwy 101 Ste 107, Solana Beach, CA 92075, USA",
+    "place_id": "ChIJU9w98N8P3IARPJG04frYm0g",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://pureinfraredsaunastudio.com/faq"
+  },
+  {
+    "id": 1052,
+    "name": "Pure Spa & Skin Care",
+    "address": "10793 Tierrasanta Blvd, San Diego, CA 92124, USA",
+    "place_id": "ChIJoQkPxxn-24ARbmNopcqjUZE",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://purespasd.com/sauna/"
+  },
+  {
+    "id": 1053,
+    "name": "R3 Recover",
+    "address": "7741 Fay Ave, La Jolla, CA 92037, USA",
+    "place_id": "ChIJORnmOQMD3IARQrsBzm-ZetY",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.r3recover.com/first-visit/"
+  },
+  {
+    "id": 1054,
+    "name": "Real Deal Wellness",
+    "address": "7377 Convoy Ct A-2, San Diego, CA 92111, USA",
+    "place_id": "ChIJQzWlWCz_24ARlzmY30AArN4",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://realdealwellness.net/"
+  },
+  {
+    "id": 1055,
+    "name": "RecoverMe San Diego",
+    "address": "3270 Greyling Dr, San Diego, CA 92123, USA",
+    "place_id": "ChIJ6WyT5-tV2YARPf90-rleR7Q",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.recovermesandiego.com/appointment-schedule"
+  },
+  {
+    "id": 1056,
+    "name": "REJUV — Carlsbad",
+    "address": "6990 El Camino Real Ste M, Carlsbad, CA 92009, USA",
+    "place_id": "ChIJebuffFIL3IARdGZ5kCCtdSE",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.rejuvcryo.com/carlsbad-ca-location"
+  },
+  {
+    "id": 1057,
+    "name": "REJUV — Encinitas",
+    "address": "463 Encinitas Blvd, Encinitas, CA 92024, USA",
+    "place_id": "ChIJ0yCSkQMN3IAROHxRk6lQhDM",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.rejuvcryo.com/encinitas-ca-location"
+  },
+  {
+    "id": 1058,
+    "name": "RESET",
+    "address": "3904 Park Blvd, San Diego, CA 92103, USA",
+    "place_id": "ChIJdTRPMMVU2YARLEuzoUaTvLY",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.resetsd.com/"
+  },
+  {
+    "id": 1059,
+    "name": "SDBody — La Jolla",
+    "address": "7710 Fay Ave, La Jolla, CA 92037, USA",
+    "place_id": "ChIJz_hSwOQD3IAR8hfDi1mn6Fs",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://sdbody.com/wellness/"
+  },
+  {
+    "id": 1060,
+    "name": "SDBody — Mission Hills",
+    "address": "1747 Hancock St Ste C, San Diego, CA 92101, USA",
+    "place_id": "ChIJlbpeTviq3oARDl2_Hp-mI0w",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://sdbody.com/wellness/"
+  },
+  {
+    "id": 1061,
+    "name": "Soul Plunge",
+    "address": "7463 Girard Ave, La Jolla, CA 92037, USA",
+    "place_id": "ChIJl0kAmcUB3IAROf-KXAI78MM",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://soulplunge.com/introspecial"
+  },
+  {
+    "id": 1062,
+    "name": "Stardust Float Spa",
+    "address": "3589 Midway Dr, San Diego, CA 92110, USA",
+    "place_id": "ChIJUU38BHir3oARbehEmiB1EOE",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.stardustfloatspa.com/"
+  },
+  {
+    "id": 1063,
+    "name": "Stone Impact",
+    "address": "845 S Coast Hwy, Oceanside, CA 92054, USA",
+    "place_id": "ChIJAeVmvDdv3IARmvZt34c5cqA",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.stoneimpact.co/"
+  },
+  {
+    "id": 1064,
+    "name": "Sunny’s Spa & Beauty Lounge",
+    "address": "101 Mission Ave, Oceanside, CA 92054, USA",
+    "place_id": "ChIJVWDyDm9v3IARHIv9XR3RFu0",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://theseabirdresort.com/spa/about-sunnys-spa-and-beauty-lounge/"
+  },
+  {
+    "id": 1065,
+    "name": "SWTHZ — One Paseo",
+    "address": "12895 Paseo Vlg Wy #1260, San Diego, CA 92130, USA",
+    "place_id": "ChIJgVQ5L6MJ3IAREQS6QPJK8ug",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://sweathouz.com/one-paseo-book-now/"
+  },
+  {
+    "id": 1066,
+    "name": "The Catamaran Spa",
+    "address": "3999 Mission Blvd, San Diego, CA 92109, USA",
+    "place_id": "ChIJK3OYCO8B3IAReF_MYXb2WoY",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://www.catamaranresort.com/spa-wellness-offers?page=1"
+  },
+  {
+    "id": 1067,
+    "name": "The Healing Room",
+    "address": "2645 Financial Ct suite i, San Diego, CA 92117, USA",
+    "place_id": "ChIJHa5IO8gB3IARcoTL1uCzvPA",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.thehealingroomsandiego.com/service-page/infrared-sauna"
+  },
+  {
+    "id": 1068,
+    "name": "The Plunge San Diego",
+    "address": "3115, Ocean Front Walk, San Diego, CA 92109, USA",
+    "place_id": "ChIJkcDD8wqr3oARSM0bjAMcKfY",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://plungesandiego.com/rates/"
+  },
+  {
+    "id": 1069,
+    "name": "The Spa at Fairmont Grand Del Mar",
+    "address": "5300 Grand Del Mar Ct, San Diego, CA 92130, USA",
+    "place_id": "ChIJCQZ8zsEH3IARR5naywYgkXs",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.fairmont.com/en/hotels/san-diego/fairmont-grand-del-mar/wellness/spa/day-pass-popoin.html"
+  },
+  {
+    "id": 1070,
+    "name": "The Spa at Omni La Costa",
+    "address": "2104 Costa Del Mar Rd, Carlsbad, CA 92009, USA",
+    "place_id": "ChIJE0P0tlgL3IARdmNhrc-1cu0",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.omnihotels.com/hotels/san-diego-la-costa/spa/details"
+  },
+  {
+    "id": 1071,
+    "name": "The Spa at Rancho Valencia",
+    "address": "5921 Valencia Cir, Rancho Santa Fe, CA 92067, USA",
+    "place_id": "ChIJ0U3xCDAI3IAR_onx_ftYpxg",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://ranchovalencia.com/san-diego-spa-resort/"
+  },
+  {
+    "id": 1072,
+    "name": "The Studio by Catalyst",
+    "address": "16473 Bernardo Center Dr, San Diego, CA 92128, USA",
+    "place_id": "ChIJpWW2TR7324ARAJQYGgbmMcg",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://catalystptandwellness.com/wellness/recovery-lounges/"
+  },
+  {
+    "id": 1073,
+    "name": "TruSelf Sporting Club",
+    "address": "5125 Waring Rd, San Diego, CA 92120, USA",
+    "place_id": "ChIJOUsNy9hV2YARpDbx5TzHIBo",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://truselfsportingclub.com/one-day-membership/"
+  },
+  {
+    "id": 1074,
+    "name": "War House Gym — San Diego",
+    "address": "3191 Commercial St, San Diego, CA 92113, USA",
+    "place_id": "ChIJwynUFsFT2YARrtcCiXnNzI8",
+    "city_slug": "san-diego",
+    "listing_status": "hidden",
+    "website_url": "https://warhousegyms.com/courses"
+  },
+  {
+    "id": 1075,
+    "name": "Wellness by Pilates Collective",
+    "address": "8330 Merge Ave, San Diego, CA 92129, USA",
+    "place_id": "ChIJJS9IamT524ARL-FxuPGdWlI",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://www.pilatescollective.org/general-8"
+  },
+  {
+    "id": 1076,
+    "name": "Yu Spa",
+    "address": "3927 Convoy St, San Diego, CA 92111, USA",
+    "place_id": "ChIJmZqfdun_24ARP3_b0sJ8DEM",
+    "city_slug": "san-diego",
+    "listing_status": "active",
+    "website_url": "https://yuspasd.com/services/"
+  }
+]

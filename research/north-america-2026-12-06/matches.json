@@ -1,0 +1,282 @@
+[
+  {
+    "venue": {
+      "name": "Grotto Baths",
+      "query": "Grotto Baths 325 NW 28th St Miami"
+    },
+    "matches": [
+      {
+        "id": "ChIJwfuvem232YgRwpe_S84BF5E",
+        "formattedAddress": "325 NW 28th St, Miami, FL 33127, USA",
+        "location": {
+          "latitude": 25.803155300000004,
+          "longitude": -80.2017833
+        },
+        "rating": 5,
+        "websiteUri": "https://grottobaths.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 23,
+        "displayName": {
+          "text": "Grotto Baths",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Tierra Santa Healing House at Faena Miami Beach",
+      "query": "Tierra Santa Healing House at Faena Miami Beach 3201 Collins Ave, 3rd floor Miami Beach"
+    },
+    "matches": [
+      {
+        "id": "ChIJeXuV_Gaz2YgRorFg6bUlFbI",
+        "formattedAddress": "3201 Collins Ave, Miami Beach, FL 33140, USA",
+        "location": {
+          "latitude": 25.807331299999998,
+          "longitude": -80.12358379999999
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.faena.com/miami-beach/wellness/tierra-santa-healing-house?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 152,
+        "displayName": {
+          "text": "Tierra Santa Healing House",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Acqualina Spa",
+      "query": "Acqualina Spa 17875 Collins Ave Sunny Isles Beach"
+    },
+    "matches": [
+      {
+        "id": "ChIJdVQ_ACWt2YgR1XcrH1azWZU",
+        "formattedAddress": "17875 Collins Ave, Sunny Isles Beach, FL 33160, USA",
+        "location": {
+          "latitude": 25.9406845,
+          "longitude": -80.1206365
+        },
+        "rating": 4.1,
+        "websiteUri": "https://www.acqualinaresort.com/spa",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 9,
+        "displayName": {
+          "text": "Acqualina Spa",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "The Ritz-Carlton Spa, Fort Lauderdale",
+      "query": "The Ritz-Carlton Spa, Fort Lauderdale 1 N Fort Lauderdale Beach Blvd Fort Lauderdale"
+    },
+    "matches": [
+      {
+        "id": "ChIJyXMxeOwB2YgRYLc-vCzn_XM",
+        "formattedAddress": "1 N Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33304, USA",
+        "location": {
+          "latitude": 26.1231421,
+          "longitude": -80.10482900000001
+        },
+        "rating": 4.2,
+        "websiteUri": "http://www.ritzcarlton.com/en/hotels/florida/fort-lauderdale/spa/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 53,
+        "displayName": {
+          "text": "The Ritz-Carlton Spa, Fort Lauderdale",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Rock Spa & Salon at Seminole Hard Rock",
+      "query": "Rock Spa & Salon at Seminole Hard Rock 1 Seminole Way Hollywood"
+    },
+    "matches": [
+      {
+        "id": "ChIJQ5bEGJip2YgRZrNvoKnKF5Y",
+        "formattedAddress": "1 Seminole Way, Davie, FL 33314, USA",
+        "location": {
+          "latitude": 26.050635999999997,
+          "longitude": -80.212425
+        },
+        "rating": 4.3,
+        "websiteUri": "https://www.seminolehardrockhollywood.com/amenities/rock-spa-and-salon",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 187,
+        "displayName": {
+          "text": "Rock Spa & Salon (in Seminole Hard Rock Hollywood)",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Ten Thousand Waves",
+      "query": "Ten Thousand Waves 21 Ten Thousand Waves Way Santa Fe"
+    },
+    "matches": [
+      {
+        "id": "ChIJedo-aR1OGIcRNtVLp8DZkq0",
+        "formattedAddress": "21 Ten Thousand Waves Way, Santa Fe, NM 87501, USA",
+        "location": {
+          "latitude": 35.7179573,
+          "longitude": -105.89043079999999
+        },
+        "rating": 4.6,
+        "websiteUri": "https://tenthousandwaves.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 1960,
+        "displayName": {
+          "text": "Ten Thousand Waves",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Alyeska Nordic Spa",
+      "query": "Alyeska Nordic Spa 1000 Arlberg Ave, near the lower tram terminal Girdwood"
+    },
+    "matches": [
+      {
+        "id": "ChIJXZbH_ChlyFYRgtDyEQxCBb0",
+        "formattedAddress": "1000 Arlberg Ave, Girdwood, AK 99587, USA",
+        "location": {
+          "latitude": 60.9706743,
+          "longitude": -149.0959696
+        },
+        "rating": 4.3,
+        "websiteUri": "https://anordicspa.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 541,
+        "displayName": {
+          "text": "Alyeska Nordic Spa",
+          "languageCode": "en"
+        }
+      },
+      {
+        "id": "ChIJmzNMTsxkyFYRUos_5GwZbeo",
+        "formattedAddress": "1000 Arlberg Ave, Girdwood, AK 99587, USA",
+        "location": {
+          "latitude": 60.970600100000006,
+          "longitude": -149.0981918
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.alyeskaresort.com/spa/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 51,
+        "displayName": {
+          "text": "Spa At Alyeska",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Bota Bota, spa-sur-l’eau",
+      "query": "Bota Bota, spa-sur-l’eau McGill entrance at rue de la Commune Ouest, Old Port Montréal"
+    },
+    "matches": [
+      {
+        "id": "ChIJPzRiZ_YayUwRIOdIDO6HM5U",
+        "formattedAddress": "Entrée McGill et, R. de la Commune O, Montréal, QC H2Y 2E2, Canada",
+        "location": {
+          "latitude": 45.499865,
+          "longitude": -73.5511057
+        },
+        "rating": 4.3,
+        "websiteUri": "http://www.botabota.ca/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 6775,
+        "displayName": {
+          "text": "Bota Bota, spa-sur-l'eau",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Nordik Spa Village Chelsea",
+      "query": "Nordik Spa Village Chelsea 16 chemin Nordik Chelsea"
+    },
+    "matches": [
+      {
+        "id": "ChIJo6Q5ZXwdzkwRA8UKDzT3r64",
+        "formattedAddress": "16 Chem. Nordik, Chelsea, QC J9B 2P7, Canada",
+        "location": {
+          "latitude": 45.5049506,
+          "longitude": -75.8026866
+        },
+        "rating": 4.4,
+        "websiteUri": "https://chelsea.lenordik.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 13045,
+        "displayName": {
+          "text": "Nordik Spa-Nature - Chelsea",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Scandinave Spa Whistler",
+      "query": "Scandinave Spa Whistler 8010 Mons Rd Whistler"
+    },
+    "matches": [
+      {
+        "id": "ChIJb_V5Mqc8h1QRDyVq7z7ZwZc",
+        "formattedAddress": "8010 Mons Rd, Whistler, BC V8E 1K7, Canada",
+        "location": {
+          "latitude": 50.137035100000006,
+          "longitude": -122.9475424
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.scandinave.com/whistler?utm_source=gmb&utm_medium=organic&utm_term=&utm_content=&utm_campaign=",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 5754,
+        "displayName": {
+          "text": "Scandinave Spa Whistler",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Yora Nordic Spa Kananaskis",
+      "query": "Yora Nordic Spa Kananaskis 1 Centennial Dr Kananaskis Village"
+    },
+    "matches": [
+      {
+        "id": "ChIJAQBA--PocFMR3L0OSuoPKjM",
+        "formattedAddress": "1 Centennial Dr, Kananaskis Village, AB T0L 2H0, Canada",
+        "location": {
+          "latitude": 50.917865299999995,
+          "longitude": -115.1462971
+        },
+        "rating": 4.3,
+        "websiteUri": "https://yoranordicspa.com/kananaskis/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 3030,
+        "displayName": {
+          "text": "Yora Nordic Spa Kananaskis",
+          "languageCode": "en"
+        }
+      }
+    ]
+  }
+]

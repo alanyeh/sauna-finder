@@ -1,0 +1,558 @@
+[
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "Sacred Rain Healing Center",
+      "city_slug": "seattle",
+      "neighborhood": "Ballard",
+      "address": "1100 NW 50th St, Seattle, WA 98107, USA",
+      "lat": 47.66519160000001,
+      "lng": -122.37102469999998,
+      "place_id": "ChIJb273XLYVkFQRM8PHt625-0E",
+      "rating": 4.6,
+      "rating_count": 167,
+      "types": [
+        "Traditional Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "pool",
+        "massage"
+      ],
+      "description": "Outdoor cedar sauna and hot pool with a clothing-optional deck in Ballard. Spa visits are limited to three hours.",
+      "website_url": "http://sacredrainhealing.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Adults 18+ for sauna and deck; clothing optional. Cold showers, not a confirmed cold plunge.",
+      "access_source_url": "https://www.sacredrainhealing.com/essential-information.html",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://www.sacredrainhealing.com/essential-information.html",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 10:00 AM – 8:00 PM\nTuesday: 10:00 AM – 8:00 PM\nWednesday: 10:00 AM – 8:00 PM\nThursday: 10:00 AM – 8:00 PM\nFriday: 10:00 AM – 10:00 PM\nSaturday: 10:00 AM – 10:00 PM\nSunday: 10:00 AM – 8:00 PM"
+    },
+    "photo": "sacred-rain-1.jpg"
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "Gangnam Spa",
+      "city_slug": "houston",
+      "neighborhood": "West Houston",
+      "address": "4055 Hwy 6 N, Houston, TX 77084, USA",
+      "lat": 29.832537499999997,
+      "lng": -95.64637739999999,
+      "place_id": "ChIJnScQY_XZQIYRMJiPw_VKKjo",
+      "rating": 4.4,
+      "rating_count": 2152,
+      "types": [
+        "Korean Spa"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "steam_room",
+        "pool"
+      ],
+      "description": "Korean spa with saunas and bathing areas, plus shared co-ed relaxation facilities.",
+      "website_url": "https://gangnamspa.org/",
+      "listing_status": "active",
+      "access_policy": "day_pass",
+      "access_notes": "Wet areas are gender-separated and require nudity; uniforms are required in co-ed facilities.",
+      "access_source_url": "https://gangnamspa.org/facilities",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://gangnamspa.org/facilities",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 9:00 AM – 10:00 PM\nTuesday: 9:00 AM – 10:00 PM\nWednesday: 9:00 AM – 10:00 PM\nThursday: 9:00 AM – 10:00 PM\nFriday: 9:00 AM – 10:00 PM\nSaturday: 9:00 AM – 11:00 PM\nSunday: 9:00 AM – 10:00 PM"
+    },
+    "photo": "gangnam-1.jpg"
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "BASK Detroit",
+      "city_slug": "detroit",
+      "neighborhood": "Brush Park",
+      "address": "81 Erskine St, Detroit, MI 48201, USA",
+      "lat": 42.3462422,
+      "lng": -83.05577129999999,
+      "place_id": "ChIJ4dFo8GfTJIgR-nu1F4PFQII",
+      "rating": 4.9,
+      "rating_count": 163,
+      "types": [
+        "Finnish Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge",
+        "coed"
+      ],
+      "description": "Communal Finnish sauna and four individual cold plunges in Detroit’s Brush Park neighborhood.",
+      "website_url": "https://baskdetroit.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Book a two-hour session; swimwear or suitable sporting attire required.",
+      "access_source_url": "https://baskdetroit.com/pages/faqs",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://baskdetroit.com/pages/faqs",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday–Saturday: 7 AM–9 PM (official FAQ; Google hours differ, confirm before visiting)."
+    },
+    "photo": ""
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "Enso Float",
+      "city_slug": "portland",
+      "neighborhood": "Pearl District",
+      "address": "1102 NW 10th Ave, Portland, OR 97209, USA",
+      "lat": 45.5309913,
+      "lng": -122.68117769999998,
+      "place_id": "ChIJrc2QD_4JlVQRrZu2wWWbaF4",
+      "rating": 4.8,
+      "rating_count": 110,
+      "types": [
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "description": "Private traditional sauna and cold plunge sessions at a Pearl District float studio.",
+      "website_url": "https://ensofloat.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Reserve a 60-minute private session for up to two people.",
+      "access_source_url": "https://ensofloat.com/",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://ensofloat.com/",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: Closed\nTuesday: Closed\nWednesday: 9:00 AM – 9:00 PM\nThursday: 9:00 AM – 9:00 PM\nFriday: 9:00 AM – 9:00 PM\nSaturday: 9:00 AM – 9:00 PM\nSunday: 9:00 AM – 9:00 PM"
+    },
+    "photo": "enso-2.jpg"
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "Izba Spa",
+      "city_slug": "denver",
+      "neighborhood": "City Park West",
+      "address": "1441 York St, Denver, CO 80206, USA",
+      "lat": 39.7394418,
+      "lng": -104.96003950000001,
+      "place_id": "ChIJabZpYjN_bIcRH70jjKu-jTY",
+      "rating": 4.8,
+      "rating_count": 94,
+      "types": [
+        "Russian Banya"
+      ],
+      "amenities": [
+        "massage",
+        "private"
+      ],
+      "description": "Russian banya spa offering therapist-led venik treatments combined with massage and hot-tub sessions.",
+      "website_url": "https://www.izbaspa.com/",
+      "listing_status": "active",
+      "access_policy": "treatment",
+      "access_notes": "Sauna access is part of booked treatment packages; not a general walk-in bathing pass.",
+      "access_source_url": "https://izbaspa.com/banya-steam-and-sauna-services/",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://izbaspa.com/banya-steam-and-sauna-services/",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 10:00 AM – 6:00 PM\nTuesday: 10:00 AM – 6:00 PM\nWednesday: 10:00 AM – 6:00 PM\nThursday: 10:00 AM – 6:00 PM\nFriday: 10:00 AM – 6:00 PM\nSaturday: 10:00 AM – 6:00 PM\nSunday: 10:00 AM – 6:00 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "Rytual Recovery",
+      "city_slug": "park-city",
+      "neighborhood": "Downtown Salt Lake City",
+      "address": "972 S 300 W, Salt Lake City, UT 84101, USA",
+      "lat": 40.7478356,
+      "lng": -111.9000756,
+      "place_id": "ChIJCU11H9T1UocR12kKpTXliDk",
+      "rating": 5,
+      "rating_count": 248,
+      "types": [
+        "Modern Bathhouse"
+      ],
+      "amenities": [
+        "cold_plunge"
+      ],
+      "description": "Salt Lake City contrast-therapy studio offering booked sauna and cold-plunge sessions.",
+      "website_url": "https://www.zettlor.com/c/rytual",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Reserve through the venue’s current booking site. Confirm session format and pricing when booking.",
+      "access_source_url": "https://www.zettlor.com/c/rytual",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://www.rytualrecovery.com/termconditions",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Sauna evidence from indexed official terms/about pages; current booking confirmed on Zettlor. Competitor used for discovery only.",
+      "hours": "Monday: 12:00 – 8:00 PM\nTuesday: 12:00 AM – 8:00 PM\nWednesday: 12:00 – 8:00 PM\nThursday: 12:00 – 8:00 PM\nFriday: 12:00 – 8:00 PM\nSaturday: 10:00 AM – 2:00 PM\nSunday: 10:00 AM – 2:00 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": null,
+    "before": null,
+    "after": {
+      "name": "The Kura Door",
+      "city_slug": "park-city",
+      "neighborhood": "The Avenues",
+      "address": "1136 E 3rd Ave, Salt Lake City, UT 84103, USA",
+      "lat": 40.772670999999995,
+      "lng": -111.85537599999999,
+      "place_id": "ChIJOYdWc4dfUocRLcOYuzXFMlY",
+      "rating": 4.7,
+      "rating_count": 789,
+      "types": [
+        "Japanese Sauna"
+      ],
+      "amenities": [],
+      "description": "Japanese-inspired spa with sauna access before booked treatments.",
+      "website_url": "http://www.thekuradoor.com/",
+      "listing_status": "active",
+      "access_policy": "treatment",
+      "access_notes": "Sauna access is linked to a spa treatment; a standalone day pass has not been confirmed.",
+      "access_source_url": "https://www.thekuradoor.com/how-to-spa-1",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://www.thekuradoor.com/how-to-spa-1",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 9:00 AM – 9:00 PM\nTuesday: 9:00 AM – 9:00 PM\nWednesday: 9:00 AM – 9:00 PM\nThursday: 9:00 AM – 9:00 PM\nFriday: 9:00 AM – 9:00 PM\nSaturday: 9:00 AM – 9:00 PM\nSunday: 9:00 AM – 9:00 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": 55,
+    "before": {
+      "id": 55,
+      "name": "Kabuki Springs & Spa",
+      "address": "1750 Geary Blvd, San Francisco, CA 94115",
+      "neighborhood": "Japantown",
+      "lat": 37.7853,
+      "lng": -122.4291,
+      "rating": 4.6,
+      "rating_count": 847,
+      "price": "$$",
+      "types": [
+        "Modern Bathhouse"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "steam_room",
+        "pool",
+        "massage"
+      ],
+      "hours": "Tue-Sun: 10AM-9:30PM, Mon: 2PM-8PM (bathing only)",
+      "place_id": "ChIJG1VwBLmAhYARL7PsbVbgBuk",
+      "description": "Japantown's iconic communal bathhouse with sauna, steam, cold plunge, and hot pool since 1968.",
+      "created_at": "2026-02-08T18:48:54.351801",
+      "updated_at": "2026-02-08T18:48:54.351801",
+      "photos": [
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/55-0-1770579189826.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/55-1-1770579190243.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/55-2-1770579190613.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/55-3-1770579191074.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/55-4-1770579191530.jpg"
+      ],
+      "gender_policy": "Mixed Schedule",
+      "website_url": "https://kabukisprings.com",
+      "city_slug": "sf",
+      "pricing_options": [],
+      "listing_status": "review",
+      "access_policy": "unknown",
+      "access_source_url": null,
+      "access_checked_at": null,
+      "access_notes": null,
+      "sauna_source_url": null,
+      "sauna_checked_at": null,
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found. Second pass: still_no_sauna_evidence.",
+      "duplicate_of": null
+    },
+    "after": {
+      "name": "Kabuki Springs & Spa",
+      "city_slug": "sf",
+      "neighborhood": "Japantown",
+      "address": "1750 Geary Blvd, San Francisco, CA 94115, USA",
+      "lat": 37.7847765,
+      "lng": -122.4326245,
+      "place_id": "ChIJG1VwBLmAhYARL7PsbVbgBuk",
+      "rating": 4.6,
+      "rating_count": 869,
+      "types": [
+        "Japanese Sauna"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "steam_room",
+        "pool",
+        "massage",
+        "dry_sauna"
+      ],
+      "description": "Japanese communal bathhouse with dry sauna, steam room, hot pool and cold plunge.",
+      "website_url": "http://www.kabukisprings.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Reservations required. Women: Sunday, Wednesday, Friday; men: Thursday, Saturday; all-gender Monday and Tuesday with swimsuits required.",
+      "access_source_url": "https://kabukisprings.com/faq/",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://kabukisprings.com/faq/",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found. Second pass: still_no_sauna_evidence.\n2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 2:00 – 8:00 PM\nTuesday: 10:00 AM – 9:30 PM\nWednesday: 10:00 AM – 9:30 PM\nThursday: 10:00 AM – 9:30 PM\nFriday: 10:00 AM – 9:30 PM\nSaturday: 10:00 AM – 9:30 PM\nSunday: 10:00 AM – 9:30 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": 664,
+    "before": {
+      "id": 664,
+      "name": "Watershed Spa",
+      "address": "514 2nd St SE, Minneapolis, MN 55414",
+      "neighborhood": "St. Anthony Main",
+      "lat": 44.9815,
+      "lng": -93.249,
+      "rating": 4.7,
+      "rating_count": 261,
+      "price": "$$",
+      "types": [
+        "Modern Bathhouse",
+        "Day Spa"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "steam_room",
+        "cold_plunge",
+        "massage",
+        "coed"
+      ],
+      "hours": "Check website for current hours",
+      "place_id": "ChIJ2xjf2jIts1IRtDCt-6HbRVY",
+      "description": "A full-service ritual bathing spa in the historic Switch House on the Mississippi River, offering communal steam, sauna, cold plunge, and holistic wellness treatments.",
+      "created_at": "2026-02-13T20:34:26.17843",
+      "updated_at": "2026-02-13T20:34:26.17843",
+      "photos": [
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/664-0-1771015026757.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/664-1-1771015027231.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/664-2-1771015027893.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/664-3-1771015028297.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/664-4-1771015028723.jpg"
+      ],
+      "gender_policy": null,
+      "website_url": "https://www.watershedspa.com",
+      "city_slug": "minneapolis",
+      "pricing_options": [],
+      "listing_status": "review",
+      "access_policy": "unknown",
+      "access_source_url": null,
+      "access_checked_at": null,
+      "access_notes": null,
+      "sauna_source_url": null,
+      "sauna_checked_at": null,
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found. Second pass: still_no_sauna_evidence.",
+      "duplicate_of": null
+    },
+    "after": {
+      "name": "Watershed Spa",
+      "city_slug": "minneapolis",
+      "neighborhood": "Marcy-Holmes",
+      "address": "514 2nd St SE, Minneapolis, MN 55414, USA",
+      "lat": 44.983098700000006,
+      "lng": -93.24972629999999,
+      "place_id": "ChIJ2xjf2jIts1IRtDCt-6HbRVY",
+      "rating": 4.8,
+      "rating_count": 486,
+      "types": [
+        "Modern Bathhouse"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "steam_room",
+        "cold_plunge",
+        "massage",
+        "coed",
+        "pool"
+      ],
+      "description": "Communal bathhouse with sauna, steam room, hot pool and cold plunge at Watershed’s Main location.",
+      "website_url": "https://www.watershedspa.com/watershed-main?utm_source=google-my-business&utm_medium=organic-search&utm_campaign=gmb-main-cta",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Book bathing at the Main location, 514 2nd St SE. The separate North Loop location is not included.",
+      "access_source_url": "https://www.watershedspa.com/watershed-main",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://www.watershedspa.com/watershed-main",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found. Second pass: still_no_sauna_evidence.\n2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 9:00 AM – 11:00 PM\nTuesday: 9:00 AM – 11:00 PM\nWednesday: 9:00 AM – 11:00 PM\nThursday: 9:00 AM – 11:00 PM\nFriday: 9:00 AM – 11:00 PM\nSaturday: 9:00 AM – 11:00 PM\nSunday: 9:00 AM – 11:00 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": 8,
+    "before": {
+      "id": 8,
+      "name": "Russian & Turkish Baths",
+      "address": "268 E 10th St, New York, NY 10009",
+      "neighborhood": "East Village",
+      "lat": 40.728232,
+      "lng": -73.9835859,
+      "rating": 4.2,
+      "rating_count": 726,
+      "price": "$",
+      "types": [
+        "Russian Banya"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "steam_room",
+        "massage",
+        "coed"
+      ],
+      "hours": "Mon-Fri: 12PM-10PM, Sat: 10AM-10PM, Sun: 9AM-10PM",
+      "place_id": "ChIJT6uag51ZwokRBV2vUMM3FWQ",
+      "description": "Historic East Village banya serving New Yorkers since 1892.",
+      "created_at": "2026-02-08T02:48:42.028228",
+      "updated_at": "2026-02-08T02:48:42.028228",
+      "photos": [
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/8-0-1770565485398.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/8-1-1770565485850.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/8-2-1770565486257.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/8-3-1770565486599.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/8-4-1770565486999.jpg"
+      ],
+      "gender_policy": null,
+      "website_url": "http://www.russianturkishbaths.com/",
+      "city_slug": "nyc",
+      "pricing_options": [
+        {
+          "price": "60",
+          "duration": "Day pass",
+          "description": ""
+        }
+      ],
+      "listing_status": "review",
+      "access_policy": "unknown",
+      "access_source_url": null,
+      "access_checked_at": null,
+      "access_notes": null,
+      "sauna_source_url": null,
+      "sauna_checked_at": null,
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found, category_not_supported_by_crawled_pages. Second pass: still_no_sauna_evidence.",
+      "duplicate_of": null
+    },
+    "after": {
+      "name": "Russian & Turkish Baths",
+      "city_slug": "nyc",
+      "neighborhood": "East Village",
+      "address": "268 E 10th St, New York, NY 10009, USA",
+      "lat": 40.728232,
+      "lng": -73.9835859,
+      "place_id": "ChIJT6uag51ZwokRBV2vUMM3FWQ",
+      "rating": 4.2,
+      "rating_count": 756,
+      "types": [
+        "Russian Banya"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "steam_room",
+        "massage",
+        "coed"
+      ],
+      "description": "Historic East Village bathhouse with five sauna and steam rooms, a cold plunge, roof deck and restaurant.",
+      "website_url": "http://www.russianturkishbaths.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_notes": "Check the venue’s current session schedule and admission rules before visiting.",
+      "access_source_url": "https://www.russianturkishbaths.com/baths",
+      "access_checked_at": "2026-12-02T12:11:53.924Z",
+      "sauna_source_url": "https://www.russianturkishbaths.com/baths",
+      "sauna_checked_at": "2026-12-02T12:11:53.924Z",
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-10-02 quality audit. No confirmed sauna evidence after static and browser review. Missing evidence is not proof of absence. Audit flags: no_sauna_evidence_found, category_not_supported_by_crawled_pages. Second pass: still_no_sauna_evidence.\n2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+      "hours": "Monday: 12:00 – 10:00 PM\nTuesday: 12:00 – 10:00 PM\nWednesday: 12:00 – 10:00 PM\nThursday: 12:00 – 10:00 PM\nFriday: 12:00 – 10:00 PM\nSaturday: 10:00 AM – 10:00 PM\nSunday: 9:00 AM – 10:00 PM"
+    },
+    "photo": ""
+  },
+  {
+    "id": 57,
+    "before": {
+      "id": 57,
+      "name": "Onsen SF",
+      "address": "466 Eddy St, San Francisco, CA 94109",
+      "neighborhood": "Tenderloin",
+      "lat": 37.7836,
+      "lng": -122.4161,
+      "rating": 4.4,
+      "rating_count": 343,
+      "price": "$$",
+      "types": [
+        "Modern Bathhouse"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "steam_room",
+        "pool",
+        "coed",
+        "massage"
+      ],
+      "hours": "Monday: 4:00 – 10:00 PM, Tuesday: Closed, Wednesday: 4:00 – 10:00 PM, Thursday: 2:00 – 10:00 PM, Friday: 10:00 AM – 10:00 PM, Saturday: 10:00 AM – 10:00 PM, Sunday: 10:00 AM – 10:00 PM",
+      "place_id": "ChIJK1YIYZCAhYARUNKhbkuYthE",
+      "description": "Japanese-inspired bathhouse with redwood sauna, steam room, cold plunge, and 15-person soaking pool.",
+      "created_at": "2026-02-08T18:48:54.351801",
+      "updated_at": "2026-10-07T17:00:18.55",
+      "photos": [
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/57-0-1770579197965.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/57-1-1770579198361.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/57-2-1770579198869.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/57-3-1770579199277.jpg",
+        "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/57-4-1770579199624.jpg"
+      ],
+      "gender_policy": "Mixed Schedule",
+      "website_url": "https://onsensf.com",
+      "city_slug": "sf",
+      "pricing_options": [],
+      "listing_status": "active",
+      "access_policy": "unknown",
+      "access_source_url": null,
+      "access_checked_at": null,
+      "access_notes": null,
+      "sauna_source_url": null,
+      "sauna_checked_at": null,
+      "review_notes": "2026-10-02 quality audit. Candidate sauna text: https://www.onsensf.com/bathing. Automated text detection is not verification.\n2026-10-02 refresh: 2 static website pages fetched; 2 sauna text matches (text matches alone are not verification).\nGoogle Places hours/ratings/business status refreshed: OPERATIONAL.\n2026-10-07 listing refresh: Google Places details checked 2026-10-07T16:19:55.194Z; status OPERATIONAL.",
+      "duplicate_of": null
+    },
+    "after": {
+      "types": [
+        "Japanese Sauna"
+      ],
+      "updated_at": "2026-12-02T12:11:53.924Z",
+      "review_notes": "2026-10-02 quality audit. Candidate sauna text: https://www.onsensf.com/bathing. Automated text detection is not verification.\n2026-10-02 refresh: 2 static website pages fetched; 2 sauna text matches (text matches alone are not verification).\nGoogle Places hours/ratings/business status refreshed: OPERATIONAL.\n2026-10-07 listing refresh: Google Places details checked 2026-10-07T16:19:55.194Z; status OPERATIONAL.\n2026-12-02: Corrected to Japanese Sauna per owner request and official Japanese-inspired bathhouse FAQ: https://www.onsensf.com/new-page"
+    },
+    "photo": ""
+  }
+]

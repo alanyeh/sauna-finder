@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1077,
+    "name": "MNTSTUDIO Marina",
+    "city_slug": "sf",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJQ_KZB5CBhYARP29BSb1-s5E.webp"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1078,
+    "name": "SweatHouz Daly City",
+    "city_slug": "sf",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJhbn_PkV7j4ARDcavpmN9LDc.png"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1079,
+    "name": "Ebb & Ember Floating Saunas",
+    "city_slug": "portland",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJN9ib_RinlVQRdFVlZx-JTHk.webp"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1080,
+    "name": "Secret Sauna PDX",
+    "city_slug": "portland",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJkXWrczihlVQR5EcIg8CEzqw.png"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1081,
+    "name": "Embrace North Denver",
+    "city_slug": "denver",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJBf-VLl15bIcR4EhLJXkOCzs.webp"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1082,
+    "name": "All’s Well Sauna & Waterspa",
+    "city_slug": "minneapolis",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJkWyT-pszs1IRaeps2kdTzfI.jpg"
+    ],
+    "listing_status": "active"
+  },
+  {
+    "id": 1083,
+    "name": "Bathhouse Berkeley Heights",
+    "city_slug": "nyc",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/verified-20261129-ChIJPZHCrna7w4kRc0Pn935YgzU.jpg"
+    ],
+    "listing_status": "active"
+  }
+]

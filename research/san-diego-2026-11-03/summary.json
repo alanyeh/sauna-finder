@@ -1,0 +1,48 @@
+{
+  "research_date": "2026-11-03",
+  "venue_records": 94,
+  "by_geographic_scope": {
+    "san_diego_city": 58,
+    "san_diego_county_outside_city": 35,
+    "county_city_boundary_unverified": 1
+  },
+  "by_municipality": {
+    "San Diego": 58,
+    "Chula Vista": 5,
+    "Carlsbad": 5,
+    "El Cajon": 2,
+    "Escondido": 3,
+    "Oceanside": 6,
+    "Santee": 2,
+    "La Mesa": 3,
+    "National City": 2,
+    "Encinitas": 4,
+    "Boundary unverified": 1,
+    "Unincorporated San Diego County": 2,
+    "Solana Beach": 1
+  },
+  "by_access_policy": {
+    "members_only": 41,
+    "day_pass": 11,
+    "public": 36,
+    "treatment": 6
+  },
+  "without_required_membership": 53,
+  "by_category": {
+    "Gym Sauna": 48,
+    "Korean Spa": 2,
+    "Recovery Center": 13,
+    "Day Spa": 9,
+    "Wellness Center": 9,
+    "Private Sauna Studio": 2,
+    "Infrared Sauna": 5,
+    "Float Spa": 1,
+    "Hotel Spa": 5
+  },
+  "excluded_or_unverified_records": 33,
+  "shared_facility_groups_requiring_resolution": [
+    "belmont-park-plunge-fit"
+  ],
+  "validation": "PASS: parse, unique IDs, unique name/address pairs, source URLs, access enums, sauna evidence fields, geography consistency, dates, exclusion separation.",
+  "limits": "Checks validate data structure, not live sauna operation. Coordinates not researched. City boundaries not GIS-validated. One postal-address boundary remains explicitly unresolved."
+}

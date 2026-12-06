@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Nordic Spa at The Alaska Club East",
+    "city_slug": "anchorage",
+    "website_url": "https://www.thealaskaclub.com/nordic-spa",
+    "address": "5201 E Tudor Rd, Anchorage, AK 99507, USA",
+    "neighborhood": "Anchorage",
+    "lat": 61.1815522,
+    "lng": -149.7827016,
+    "place_id": "ChIJfzKM-zWXyFYR-uYDtchENMo",
+    "rating": 3,
+    "rating_count": 4,
+    "types": [
+      "Traditional Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Salt stone sauna, hot tubs and cold plunge.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve a guest session. Ages 21+. $95 on your own or $65 with a member.",
+    "access_source_url": "https://www.thealaskaclub.com/nordic-spa",
+    "sauna_source_url": "https://www.thealaskaclub.com/nordic-spa",
+    "access_checked_at": "2026-12-06T22:08:50.329Z",
+    "sauna_checked_at": "2026-12-06T22:08:50.330Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595154733-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155148-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155500-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155908-3.jpg"
+    ],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 95,
+        "currency": "USD",
+        "description": "Guest session without a member; reservation required, ages 21+"
+      }
+    ],
+    "id": 1145
+  },
+  {
+    "name": "Homer Inn & Spa",
+    "city_slug": "homer",
+    "website_url": "https://www.homerinnandspa.com/spa-services",
+    "address": "895 Ocean Dr Loop, Homer, AK 99603, USA",
+    "neighborhood": "Homer",
+    "lat": 59.6348322,
+    "lng": -151.5207407,
+    "place_id": "ChIJkfFutO0twVYRMkF5CFT02fQ",
+    "rating": 4.7,
+    "rating_count": 121,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna"
+    ],
+    "description": "Cedar Finnish sauna, hot soaking tubs, rain shower and sky deck.",
+    "access_policy": "day_pass",
+    "access_notes": "Book Thermal Escape for two hours of shared access. Call to confirm summer dates and pricing.",
+    "access_source_url": "https://www.homerinnandspa.com/spa-services",
+    "sauna_source_url": "https://www.homerinnandspa.com/spa-services",
+    "access_checked_at": "2026-12-06T22:08:50.331Z",
+    "sauna_checked_at": "2026-12-06T22:08:50.331Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595159688-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595162235-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595163612-2.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1146
+  },
+  {
+    "name": "Warmstone Wellness Spa",
+    "city_slug": "fairbanks",
+    "website_url": "https://www.warmstonewellness.com/",
+    "address": "552 3rd St, Fairbanks, AK 99701, USA",
+    "neighborhood": "Fairbanks",
+    "lat": 64.845373,
+    "lng": -147.69526349999998,
+    "place_id": "ChIJ2aNqHIhFMlERSW0_uFpwa6c",
+    "rating": 4.8,
+    "rating_count": 18,
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "private",
+      "steam_room"
+    ],
+    "description": "Private suite with dry sauna, steam room and cold plunge.",
+    "access_policy": "public",
+    "access_notes": "Two hours by reservation. $350 for the first guest and $100 per additional guest.",
+    "access_source_url": "https://www.warmstonewellness.com/",
+    "sauna_source_url": "https://www.warmstonewellness.com/",
+    "access_checked_at": "2026-12-06T22:08:50.331Z",
+    "sauna_checked_at": "2026-12-06T22:08:50.331Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/fairbanks-warmstone-wellness-spa-1796595165107-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/fairbanks-warmstone-wellness-spa-1796595165801-1.jpg"
+    ],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 350,
+        "currency": "USD",
+        "description": "Two-hour private suite for one guest; $100 per additional guest"
+      }
+    ],
+    "id": 1147
+  }
+]

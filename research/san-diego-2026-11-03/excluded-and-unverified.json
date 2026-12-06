@@ -1,0 +1,354 @@
+{
+  "research_date": "2026-11-03",
+  "records": [
+    {
+      "id": "sd-audit-001",
+      "name": "Deep Wave Wellness",
+      "disposition": "closed",
+      "reason": "Owner confirms studio closed; do not rely on still-live directories.",
+      "source_urls": [
+        "https://www.bloomstreet.studio/projects/deep-wave/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-002",
+      "name": "Balboa Oasis Spa",
+      "disposition": "closed",
+      "reason": "Operator homepage explicitly says permanently closed despite remaining service descriptions.",
+      "source_urls": [
+        "https://www.balboaoasisspa.com/home"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-003",
+      "name": "PLUNJ — Carlsbad",
+      "disposition": "not_yet_open",
+      "reason": "Official location advertised coming soon; not counted as operating.",
+      "source_urls": [
+        "https://www.plunj.co/locations/carlsbad"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-004",
+      "name": "Pure Infrared Sauna Studio — La Jolla",
+      "disposition": "not_yet_open",
+      "reason": "Future branch, distinct from operating Bankers Hill and Solana Beach.",
+      "source_urls": [
+        "https://www.pureinfraredsaunastudio.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-005",
+      "name": "Pure Infrared Sauna Studio — Rancho Santa Fe",
+      "disposition": "not_yet_open",
+      "reason": "Future branch, not counted as operating.",
+      "source_urls": [
+        "https://www.pureinfraredsaunastudio.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-006",
+      "name": "Pure Infrared Sauna Studio — Carlsbad",
+      "disposition": "not_yet_open",
+      "reason": "Future branch, not counted as operating.",
+      "source_urls": [
+        "https://www.pureinfraredsaunastudio.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-007",
+      "name": "Bermuda Club — Rancho Bernardo",
+      "disposition": "not_yet_open",
+      "reason": "Location under development; not counted as operating.",
+      "source_urls": [
+        "https://www.bermudaclubs.com/pages/rancho-bernardo"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-008",
+      "name": "Chuze — Mira Mesa",
+      "disposition": "not_yet_open",
+      "reason": "Operator locations page says coming early 2027.",
+      "source_urls": [
+        "https://chuzefitness.com/Locations/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-009",
+      "name": "Chuze — Escondido North County Mall",
+      "disposition": "not_yet_open",
+      "reason": "Operator locations page says coming early 2027; distinct from operating Felicita branch.",
+      "source_urls": [
+        "https://chuzefitness.com/Locations/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-010",
+      "name": "Eco Chateau — Sorrento Valley",
+      "disposition": "conflicting_location_evidence",
+      "reason": "Older contact information lists branch; current homepage only lists Mission Valley and Otay Ranch. Confirm directly.",
+      "source_urls": [
+        "https://www.spaecochateau.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-011",
+      "name": "Chill N Out UTC",
+      "disposition": "relocating",
+      "reason": "Operator says relocating and provides no confirmed current destination.",
+      "source_urls": [
+        "https://www.chillnoututc.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-012",
+      "name": "Mesa Rim — North City",
+      "disposition": "sauna_service_disruption",
+      "reason": "Men's sauna explicitly closed for repairs. Other sauna availability not confirmed; facility itself remains open.",
+      "source_urls": [
+        "https://mesarim.com/northcity/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-013",
+      "name": "Dan McKinney Family YMCA",
+      "disposition": "sauna_service_confirmation_needed",
+      "reason": "Current English page lists sauna; older translated page retains September sauna-maintenance closure. Confirm reopening. Wellness-center work also scheduled November 5–20.",
+      "source_urls": [
+        "https://www.ymcasd.org/locations/dan-mckinney-family-ymca/",
+        "https://www.ymcasd.org/fa/locations/dan-mckinney-family-ymca/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-014",
+      "name": "Calor Sauna Studios",
+      "disposition": "secondary_sources_only",
+      "reason": "Carlsbad tourism and ClassPass support location/sauna; operator website could not be verified. Candidate, not a confirmed closure.",
+      "source_urls": [
+        "https://visitcarlsbad.com/directory/calor-sauna-studios/",
+        "https://classpass.com/studios/calor-sauna-studios-carlsbad"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-015",
+      "name": "Revitalize Wellness — Pacific Beach",
+      "disposition": "secondary_sources_only",
+      "reason": "Directory lead; official site could not be verified. Do not confuse with unrelated revitalizewellness.life.",
+      "source_urls": [
+        "https://revitalizewellnesspb.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-016",
+      "name": "The Recovery Room SD",
+      "disposition": "secondary_sources_only",
+      "reason": "3220 Kurtz Street Suite 300 directory lead; current operator booking/access not verified.",
+      "source_urls": [
+        "https://www.saunahopper.com/sauna/the-recovery-room-sd/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-017",
+      "name": "Ravive Health & Vitality",
+      "disposition": "secondary_sources_only",
+      "reason": "Directory sauna evidence; current operator sauna/access still needs confirmation.",
+      "source_urls": [
+        "https://www.saunahopper.com/sauna/ravive-health-vitality/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-018",
+      "name": "GoCryo",
+      "disposition": "sauna_not_confirmed_by_operator",
+      "reason": "Current operator confirms cryotherapy/compression and address; sauna only in secondary sources.",
+      "source_urls": [
+        "https://gocryosd.com/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-019",
+      "name": "Crunch — University Square",
+      "disposition": "ambiguous_amenity_evidence",
+      "reason": "Sauna appears in membership comparison but not branch service list. Confirm facility has an operating sauna before promoting.",
+      "source_urls": [
+        "https://www.crunch.com/locations/university-square"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-020",
+      "name": "24 Hour Fitness — Stadium",
+      "disposition": "sauna_not_confirmed_by_operator",
+      "reason": "Generic Pool / Sauna plan row is not branch-specific sauna evidence; amenity list did not establish sauna.",
+      "source_urls": [
+        "https://www.24hourfitness.com/gyms/san-diego-ca/stadium-sport"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-021",
+      "name": "24 Hour Fitness — La Costa",
+      "disposition": "sauna_not_confirmed_by_operator",
+      "reason": "Generic Pool / Sauna plan row insufficient; no branch sauna confirmed.",
+      "source_urls": [
+        "https://www.24hourfitness.com/gyms/carlsbad-ca/la-costa-super-sport"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-022",
+      "name": "Mesa Rim — Mission Valley",
+      "disposition": "sauna_not_confirmed_by_operator",
+      "reason": "Public gym confirmed, but branch-specific sauna evidence unresolved; do not inherit Mira Mesa amenities.",
+      "source_urls": [
+        "https://mesarim.com/missionvalley/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-023",
+      "name": "The Spa at Torrey Pines",
+      "disposition": "nonhotel_access_needs_confirmation",
+      "reason": "Sauna included with treatments. Explicit current nonhotel eligibility not established; older public event is not current access proof.",
+      "source_urls": [
+        "https://www.lodgetorreypines.com/spa-services"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-024",
+      "name": "LÊ TONE Studio",
+      "disposition": "restricted_membership",
+      "reason": "Curated membership approval and private address do not establish general-public access.",
+      "source_urls": [
+        "https://www.letonestudio.com/faqs"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-025",
+      "name": "MCAS Miramar / MCRD / naval-base gyms",
+      "disposition": "restricted_access",
+      "reason": "Military/base eligibility required; excluded from general-public dataset.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-026",
+      "name": "Tijuana bathhouses",
+      "disposition": "outside_geography",
+      "reason": "Outside San Diego County and the United States.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-027",
+      "name": "Sauna builders and retail showrooms",
+      "disposition": "not_public_sauna_venue",
+      "reason": "Sales/installation businesses do not establish bookable public sauna use.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-028",
+      "name": "Mobile sauna rentals",
+      "disposition": "not_fixed_location",
+      "reason": "Delivery/private-event rentals excluded from fixed public-location dataset.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-029",
+      "name": "Hotel del Coronado spa",
+      "disposition": "sauna_not_confirmed",
+      "reason": "Spa/steam-room evidence alone is not enough to confirm dry or infrared sauna.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-030",
+      "name": "Estancia La Jolla spa",
+      "disposition": "sauna_not_confirmed",
+      "reason": "Steam-only evidence not counted as sauna.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-031",
+      "name": "Park Hyatt Aviara / Miraval Life in Balance Spa",
+      "disposition": "sauna_not_confirmed",
+      "reason": "Public spa access lead, but sauna-specific evidence unresolved.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-032",
+      "name": "Felicita Spa",
+      "disposition": "conflicting_secondary_evidence",
+      "reason": "Directory sauna lead conflicts with another listing reporting no sauna. No operator verification.",
+      "source_urls": [],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    },
+    {
+      "id": "sd-audit-033",
+      "name": "Fit Social",
+      "disposition": "possible_duplicate_or_other_access_product",
+      "reason": "Not counted separately from verified Fit branches without proof of an additional sauna location.",
+      "source_urls": [
+        "https://www.fitclubs.com/luxury-wellness-gym-san-diego/fitsocial/"
+      ],
+      "checked_at": "2026-11-03",
+      "included_in_operating_dataset": false
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "additions": [
+    {
+      "name": "Tality Wellness Kitsilano",
+      "description": "Traditional sauna, cold plunge and indoor and outdoor lounges at Broadway and Alma.",
+      "address": "3719 W Broadway, Vancouver, BC V6R 2B9, Canada",
+      "place_id": "ChIJrwpMt1pzhlQRWOE9kKRncuw",
+      "lat": 49.2646643,
+      "lng": -123.18645570000001,
+      "city_slug": "vancouver",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.talitywellness.ca/locations/kitsilano",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.talitywellness.ca/locations/kitsilano",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://www.talitywellness.ca/locations/kitsilano",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Reserve a sauna and cold plunge session directly with the venue.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    },
+    {
+      "name": "Tality Wellness Mount Pleasant",
+      "description": "Fifth-floor sauna and cold plunge studio with a rooftop patio and city views.",
+      "address": "Floor 5, 107 E 3rd Ave Buzzer 501, Vancouver, BC V5T 1C7, Canada",
+      "place_id": "ChIJfUgd10NxhlQRreBLzdPsNZI",
+      "lat": 49.2684938,
+      "lng": -123.1025126,
+      "city_slug": "vancouver",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.talitywellness.ca/locations/mount-pleasant",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.talitywellness.ca/locations/mount-pleasant",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://www.talitywellness.ca/locations/mount-pleasant",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Reserve a sauna and cold plunge session directly with the venue.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    },
+    {
+      "name": "Tality Wellness Shipyards",
+      "description": "North Vancouver sauna and cold plunge studio with a patio and beverage lounge.",
+      "address": "125 Victory Ship Way Unit 240, North Vancouver, BC V7L 0B2, Canada",
+      "place_id": "ChIJ1wOln11xhlQRhnPA4_Ncn4I",
+      "lat": 49.3100944,
+      "lng": -123.0789688,
+      "city_slug": "vancouver",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.talitywellness.ca/locations/shipyards",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.talitywellness.ca/locations/shipyards",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://www.talitywellness.ca/locations/shipyards",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Reserve a sauna and cold plunge session directly with the venue.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    },
+    {
+      "name": "Tevah Wellness",
+      "description": "Yaletown sauna studio with a large tiered cedar sauna, three cold plunge pools and a tea lounge.",
+      "address": "955 Pacific Blvd Unit 955, Vancouver, BC V6B 0P5, Canada",
+      "place_id": "ChIJj1nDWn1xhlQRzNRoh_a0oWQ",
+      "lat": 49.274926099999995,
+      "lng": -123.11391280000001,
+      "city_slug": "vancouver",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.tevahwellness.com/location",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.tevahwellness.com/location",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://www.tevahwellness.com/location",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Reserve a sauna and cold plunge session directly with the venue.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    },
+    {
+      "name": "AetherHaus",
+      "description": "West End sauna and cold plunge studio offering self-guided sessions and European-inspired sauna rituals.",
+      "address": "1768 Davie St, Vancouver, BC V6G 1W2, Canada",
+      "place_id": "ChIJuZzhNq1zhlQRBbCsGo6Lfso",
+      "lat": 49.2869156,
+      "lng": -123.1415118,
+      "city_slug": "vancouver",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.aetherhaus.ca/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.aetherhaus.ca/",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://www.aetherhaus.ca/",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Reserve a sauna and cold plunge session directly with the venue.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    },
+    {
+      "name": "Circle Wellness Granville Island",
+      "description": "Private thermal circuits on Granville Island with a WellPod sauna, cedar soaking tub, cold plunge and heated riverstones.",
+      "address": "1297 Johnston St, Vancouver, BC V6H 3R9, Canada",
+      "place_id": "ChIJPQElRGdxhlQRcIaheqTIUWQ",
+      "lat": 49.2695319,
+      "lng": -123.13174740000001,
+      "city_slug": "vancouver",
+      "types": [
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "private",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://circlewellnessspas.com/locations/vancouver/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://circlewellnessspas.com/locations/vancouver/",
+      "access_checked_at": "2026-11-03T14:52:57.376Z",
+      "sauna_source_url": "https://circlewellnessspas.com/experience/",
+      "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+      "access_notes": "Advance reservation for a private thermal circuit.",
+      "review_notes": "Verified official location website and Google Places operational status on 2026-11-03."
+    }
+  ],
+  "updates": [
+    {
+      "id": 776,
+      "changes": {
+        "sauna_source_url": "https://hastingsspa.com/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 777,
+      "changes": {
+        "sauna_source_url": "https://kolmkontrast.com/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+        "amenities": [
+          "cold_plunge",
+          "dry_sauna"
+        ]
+      }
+    },
+    {
+      "id": 779,
+      "changes": {
+        "sauna_source_url": "https://www.thegoodsauna.com/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 780,
+      "changes": {
+        "sauna_source_url": "https://floathouse.ca/pricing",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 782,
+      "changes": {
+        "sauna_source_url": "https://artofsauna.ca/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 785,
+      "changes": {
+        "sauna_source_url": "https://halsa.ca/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 786,
+      "changes": {
+        "sauna_source_url": "https://www.thefinnishsauna.ca/squamish",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+        "access_notes": "Seasonal Cheekye Ranch pop-up in Squamish. Limited social drop-in dates and private sessions; check the booking calendar before travelling."
+      }
+    },
+    {
+      "id": 802,
+      "changes": {
+        "sauna_source_url": "https://www.ritualurbanretreat.com/sauna-and-cold-plunge-vancouver",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z"
+      }
+    },
+    {
+      "id": 810,
+      "changes": {
+        "sauna_source_url": "https://www.obsidianathleticclub.com/",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+        "amenities": [
+          "dry_sauna"
+        ]
+      }
+    },
+    {
+      "id": 811,
+      "changes": {
+        "sauna_source_url": "https://www.fitness2000.ca/pool-area",
+        "sauna_checked_at": "2026-11-03T14:52:57.376Z",
+        "amenities": [
+          "steam_room",
+          "pool",
+          "massage",
+          "dry_sauna"
+        ]
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "name": "Tality Squamish",
+      "reason": "Google CLOSED_TEMPORARILY; official page still says coming soon in contact details."
+    },
+    {
+      "name": "ALNA Coquitlam",
+      "reason": "Official site advertises upcoming opening; not confirmed open."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+SAN DIEGO PUBLIC SAUNA DATASET
+Research date: November 3, 2026
+
+DELIVERABLE
+94 venue/operator-branch records: 58 classified in San Diego city, 35 elsewhere in San Diego County, and one county venue whose exact city boundary remains unresolved.
+53 records advertise access without a recurring membership (appointment, day/session pass, or qualifying treatment); 41 require a publicly available membership.
+33 additional audit records cover closed/future venues, unresolved candidates and excluded categories.
+Counts describe access products/venues, not individual sauna rooms. Fit Mission Beach and The Plunge may share physical sauna amenities; both records carry the same shared_facility_group.
+
+FILES
+report.html — self-contained searchable report. Filter by city/county, access type, sauna type or any text. Includes linked sources and exclusions.
+locations.json — authoritative structured dataset, under records[] with snapshot metadata.
+excluded-and-unverified.json — excluded and unresolved records with reasons and sources where established.
+summary.json — counts and structural validation outcome.
+build-report.py — reproducible validator/report generator; run with Python 3 from any working directory.
+methodology.txt — this scope, evidence policy and data dictionary.
+
+SCOPE AND PUBLIC ACCESS
+“San Diego” was researched as the city plus its surrounding county, while keeping geographic_scope explicit so the city can be selected alone.
+Included fixed premises with traditional/dry or infrared sauna cabins/rooms and a public appointment, admission, spa-treatment or publicly joinable membership route.
+La Jolla is classified as San Diego city, not a separate municipality. Del Mar-branded businesses with El Camino Real addresses are classified by physical location rather than brand name. Rancho Santa Fe and 4S Ranch postal locality names are not treated automatically as incorporated cities. LA Fitness at 16913 Dove Canyon Road remains boundary-unverified.
+Excluded steam-room-only venues, hot-yoga-only rooms, wraps/blankets, residential/hotel-guest-only amenities without a public route, military facilities, sauna sales/installation businesses, mobile private rentals, coming-soon locations and known closures.
+A gym requiring membership is marked members_only. This means publicly joinable, not unrestricted walk-in use. Age restrictions, waivers and membership tiers can still apply.
+Treatment means book a qualifying spa service/package; it does not imply a standalone sauna pass.
+Some treatment venues also advertise limited day passes; these are retained in notes rather than assumed always available.
+
+RESEARCH AND EVIDENCE
+Used broad geographic and sauna/recovery/spa/gym searches, then checked individual operator sites, service menus, admission policies and branch-specific amenity pages. Booking/enrollment links and current service offerings supported an inference of operation. Third-party directories were discovery leads, not sufficient alone for inclusion.
+Each included row has separate sauna and access source fields, even when both claims come from the same page. Supporting sources cover addresses or policy details where relevant.
+No purchases, booking requests, outreach or telephone calls were made. Live appointment inventory was not comprehensively tested. An available webpage or indexed operator page can be stale: operating_status=advertised_operating is an online-evidence classification, not proof that the sauna was running that day.
+checked_at is the date the evidence was reviewed, not the date the operator updated its page. Search-index evidence may be older than the research date.
+Closures, future openings and conflicts were actively screened. Deep Wave and Balboa Oasis remain discoverable in sauna directories despite closure evidence. Chill N Out advertises relocation. Some gym pages show a generic “Pool / Sauna” plan row even where branch amenity evidence is absent; those rows alone were not accepted.
+No sauna technology was inferred solely from gym type. sauna_unspecified means the sauna is advertised but its heating technology was not established.
+Published prices are optional notes, not a complete price comparison. Introductory prices are labeled; fees/taxes and future price changes are not normalized. No missing price, capacity, temperature, hours, ZIP, coordinate or accessibility feature was invented.
+Medical and wellness-benefit marketing was not incorporated.
+The production database and application were not changed.
+
+COVERAGE LIMITS
+This is a broad evidence-backed research census, not a guaranteed exhaustive register. Small/new studios, poorly indexed businesses and venues without accessible operator documentation may be missing. Unverified is not equivalent to closed.
+Coverage includes independent studios, Korean spas, recovery centers, hotel day spas, fitness clubs, YMCA, climbing gyms, and branch-level checks of 24 Hour Fitness, Chuze, LA Fitness, Crunch, Fit and Life Time.
+Additional discovery leads requiring a future operator-level pass include smaller independent training clubs, rural county spas, and recovery rooms with only social-media booking. Do not publish those as operating based on directory labels.
+Some verified amenities may be temporarily unavailable without an online notice. Consult the linked operator before travel.
+Addresses are research-ready, not delivery/geocoding certified. No GIS boundary validation or coordinates were added. Geographic classification is explicit and conservative where unresolved.
+Shared-facility identity at Belmont Park needs resolution before publishing a count of unique physical sauna sites.
+Excluded audit rows sometimes represent a category rather than a single business; its count must not be interpreted as 33 rejected physical venues.
+This snapshot is not a production import. Geocoding, shared-facility resolution, import schema mapping and final access checks should precede publication.
+
+DATA DICTIONARY
+id: deterministic research identifier derived from venue name; not a production database ID.
+name: operator and branch.
+address: street address and postal locality as advertised, normalized for readability. Missing/conflicting ZIPs are omitted or explained.
+municipality: city, Unincorporated San Diego County, or null when boundary unresolved.
+neighborhood: neighborhood/community where established; null if not assigned.
+county/state/country: San Diego / CA / US.
+geographic_scope: san_diego_city; san_diego_county_outside_city; county_city_boundary_unverified.
+category: principal venue type, not a statement about exclusive services.
+amenities: positive evidence only. dry_sauna, infrared_sauna, sauna_unspecified, steam_room, cold_plunge, showers. Absence is unknown, not proof the amenity is unavailable. General showers were not systematically inventoried.
+access_policy: public (bookable session), day_pass (public day/session admission), treatment (qualifying spa service), members_only (publicly joinable membership).
+public_access_basis: concise description of access model.
+membership_required: true only for records relying on membership evidence; false does not mean walk-ins are accepted.
+operating_status: advertised_operating for included records.
+verification_method: operator_web_evidence.
+checked_at / sauna_checked_at / access_checked_at: evidence-review date, ISO YYYY-MM-DD.
+sauna_source_url / access_source_url: operator evidence URLs for the two inclusion requirements.
+additional_source_urls: supplementary evidence, including partner booking/address evidence and older policy brochures where explicitly qualified.
+access_notes: restrictions, price context, operational caveats or unresolved details.
+latitude/longitude: null throughout; geocoding_status=not_performed.
+shared_facility_group: related premises whose physical amenity overlap needs reconciliation; otherwise null.
+Audit disposition/reason: why a lead is withheld. source_urls may be empty for scope exclusions or leads without established operator evidence.
+
+VALIDATION
+build-report.py checks JSON parsing, unique IDs/name-address pairs, required addresses, county/state consistency, sauna amenity presence, access values, source URL structure, research dates, membership flags, city-scope consistency, null coordinate policy and separation from excluded names.
+These checks assess dataset integrity, not the truth or continued availability of an operator's services.

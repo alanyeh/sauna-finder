@@ -1,0 +1,354 @@
+[
+  {
+    "venue": {
+      "name": "The Space Fort Lauderdale",
+      "query": "The Space Fort Lauderdale 1271 NE 9th Ave Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJA7qg56YB2YgRZpLzMWQWxfM",
+        "formattedAddress": "1271 NE 9th Ave, Fort Lauderdale, FL 33304, USA",
+        "location": {
+          "latitude": 26.141860599999998,
+          "longitude": -80.1351779
+        },
+        "rating": 5,
+        "websiteUri": "https://thespaceftl.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 291,
+        "displayName": {
+          "text": "The Space Fort Lauderdale",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Thermae at ThePEMS Collaborative",
+      "query": "Thermae at ThePEMS Collaborative 112 Rose Dr Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJXQmKIVoA2YgRDklbHEWNxs0",
+        "formattedAddress": "112 Rose Dr, Fort Lauderdale, FL 33316, USA",
+        "location": {
+          "latitude": 26.1081397,
+          "longitude": -80.14192950000002
+        },
+        "rating": 4.7,
+        "websiteUri": "http://www.thepems.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 194,
+        "displayName": {
+          "text": "Thermae@ ThePEMS",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "CALMA",
+      "query": "CALMA 710 NW 5th Ave, Suite 1091 Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJz2PYWBgB2YgRNi98-wrpGgg",
+        "formattedAddress": "710 NW 5th Ave Ste 1091, Fort Lauderdale, FL 33311, USA",
+        "location": {
+          "latitude": 26.132399,
+          "longitude": -80.1484249
+        },
+        "rating": 4.9,
+        "websiteUri": "http://www.calma.club/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 31,
+        "displayName": {
+          "text": "CALMA Wellness Lounge",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Mokara Spa at Omni Fort Lauderdale",
+      "query": "Mokara Spa at Omni Fort Lauderdale 1850 SE 17th St Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJycVlBwkB2YgRpK13tAvojFM",
+        "formattedAddress": "1850 17th St Ramp, Fort Lauderdale, FL 33316, USA",
+        "location": {
+          "latitude": 26.0999642,
+          "longitude": -80.12258
+        },
+        "rating": 4.6,
+        "websiteUri": "https://www.omnihotels.com/hotels/fort-lauderdale/spa?utm_source=gmblisting&utm_medium=organic",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 39,
+        "displayName": {
+          "text": "Mokara Spa",
+          "languageCode": "en"
+        }
+      },
+      {
+        "id": "ChIJmVnJh1MB2YgReFJch2QWz3g",
+        "formattedAddress": "1850 SE 17th St, Fort Lauderdale, FL 33316, USA",
+        "location": {
+          "latitude": 26.1000063,
+          "longitude": -80.1226511
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.omnihotels.com/hotels/fort-lauderdale?utm_source=gmblisting&utm_medium=organic",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 504,
+        "displayName": {
+          "text": "Omni Fort Lauderdale Hotel",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "EVARA Beach Spa at Auberge Beach Residences",
+      "query": "EVARA Beach Spa at Auberge Beach Residences 2200 N Ocean Blvd Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJ4yTmRLcB2YgRnfGPL7mUFGA",
+        "formattedAddress": "2200 N Ocean Blvd, Fort Lauderdale, FL 33305, USA",
+        "location": {
+          "latitude": 26.1567913,
+          "longitude": -80.10074999999999
+        },
+        "rating": 4.4,
+        "websiteUri": "https://evarabeachspa.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 336,
+        "displayName": {
+          "text": "EVARA Beach Spa",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "The Spa at Fort Lauderdale Marriott Harbor Beach",
+      "query": "The Spa at Fort Lauderdale Marriott Harbor Beach 3030 Holiday Dr Fort Lauderdale Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJNVTilyMA2YgRC8TyTWg4yLM",
+        "formattedAddress": "3030 Holiday Dr, Fort Lauderdale, FL 33316, USA",
+        "location": {
+          "latitude": 26.106533300000002,
+          "longitude": -80.1058445
+        },
+        "rating": 4.6,
+        "websiteUri": "https://harborbeach.ipoolside.com/?servicename=SPA?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 136,
+        "displayName": {
+          "text": "The Spa at Fort Lauderdale Marriott Harbor Beach",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Federal Spa",
+      "query": "Federal Spa 1203 N Federal Hwy Hollywood Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJzdu7IyCr2YgRxmghnBasci0",
+        "formattedAddress": "1203 N Federal Hwy, Hollywood, FL 33020, USA",
+        "location": {
+          "latitude": 26.0216697,
+          "longitude": -80.1429215
+        },
+        "rating": 4.9,
+        "websiteUri": "https://federalspa.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 741,
+        "displayName": {
+          "text": "Federal Spa & Restaurant",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "SILA Miami",
+      "query": "SILA Miami 5030 NE 2nd Ave, Unit 405 Miami Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJJeQrnoSx2YgRbJn-rf8hsxM",
+        "formattedAddress": "5030 NE 2nd Ave Unit 405, Miami, FL 33137, USA",
+        "location": {
+          "latitude": 25.821769399999997,
+          "longitude": -80.1919418
+        },
+        "rating": 5,
+        "websiteUri": "https://silamiami.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=main_button",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 125,
+        "displayName": {
+          "text": "Sila Miami",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Pause Studio Brickell",
+      "query": "Pause Studio Brickell 25 SW 9th St, Floor M Miami Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJyS6BCjO32YgRra0MPk0ptMY",
+        "formattedAddress": "25 SW 9th St, Miami, FL 33130, USA",
+        "location": {
+          "latitude": 25.765717199999997,
+          "longitude": -80.1936553
+        },
+        "rating": 4.9,
+        "websiteUri": "https://pausestudio.com/locations/brickell",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 138,
+        "displayName": {
+          "text": "Pause Brickell",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Russian & Turkish Baths Miami Beach",
+      "query": "Russian & Turkish Baths Miami Beach 5445 Collins Ave, Lower Lobby Miami Beach Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJfXYWaeOz2YgR5MEgVXkptg0",
+        "formattedAddress": "5445 Collins Ave, Miami Beach, FL 33140, USA",
+        "location": {
+          "latitude": 25.834374099999998,
+          "longitude": -80.1202116
+        },
+        "rating": 4.5,
+        "websiteUri": "http://www.russianandturkishbaths.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 216,
+        "displayName": {
+          "text": "Russian And Turkish Baths",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Carillon Miami Wellness Resort",
+      "query": "Carillon Miami Wellness Resort 6801 Collins Ave Miami Beach Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJC5by7d2y2YgRUTaS1avvVmU",
+        "formattedAddress": "6801 Collins Ave, Miami Beach, FL 33141, USA",
+        "location": {
+          "latitude": 25.8529812,
+          "longitude": -80.1201794
+        },
+        "rating": 4.2,
+        "websiteUri": "http://www.carillonhotel.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 938,
+        "displayName": {
+          "text": "Carillon Miami Wellness Resort",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "The Standard Spa, Miami Beach",
+      "query": "The Standard Spa, Miami Beach 40 Island Ave Miami Beach Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJi3iJenu02YgRFrHZlqynfjg",
+        "formattedAddress": "40 Island Ave, Miami Beach, FL 33139, USA",
+        "location": {
+          "latitude": 25.79175,
+          "longitude": -80.149086
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.standardhotels.com/miami/properties/miami-beach",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 2689,
+        "displayName": {
+          "text": "The Standard Spa, Miami Beach",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Hürrem Hammam Wellness & Spa",
+      "query": "Hürrem Hammam Wellness & Spa 14652 Biscayne Blvd North Miami Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJM6d-F5Gt2YgR4xiZtJnzG68",
+        "formattedAddress": "14652 Biscayne Blvd, North Miami, Miami, FL 33181, USA",
+        "location": {
+          "latitude": 25.9111339,
+          "longitude": -80.157733
+        },
+        "rating": 4.6,
+        "websiteUri": "https://hurremhammams.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 714,
+        "displayName": {
+          "text": "Hürrem Hammam Wellness & Spa",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Pause Studio Coral Gables",
+      "query": "Pause Studio Coral Gables 111 Palermo Ave, Suite 214 Coral Gables Florida"
+    },
+    "matches": [
+      {
+        "id": "ChIJyZ8gTb632YgRRnEvPk4_gtM",
+        "formattedAddress": "111 Palermo Ave #214, Coral Gables, FL 33134, USA",
+        "location": {
+          "latitude": 25.745869499999998,
+          "longitude": -80.2571171
+        },
+        "rating": 5,
+        "websiteUri": "https://pausestudio.com/coralgables",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 223,
+        "displayName": {
+          "text": "Pause Coral Gables",
+          "languageCode": "en"
+        }
+      }
+    ]
+  }
+]

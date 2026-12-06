@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Acqualina Spa",
+    "city_slug": "miami",
+    "website_url": "https://www.acqualinaresort.com/spa-wellness/",
+    "address": "17875 Collins Ave, Sunny Isles Beach, FL 33160, USA",
+    "neighborhood": "Sunny Isles Beach",
+    "lat": 25.9406845,
+    "lng": -80.1206365,
+    "place_id": "ChIJdVQ_ACWt2YgR1XcrH1azWZU",
+    "rating": 4.1,
+    "rating_count": 9,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "steam_room"
+    ],
+    "description": "Himalayan salt sauna, crystal steam room and cold plunge.",
+    "access_policy": "treatment",
+    "access_notes": "Outside guests welcome by reservation. Check eligible services.",
+    "access_source_url": "https://www.acqualinaresort.com/acqualina-spa/",
+    "sauna_source_url": "https://www.acqualinaresort.com/spa-wellness/",
+    "access_checked_at": "2026-12-06T22:03:15.835Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.835Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-acqualina-spa-1796595144727-0.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1137
+  },
+  {
+    "name": "Rock Spa & Salon at Seminole Hard Rock",
+    "city_slug": "miami",
+    "website_url": "https://casino.hardrock.com/hollywood/amenities/rock-spa-and-salon",
+    "address": "1 Seminole Way, Davie, FL 33314, USA",
+    "neighborhood": "Hollywood",
+    "lat": 26.050635999999997,
+    "lng": -80.212425,
+    "place_id": "ChIJQ5bEGJip2YgRZrNvoKnKF5Y",
+    "rating": 4.3,
+    "rating_count": 187,
+    "types": [
+      "Hotel Spa"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "steam_room"
+    ],
+    "description": "Sauna, hot and cold plunge pools and a Himalayan salt room at the Guitar Hotel.",
+    "access_policy": "treatment",
+    "access_notes": "Reserve a spa package that includes thermal amenities. The Nails + Spa Day bundle includes sauna, steam and pool access; confirm access when booking.",
+    "access_source_url": "https://casino.hardrock.com/hollywood/amenities/rock-spa-and-salon/beauty-for-the-body",
+    "sauna_source_url": "https://casino.hardrock.com/hollywood/amenities/rock-spa-and-salon",
+    "access_checked_at": "2026-12-06T22:03:15.835Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.835Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595145516-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595145775-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595146039-2.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1138
+  },
+  {
+    "name": "Ten Thousand Waves",
+    "city_slug": "santa-fe",
+    "website_url": "https://tenthousandwaves.com/spa/hot-tubs/groups/reserved-community-soaking",
+    "address": "21 Ten Thousand Waves Way, Santa Fe, NM 87501, USA",
+    "neighborhood": "Santa Fe",
+    "lat": 35.7179573,
+    "lng": -105.89043079999999,
+    "place_id": "ChIJedo-aR1OGIcRNtVLp8DZkq0",
+    "rating": 4.6,
+    "rating_count": 1960,
+    "types": [
+      "Japanese Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "The Shin Kobuta bath has a hot tub, sauna and cold plunge.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve up to 72 hours ahead. Community soaking runs Sunday–Thursday at selected times, excluding holidays. Ages 16+; swimsuits required.",
+    "access_source_url": "https://tenthousandwaves.com/spa/hot-tubs/groups/reserved-community-soaking",
+    "sauna_source_url": "https://tenthousandwaves.com/spa/hot-tubs/groups/reserved-community-soaking",
+    "access_checked_at": "2026-12-06T22:03:15.835Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.835Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595146967-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595147468-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595147969-2.jpg"
+    ],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 64,
+        "currency": "USD",
+        "description": "90-minute Reserved Community Soaking session"
+      }
+    ],
+    "id": 1139
+  },
+  {
+    "name": "Alyeska Nordic Spa",
+    "city_slug": "girdwood",
+    "website_url": "https://anordicspa.com/elements/",
+    "address": "1000 Arlberg Ave, Girdwood, AK 99587, USA",
+    "neighborhood": "Girdwood",
+    "lat": 60.9706743,
+    "lng": -149.0959696,
+    "place_id": "ChIJXZbH_ChlyFYRgtDyEQxCBb0",
+    "rating": 4.3,
+    "rating_count": 541,
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "A forest loop with cedar barrel saunas and an outdoor hot and cold bathing circuit.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve hydrotherapy access. Ages 18+. Entrance near the lower tram terminal.",
+    "access_source_url": "https://anordicspa.com/access/",
+    "sauna_source_url": "https://anordicspa.com/elements/",
+    "access_checked_at": "2026-12-06T22:03:15.836Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.836Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148392-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148629-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148876-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595149120-3.jpg"
+    ],
+    "price": null,
+    "pricing_options": [
+      {
+        "price": 125,
+        "currency": "USD",
+        "description": "Hydrotherapy access, from; varies by date"
+      }
+    ],
+    "id": 1140
+  },
+  {
+    "name": "Bota Bota, spa-sur-l’eau",
+    "city_slug": "montreal",
+    "website_url": "https://botabota.ca/en/installations/",
+    "address": "Entrée McGill et, R. de la Commune O, Montréal, QC H2Y 2E2, Canada",
+    "neighborhood": "Montréal",
+    "lat": 45.499865,
+    "lng": -73.5511057,
+    "place_id": "ChIJPzRiZ_YayUwRIOdIDO6HM5U",
+    "rating": 4.3,
+    "rating_count": 6775,
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "A boat spa with panoramic saunas and cold baths overlooking the Old Port.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve water-circuit access. Enter the Old Port at McGill and De la Commune Ouest, then use the wooden footbridge near Maison des Eclusiers. Do not use the postal address.",
+    "access_source_url": "https://botabota.ca/en/installations/",
+    "sauna_source_url": "https://botabota.ca/en/installations/",
+    "access_checked_at": "2026-12-06T22:03:15.836Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.836Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595149720-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595149909-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595150115-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595150464-3.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1141
+  },
+  {
+    "name": "Nordik Spa Village Chelsea",
+    "city_slug": "chelsea",
+    "website_url": "https://chelsea.lenordik.com/spa-village",
+    "address": "16 Chem. Nordik, Chelsea, QC J9B 2P7, Canada",
+    "neighborhood": "Chelsea",
+    "lat": 45.5049506,
+    "lng": -75.8026866,
+    "place_id": "ChIJo6Q5ZXwdzkwRA8UKDzT3r64",
+    "rating": 4.4,
+    "rating_count": 13045,
+    "types": [
+      "Traditional Sauna"
+    ],
+    "amenities": [
+      "dry_sauna"
+    ],
+    "description": "A spa village with several saunas and guided Aufguss rituals.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve thermal access and check the ritual schedule. Alias Nordik Spa-Nature.",
+    "access_source_url": "https://chelsea.lenordik.com/spa-village",
+    "sauna_source_url": "https://chelsea.lenordik.com/spa-village",
+    "access_checked_at": "2026-12-06T22:03:15.836Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.836Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151249-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151436-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151602-2.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1142
+  },
+  {
+    "name": "Scandinave Spa Whistler",
+    "city_slug": "whistler",
+    "website_url": "https://www.scandinave.com/whistler/prepare-your-visit",
+    "address": "8010 Mons Rd, Whistler, BC V8E 1K7, Canada",
+    "neighborhood": "Whistler",
+    "lat": 50.137035100000006,
+    "lng": -122.9475424,
+    "place_id": "ChIJb_V5Mqc8h1QRDyVq7z7ZwZc",
+    "rating": 4.5,
+    "rating_count": 5754,
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "A silent thermal circuit with dry sauna and cold baths.",
+    "access_policy": "day_pass",
+    "access_notes": "Book thermal journey access. Silence and a device-free policy apply.",
+    "access_source_url": "https://www.scandinave.com/whistler/prepare-your-visit",
+    "sauna_source_url": "https://www.scandinave.com/whistler/prepare-your-visit",
+    "access_checked_at": "2026-12-06T22:03:15.836Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.836Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152105-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152429-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152723-2.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1143
+  },
+  {
+    "name": "Yora Nordic Spa Kananaskis",
+    "city_slug": "kananaskis",
+    "website_url": "https://yoranordicspa.com/kananaskis/transformation/",
+    "address": "1 Centennial Dr, Kananaskis Village, AB T0L 2H0, Canada",
+    "neighborhood": "Kananaskis Village",
+    "lat": 50.917865299999995,
+    "lng": -115.1462971,
+    "place_id": "ChIJAQBA--PocFMR3L0OSuoPKjM",
+    "rating": 4.3,
+    "rating_count": 3030,
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "An alpine thermal circuit with Finnish sauna and hot and cold pools.",
+    "access_policy": "day_pass",
+    "access_notes": "Reserve hydrotherapy. Formerly Kananaskis Nordic Spa.",
+    "access_source_url": "https://yoranordicspa.com/kananaskis/transformation/",
+    "sauna_source_url": "https://yoranordicspa.com/kananaskis/transformation/",
+    "access_checked_at": "2026-12-06T22:03:15.836Z",
+    "sauna_checked_at": "2026-12-06T22:03:15.836Z",
+    "listing_status": "active",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153208-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153528-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153738-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595154039-3.jpg"
+    ],
+    "price": null,
+    "pricing_options": [],
+    "id": 1144
+  }
+]

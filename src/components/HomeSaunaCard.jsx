@@ -27,7 +27,7 @@ export default function HomeSaunaCard({ sauna }) {
         )}
       </div>
 
-      <div className="space-y-2">
+      <div className="space-y-0.5">
         <div className="flex items-start justify-between gap-2">
           <h3 className="listing-title line-clamp-2">
             {sauna.name}

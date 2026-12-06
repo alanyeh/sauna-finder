@@ -1,0 +1,258 @@
+[
+  {
+    "venue": {
+      "name": "Alyeska Nordic Spa",
+      "query": "Alyeska Nordic Spa 1000 Arlberg Ave Girdwood Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJXZbH_ChlyFYRgtDyEQxCBb0",
+        "formattedAddress": "1000 Arlberg Ave, Girdwood, AK 99587, USA",
+        "location": {
+          "latitude": 60.9706743,
+          "longitude": -149.0959696
+        },
+        "rating": 4.3,
+        "websiteUri": "https://anordicspa.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 541,
+        "displayName": {
+          "text": "Alyeska Nordic Spa",
+          "languageCode": "en"
+        }
+      },
+      {
+        "id": "ChIJmzNMTsxkyFYRUos_5GwZbeo",
+        "formattedAddress": "1000 Arlberg Ave, Girdwood, AK 99587, USA",
+        "location": {
+          "latitude": 60.970600100000006,
+          "longitude": -149.0981918
+        },
+        "rating": 4.5,
+        "websiteUri": "https://www.alyeskaresort.com/spa/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 51,
+        "displayName": {
+          "text": "Spa At Alyeska",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Nordic Spa at The Alaska Club East",
+      "query": "Nordic Spa at The Alaska Club East 5201 E Tudor Rd Anchorage Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJfzKM-zWXyFYR-uYDtchENMo",
+        "formattedAddress": "5201 E Tudor Rd, Anchorage, AK 99507, USA",
+        "location": {
+          "latitude": 61.1815522,
+          "longitude": -149.7827016
+        },
+        "rating": 3,
+        "websiteUri": "https://www.thealaskaclub.com/nordic-spa/?utm_source=google&utm_medium=organic&utm_campaign=gbp-tacnordicspa-profile",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 4,
+        "displayName": {
+          "text": "Nordic Spa at The Alaska Club",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Homer Inn & Spa",
+      "query": "Homer Inn & Spa 895 Ocean Drive Loop Homer Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJkfFutO0twVYRMkF5CFT02fQ",
+        "formattedAddress": "895 Ocean Dr Loop, Homer, AK 99603, USA",
+        "location": {
+          "latitude": 59.6348322,
+          "longitude": -151.5207407
+        },
+        "rating": 4.7,
+        "websiteUri": "http://www.homerinnandspa.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 121,
+        "displayName": {
+          "text": "Homer Inn & Spa",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Warmstone Wellness Spa",
+      "query": "Warmstone Wellness Spa 552 3rd St Fairbanks Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJ2aNqHIhFMlERSW0_uFpwa6c",
+        "formattedAddress": "552 3rd St, Fairbanks, AK 99701, USA",
+        "location": {
+          "latitude": 64.845373,
+          "longitude": -147.69526349999998
+        },
+        "rating": 4.8,
+        "websiteUri": "https://www.warmstonewellness.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 18,
+        "displayName": {
+          "text": "WARMSTONE WELLNESS SPA",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Augustus G. Brown Pool",
+      "query": "Augustus G. Brown Pool 1619 Glacier Ave Juneau Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJQSfK5ILfAFQR_M2zk8ffclw",
+        "formattedAddress": "1619 Glacier Ave, Juneau, AK 99801, USA",
+        "location": {
+          "latitude": 58.30467519999999,
+          "longitude": -134.4281101
+        },
+        "rating": 4.6,
+        "websiteUri": "https://juneau.org/parks-recreation/juneau-pools",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 31,
+        "displayName": {
+          "text": "Augustus Brown Swimming Pool",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Dimond Park Aquatic Center",
+      "query": "Dimond Park Aquatic Center 3045 Dimond Park Loop Juneau Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJs7OQlPzhAFQRK6ecCEgBU-o",
+        "formattedAddress": "3045 Diamond Pk Lp, Juneau, AK 99801, USA",
+        "location": {
+          "latitude": 58.3784707,
+          "longitude": -134.5896003
+        },
+        "rating": 4.4,
+        "websiteUri": "https://juneau.org/parks-recreation/juneau-pools",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 228,
+        "displayName": {
+          "text": "Dimond Park Aquatic Center",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Mary Siah Recreation Center",
+      "query": "Mary Siah Recreation Center 965 14th Ave Fairbanks Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJZRgzFUtFMlERmaLoZ1P37TI",
+        "formattedAddress": "965 14th Ave, Fairbanks, AK 99701, USA",
+        "location": {
+          "latitude": 64.8358192,
+          "longitude": -147.72930499999998
+        },
+        "rating": 4.4,
+        "websiteUri": "https://secure.rec1.com/AK/fairbanks-north-star-ak/Mary-Siah-Recreation-Center/43192cal",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 124,
+        "displayName": {
+          "text": "Mary Siah Recreation Center",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Gateway Aquatic Center",
+      "query": "Gateway Aquatic Center 601 Schoenbar Rd Ketchikan Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJ-YwkMwAlDFQRReQHIQA1s2A",
+        "formattedAddress": "601 Schoenbar Rd, Ketchikan, AK 99901, USA",
+        "location": {
+          "latitude": 55.34701080000001,
+          "longitude": -131.6414804
+        },
+        "rating": 4.6,
+        "websiteUri": "https://ak-ketchikangatewayborough.civicplus.com/207/Gateway-Recreation-Center",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 50,
+        "displayName": {
+          "text": "Gateway Aquatic Center",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "The Wellness Lounge",
+      "query": "The Wellness Lounge 1005 E Dimond Blvd, Suite 2A Anchorage Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJYY5_f-WZyFYRxBMiHJo7XqQ",
+        "formattedAddress": "1005 E Dimond Blvd, Anchorage, AK 99515, USA",
+        "location": {
+          "latitude": 61.145117600000006,
+          "longitude": -149.86270159999998
+        },
+        "rating": 4.8,
+        "websiteUri": "https://akwellnesslounge.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 72,
+        "displayName": {
+          "text": "The Wellness Lounge",
+          "languageCode": "en"
+        }
+      }
+    ]
+  },
+  {
+    "venue": {
+      "name": "Sauna Valdez",
+      "query": "Sauna Valdez  Valdez Alaska"
+    },
+    "matches": [
+      {
+        "id": "ChIJL0jLoe5HtlYRmGZdsEZCxus",
+        "formattedAddress": "287 Wyatt Way, Valdez, AK 99686, USA",
+        "location": {
+          "latitude": 61.125026299999995,
+          "longitude": -146.3553169
+        },
+        "rating": 5,
+        "websiteUri": "https://saunavaldezak.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 26,
+        "displayName": {
+          "text": "Sauna Valdez",
+          "languageCode": "en"
+        }
+      }
+    ]
+  }
+]

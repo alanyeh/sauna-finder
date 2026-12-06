@@ -1,0 +1,225 @@
+{
+  "article": "https://torontolife.com/city/best-sauna-cold-plunge-in-toronto/",
+  "alreadyPresent": [
+    818,
+    821,
+    822,
+    829
+  ],
+  "insert": [
+    {
+      "name": "SANA",
+      "city_slug": "toronto",
+      "address": "211 Geary Ave, Toronto, ON M6H 2C1, Canada",
+      "lat": 43.669477099999995,
+      "lng": -79.4382878,
+      "place_id": "ChIJvaL3FwU1K4gR3xM0h0PDMUY",
+      "types": [
+        "Russian Banya"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "infrared_sauna",
+        "steam_room",
+        "cold_plunge"
+      ],
+      "description": "Modern banya on Geary Avenue with traditional and infrared saunas, a steam room, two cold plunges, and a restaurant.",
+      "website_url": "https://www.sanasana.ca/info",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.sanasana.ca/info",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Day passes can be booked online.",
+      "sauna_source_url": "https://www.sanasana.ca/info",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "Trove Wellbeing",
+      "city_slug": "toronto",
+      "address": "426 Adelaide St W, Toronto, ON M5V 0M8, Canada",
+      "lat": 43.646555,
+      "lng": -79.3972209,
+      "place_id": "ChIJI_lzILk1K4gRJSiw_mnsU1Q",
+      "types": [
+        "Wellness Center"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "description": "Wellbeing studio on Adelaide Street with bookable private infrared sauna and cold plunge sessions.",
+      "website_url": "https://trovewellbeing.com/infrared-sauna-and-cold-plunge/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://trovewellbeing.com/infrared-sauna-and-cold-plunge/",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Book a sauna and cold plunge appointment through the venue.",
+      "sauna_source_url": "https://trovewellbeing.com/infrared-sauna-and-cold-plunge/",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "Alter College West",
+      "city_slug": "toronto",
+      "address": "860 College St, Toronto, ON M6H 1A2, Canada",
+      "lat": 43.654343399999995,
+      "lng": -79.4237508,
+      "place_id": "ChIJ9976Omo1K4gRtmdVAP2mohU",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "description": "College West sauna and ice bath studio offering guided and self-guided contrast sessions.",
+      "website_url": "https://www.alterwellness.ca/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.alterwellness.ca/",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Book a session; passes and memberships are available.",
+      "sauna_source_url": "https://www.alterwellness.ca/",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "Alter Leslieville",
+      "city_slug": "toronto",
+      "address": "988 Queen St E, Toronto, ON M4M 1K1, Canada",
+      "lat": 43.661269499999996,
+      "lng": -79.3396973,
+      "place_id": "ChIJ64roAevL1IkR2O6qwK2LV-Q",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "description": "Leslieville sauna and ice bath studio offering guided and self-guided contrast sessions.",
+      "website_url": "https://www.alterwellness.ca/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.alterwellness.ca/",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Book a session; passes and memberships are available.",
+      "sauna_source_url": "https://www.alterwellness.ca/",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "Tonic Spa at The Well",
+      "city_slug": "toronto",
+      "address": "Terrace Level, Sweat and Tonic at The Well, 486 Front St W Unit SF 32 and 33, Toronto, ON M5V 0V2, Canada",
+      "lat": 43.6424635,
+      "lng": -79.39675319999999,
+      "place_id": "ChIJtbzpgmU1K4gRm4YfjDdwyhY",
+      "types": [
+        "Day Spa"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "infrared_sauna",
+        "cold_plunge",
+        "private",
+        "pool",
+        "massage"
+      ],
+      "description": "Spa at The Well with a communal sauna and pool deck plus a separately bookable private sauna and cold plunge suite.",
+      "website_url": "https://sweatandtonic.com/pages/spa",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://sweatandtonic.com/pages/spa",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Book pool-deck access or the private hot and cold suite; the cold plunge is in the private suite.",
+      "sauna_source_url": "https://sweatandtonic.com/pages/spa",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "RCVRI Toronto",
+      "city_slug": "toronto",
+      "address": "8 Mercer St, Toronto, ON M5V 0C4, Canada",
+      "lat": 43.6459498,
+      "lng": -79.3897558,
+      "place_id": "ChIJgzwNa6c1K4gRpA5F7ddxdWE",
+      "types": [
+        "Recovery Center"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "description": "Mercer Street recovery studio with traditional saunas and hot and cold water contrast therapy.",
+      "website_url": "https://www.rcvri.co/en-ca/toronto/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.rcvri.co/en-ca/toronto/",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Book online; sessions, packages and memberships are available.",
+      "sauna_source_url": "https://www.rcvri.co/en-ca/toronto/",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    },
+    {
+      "name": "10XTO Contrast Zone",
+      "city_slug": "toronto",
+      "address": "107 Princes' Blvd, Toronto, ON M6K 3C3, Canada",
+      "lat": 43.6337903,
+      "lng": -79.4118888,
+      "place_id": "ChIJzXHVjBo1K4gRZXGYUsIFXig",
+      "types": [
+        "Gym Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "description": "Private athletic club with a Finnish sauna and two cold plunge tubs in its Contrast Zone.",
+      "website_url": "https://www.10xto.com/toronto-hot-cold-contrast-therapy",
+      "listing_status": "active",
+      "access_policy": "members_only",
+      "access_source_url": "https://www.10xto.com/toronto-hot-cold-contrast-therapy",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Private members club. Membership is required; Hotel X guests should contact the club about access and reservations during their stay.",
+      "sauna_source_url": "https://www.10xto.com/toronto-hot-cold-contrast-therapy",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "review_notes": "Verified official venue website and Google Places on 2026-10-31. Toronto Life article reconciliation.",
+      "photos": [],
+      "pricing_options": []
+    }
+  ],
+  "update": {
+    "id": 820,
+    "changes": {
+      "listing_status": "active",
+      "types": [
+        "Modern Bathhouse"
+      ],
+      "website_url": "https://beaire.com/en/aire-ancient-baths-toronto",
+      "sauna_source_url": "https://beaire.com/en/aire-ancient-baths-toronto",
+      "sauna_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_policy": "public",
+      "access_source_url": "https://beaire.com/en/aire-ancient-baths-toronto",
+      "access_checked_at": "2026-11-01T23:05:36.737Z",
+      "access_notes": "Reserve a thermal bath experience directly with AIRE.",
+      "description": "Thermal bathhouse in a restored Front Street building with eight baths, a dry sauna, a steam room, and optional massage experiences.",
+      "review_notes": "2026-10-31: official Toronto location page explicitly confirms dry sauna and steam room; resolved earlier missing-evidence review."
+    }
+  }
+}

@@ -1,9 +1,11 @@
-import AccessDetails from './AccessDetails';
+import { ACCESS_LABELS } from '../lib/saunaQuality';
+import { saunaPath } from '../lib/saunaRoutes';
+import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
-import { amenityLabels } from '../lib/amenities';
+import { formatPrice, formatPriceRange } from '../lib/pricing';
 
 const MAP_ID = 'sauna_finder_map';
 
@@ -50,10 +52,14 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
   }, [onClick, sauna]);
 
   if (sauna.lat == null || sauna.lng == null) return null;
+  const photos = sauna.photos?.length ? sauna.photos : sauna.photo_url ? [sauna.photo_url] : [];
+  const reviewCount = sauna.rating_count ?? sauna.ratingCount;
+  const priceOption = sauna.pricing_options?.[0];
 
   return (
     <>
       <AdvancedMarker
+        title={sauna.name}
         position={{ lat: sauna.lat, lng: sauna.lng }}
         onClick={handleClick}
       >
@@ -66,13 +72,14 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
         <InfoWindow
           position={{ lat: sauna.lat, lng: sauna.lng }}
           onCloseClick={() => onClick(null)}
+          maxWidth={340}
           headerDisabled
         >
-          <div className="min-w-[280px] overflow-hidden">
-            {(sauna.photos || sauna.photo_url) && (
+          <div className="sauna-map-popup w-[320px] max-w-[calc(100vw-64px)] overflow-hidden font-sans">
+            {photos.length > 0 && (
               <div className="relative">
                 <PhotoCarousel
-                  photos={sauna.photos || (sauna.photo_url ? [sauna.photo_url] : [])}
+                  photos={photos}
                   alt={sauna.name}
                 />
                 <button
@@ -84,59 +91,15 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
                 </button>
               </div>
             )}
-            <div className="px-0 py-3 font-sans">
-              <h3 className="text-base font-medium mb-1.5 text-charcoal">
-                {sauna.name}
-              </h3>
-              {sauna.types && sauna.types.length > 0 && (
-                <p className="text-xs text-warm-gray mb-2 capitalize font-sans">
-                  {sauna.types.join(', ')}
-                </p>
-              )}
-              <AccessDetails sauna={sauna} />
-              {sauna.rating != null && (
-                <div className="flex items-center gap-1.5 mb-2 text-[13px] font-sans">
-                  <span className="text-accent-blue">★</span>
-                  <span className="font-medium">{sauna.rating}</span>
-                  {sauna.ratingCount != null && (
-                    <span className="text-warm-gray text-xs">
-                      ({sauna.ratingCount.toLocaleString()})
-                    </span>
-                  )}
-                </div>
-              )}
-              {sauna.amenities && sauna.amenities.length > 0 && (
-                <div className="flex flex-wrap gap-1.5 mb-3">
-                  {sauna.amenities.filter(a => amenityLabels[a]).map(amenity => (
-                    <span
-                      key={amenity}
-                      className="amenity-badge"
-                    >
-                      {amenityLabels[amenity]}
-                    </span>
-                  ))}
-                </div>
-              )}
-              <div className="flex gap-2 font-sans">
-                <a
-                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="ui-button ui-button-primary flex-1"
-                >
-                  View on Maps
-                </a>
-                {sauna.website_url && (
-                  <a
-                    href={sauna.website_url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="ui-button flex-1"
-                  >
-                    View Website
-                  </a>
-                )}
+            {!sauna.photos?.length && !sauna.photo_url && <button onClick={() => onClick(null)} aria-label="Close" className="float-right m-2 w-7 h-7">✕</button>}
+            <div className="p-3 font-sans">
+              <div className="flex items-start justify-between gap-3 mb-1">
+                <Link to={saunaPath(sauna)} className="text-base font-medium text-charcoal leading-snug hover:underline">{sauna.name}</Link>
+                {sauna.rating != null && <span className="shrink-0 text-[13px] whitespace-nowrap"><span className="text-accent-blue">★</span> {sauna.rating}{reviewCount != null && <span className="text-warm-gray"> ({reviewCount.toLocaleString()})</span>}</span>}
               </div>
+              {sauna.types?.length > 0 && <p className="text-sm text-warm-gray mb-2">{sauna.types.join(', ')}</p>}
+              {sauna.access_policy && sauna.access_policy !== 'unknown' && sauna.access_policy !== 'public' && <p className="text-xs text-warm-gray mb-2">{ACCESS_LABELS[sauna.access_policy]}</p>}
+              {priceOption ? <p className="text-sm text-charcoal mt-2"><span className="font-medium">{formatPrice(priceOption.price, sauna.city_slug, priceOption.currency)}</span>{priceOption.description && <span className="text-warm-gray"> · {priceOption.description}</span>}</p> : sauna.price ? <p className="text-sm text-charcoal mt-2">{formatPriceRange(sauna.price, sauna.city_slug)}</p> : null}
             </div>
           </div>
         </InfoWindow>

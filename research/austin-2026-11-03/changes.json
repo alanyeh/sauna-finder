@@ -1,0 +1,468 @@
+{
+  "rows": [
+    {
+      "name": "Cøntrast",
+      "description": "East Austin sauna garden with a traditional barrel sauna and cold plunges, plus reservable private infrared sauna suites.",
+      "address": "1915 E Martin Luther King Jr Blvd #101, Austin, TX 78702, USA",
+      "place_id": "ChIJFfDvqlC1RIYRW6-z08Ot3_I",
+      "lat": 30.279635499999994,
+      "lng": -97.7201999,
+      "city_slug": "austin",
+      "types": [
+        "Boutique Sauna",
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "infrared_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://contrastatx.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://contrastatx.com/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://contrastatx.com/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "ULU Recovery & Wellness",
+      "description": "South First wellness studio offering private sauna and cold plunge suites, with traditional and infrared sauna options.",
+      "address": "1600 S 1st St Ste 140, Austin, TX 78704, USA",
+      "place_id": "ChIJBYB52p-1RIYRgTCF0NPlxrU",
+      "lat": 30.2488782,
+      "lng": -97.755692,
+      "city_slug": "austin",
+      "types": [
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "infrared_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://uluwellness.com/treatments/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://uluwellness.com/treatments/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://uluwellness.com/treatments/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Sweatcity Health and Recovery",
+      "description": "Communal cedar sauna and two cold plunges in the Casa de Luz courtyard on Toomey Road.",
+      "address": "1701 Toomey Rd, Austin, TX 78704, USA",
+      "place_id": "ChIJacNUkyBNW4YRis5q1h9PNz0",
+      "lat": 30.264285899999997,
+      "lng": -97.7616189,
+      "city_slug": "austin",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.sweatcityatx.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.sweatcityatx.com/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.sweatcityatx.com/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Bathe",
+      "description": "East Cesar Chavez soaking garden with sauna and cold plunge sessions available through public soak passes.",
+      "address": "2922 E Cesar Chavez St, Austin, TX 78702, USA",
+      "place_id": "ChIJ8zlCvXa1RIYRg1W9vQuip2s",
+      "lat": 30.2527081,
+      "lng": -97.71107429999999,
+      "city_slug": "austin",
+      "types": [
+        "Outdoor Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.batheaustin.com/first-timers",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.batheaustin.com/first-timers",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.batheaustin.com/first-timers",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Sauna House Austin North Loop",
+      "description": "North Loop Sauna Garden with wood-burning saunas and cold plunges. This interim outdoor garden operates ahead of the planned permanent bathhouse.",
+      "address": "1507 W N Loop Blvd, Austin, TX 78756, USA",
+      "place_id": "ChIJO_bZSgDLRIYR8sZ7XbBIz4w",
+      "lat": 30.3247522,
+      "lng": -97.7380251,
+      "city_slug": "austin",
+      "types": [
+        "Outdoor Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.saunahouse.com/pages/austin-north-loop",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.saunahouse.com/pages/austin-north-loop",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.saunahouse.com/pages/austin-north-loop",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "SWEATLAND",
+      "description": "South Lamar studio with private infrared sauna cabin sessions. Check the booking options to distinguish cabins from infrared dome treatments.",
+      "address": "215 S Lamar Blvd, Austin, TX 78704, USA",
+      "place_id": "ChIJOX4n4Hm1RIYREc0wEX21Yco",
+      "lat": 30.2636403,
+      "lng": -97.7571217,
+      "city_slug": "austin",
+      "types": [
+        "Infrared Sauna",
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.thesweatland.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.thesweatland.com/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.thesweatland.com/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Ceremony",
+      "description": "South Lamar communal wellness space with cedar saunas, cold plunges and separately bookable massage services.",
+      "address": "1706 S Lamar Blvd, Austin, TX 78704, USA",
+      "place_id": "ChIJpc3cmPq0RIYRf-49OGSPB4k",
+      "lat": 30.250526200000003,
+      "lng": -97.76626650000001,
+      "city_slug": "austin",
+      "types": [
+        "Boutique Sauna"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "cold_plunge",
+        "massage"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://ceremonyspa.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://ceremonyspa.com/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://ceremonyspa.com/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Cedar Banya",
+      "description": "Cedar Park Russian banya offering sauna, steam and cold plunge facilities, with public passes and private group bookings.",
+      "address": "753 S Bell Blvd, Cedar Park, TX 78613, USA",
+      "place_id": "ChIJXS_FJ_YtW4YR4q-Ck6uoe9U",
+      "lat": 30.5013871,
+      "lng": -97.8189177,
+      "city_slug": "austin",
+      "types": [
+        "Russian Banya"
+      ],
+      "amenities": [
+        "dry_sauna",
+        "steam_room",
+        "cold_plunge"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://cedarbanya.com/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://cedarbanya.com/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://cedarbanya.com/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Generator Athlete Lab",
+      "description": "South Lamar recovery studio offering infrared sauna and hot and cold tub sessions, with recovery day passes available.",
+      "address": "2043 S Lamar Blvd Ste 2 100, Austin, TX 78704, USA",
+      "place_id": "ChIJzWI6LRC1RIYR_QGmkP5YID4",
+      "lat": 30.248310599999996,
+      "lng": -97.76940700000002,
+      "city_slug": "austin",
+      "types": [
+        "Recovery Center"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "cold_plunge",
+        "private",
+        "massage"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.generatorathletelab.com/recover",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.generatorathletelab.com/recover",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.generatorathletelab.com/recover",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "SweatHouz The Grove",
+      "description": "Private contrast suites at The Grove combining infrared sauna, cold plunge and a shower.",
+      "address": "2606 Perseverance Dr, Austin, TX 78731, USA",
+      "place_id": "ChIJC0tKw3DLRIYRtqzmVHhKUIk",
+      "lat": 30.318368,
+      "lng": -97.75216100000002,
+      "city_slug": "austin",
+      "types": [
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://sweathouz.com/the-grove-book-now/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://sweathouz.com/the-grove-book-now/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://sweathouz.com/the-grove-book-now/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "SweatHouz Belterra",
+      "description": "Belterra-area studio offering private infrared sauna and cold plunge suites.",
+      "address": "12400 US-290 Ste 400, Austin, TX 78737, USA",
+      "place_id": "ChIJvyKPvWdHW4YRw1uoM8CrYVQ",
+      "lat": 30.207717299999995,
+      "lng": -97.9763723,
+      "city_slug": "austin",
+      "types": [
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "cold_plunge",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://sweathouz.com/belterra-book-now/",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://sweathouz.com/belterra-book-now/",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://sweathouz.com/belterra-book-now/",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Perspire Sauna Studio Austin Triangle",
+      "description": "Private infrared sauna sessions at Austin Triangle. Cooling shower options are distinct from an immersion cold plunge.",
+      "address": "4601 N Lamar Blvd #501, Austin, TX 78751, USA",
+      "place_id": "ChIJaSTsDM3LRIYRK6fgUnOwSnw",
+      "lat": 30.3151485,
+      "lng": -97.7356655,
+      "city_slug": "austin",
+      "types": [
+        "Infrared Sauna",
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.perspiresaunastudio.com/locations/austin-triangle",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.perspiresaunastudio.com/locations/austin-triangle",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.perspiresaunastudio.com/locations/austin-triangle",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    },
+    {
+      "name": "Perspire Sauna Studio Austin Southwest",
+      "description": "Southwest Austin studio offering reservable private infrared sauna sessions.",
+      "address": "4404 W William Cannon Dr Ste C, Austin, TX 78749, USA",
+      "place_id": "ChIJeXFPNxJLW4YRRgmCpIIVyv0",
+      "lat": 30.223885199999998,
+      "lng": -97.83914399999999,
+      "city_slug": "austin",
+      "types": [
+        "Infrared Sauna",
+        "Private Sauna Studio"
+      ],
+      "amenities": [
+        "infrared_sauna",
+        "private"
+      ],
+      "photos": [],
+      "pricing_options": [],
+      "website_url": "https://www.perspiresaunastudio.com/locations/austin-southwest",
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.perspiresaunastudio.com/locations/austin-southwest",
+      "access_checked_at": "2026-11-04T05:06:27.380Z",
+      "sauna_source_url": "https://www.perspiresaunastudio.com/locations/austin-southwest",
+      "sauna_checked_at": "2026-11-04T05:06:27.380Z",
+      "access_notes": "Book a session or pass directly with the venue; confirm current availability and what is included.",
+      "review_notes": "Official venue website and Google Places operational status checked November 3, 2026."
+    }
+  ],
+  "photoSources": [
+    {
+      "place_id": "ChIJFfDvqlC1RIYRW6-z08Ot3_I",
+      "name": "Cøntrast",
+      "sources": [
+        "http://contrastatx.com/img/garden.jpg",
+        "http://contrastatx.com/img/suite.jpg"
+      ]
+    },
+    {
+      "place_id": "ChIJacNUkyBNW4YRis5q1h9PNz0",
+      "name": "Sweatcity Health and Recovery",
+      "sources": [
+        "https://cdn.sanity.io/images/vkxrnb8n/production/0a6dac4b143bcb9f0ed2b91429862a635798b793-1448x1086.png?w=1600&q=90&auto=format",
+        "https://cdn.sanity.io/images/vkxrnb8n/production/d9d76b506f7a9aef37a3be4038f2b73b895234f9-1086x1448.png?w=1600&q=90&auto=format"
+      ]
+    },
+    {
+      "place_id": "ChIJ8zlCvXa1RIYRg1W9vQuip2s",
+      "name": "Bathe",
+      "sources": [
+        "https://static.wixstatic.com/media/723500_7a2a7a2a43f44f17b7d340ac5ddf4cbc~mv2.jpg",
+        "https://static.wixstatic.com/media/723500_5e4a6c820a814304a22245fc99ba8bee~mv2.jpg"
+      ]
+    },
+    {
+      "place_id": "ChIJO_bZSgDLRIYR8sZ7XbBIz4w",
+      "name": "Sauna House Austin North Loop",
+      "sources": [
+        "https://www.saunahouse.com/cdn/shop/files/AUSTIN_02_1928.webp?v=1767995360&width=2048",
+        "https://www.saunahouse.com/cdn/shop/files/AUSTIN2334_e36192b9-399c-48d7-aa06-54c2fdf737ee.jpg?v=1767996331&width=1800"
+      ]
+    },
+    {
+      "place_id": "ChIJOX4n4Hm1RIYREc0wEX21Yco",
+      "name": "S W E A T L A N D",
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/62411397e10b50416d9df4a9/0c71a966-ca32-4d1c-b4b6-d3c61ff3d169/Infrared+Sauna+Austin",
+        "https://images.squarespace-cdn.com/content/v1/62411397e10b50416d9df4a9/c7632a81-31a1-4f95-9903-0323b98b7966/Infrared+Sauna+Austin"
+      ]
+    },
+    {
+      "place_id": "ChIJpc3cmPq0RIYRf-49OGSPB4k",
+      "name": "Ceremony",
+      "sources": [
+        "https://ceremonyspa.com/wp-content/uploads/2025/09/Ceremony-Spa-Indoor-Plunge.jpeg",
+        "https://ceremonyspa.com/wp-content/uploads/2024/07/DSCF2784-1.jpg"
+      ]
+    },
+    {
+      "place_id": "ChIJXS_FJ_YtW4YR4q-Ck6uoe9U",
+      "name": "Cedar Banya",
+      "sources": [
+        "https://cedarbanya.com/wp-content/uploads/2025/08/Cedar-Banya-scaled.jpg",
+        "https://cedarbanya.com/wp-content/uploads/2025/12/unnamed-1-min-768x1024.jpg"
+      ]
+    },
+    {
+      "place_id": "ChIJzWI6LRC1RIYR_QGmkP5YID4",
+      "name": "Generator Athlete Lab",
+      "sources": [
+        "https://images.squarespace-cdn.com/content/v1/59ef5ed2e45a7c24998520c6/1629163787147-0EPIAUOGBRA9B37QYCNC/C1_00225.JPG",
+        "https://images.squarespace-cdn.com/content/v1/59ef5ed2e45a7c24998520c6/1612204410786-WYJNV240UYWXHTZJFILA/generator-067.jpg"
+      ]
+    },
+    {
+      "place_id": "ChIJBYB52p-1RIYRgTCF0NPlxrU",
+      "name": "ULU Recovery & Wellness",
+      "sources": [
+        "https://uluwellness.com/wp-content/uploads/2025/06/MG_4834.jpg"
+      ]
+    }
+  ],
+  "deferred": [
+    [
+      "Kuya",
+      "Google permanently closed"
+    ],
+    [
+      "Ocean Lab",
+      "Google permanently closed"
+    ],
+    [
+      "Melt Well Austin",
+      "Google permanently closed; Austin page unavailable"
+    ],
+    [
+      "PORTAL Austin",
+      "Official page says coming soon"
+    ],
+    [
+      "Sapien",
+      "Day passes and memberships unavailable; public sauna access unclear"
+    ],
+    [
+      "Mantle",
+      "Sauna evidence not confirmed"
+    ]
+  ]
+}

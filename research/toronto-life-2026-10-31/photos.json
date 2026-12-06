@@ -1,0 +1,86 @@
+[
+  {
+    "id": 959,
+    "name": "SANA",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/959-official-1793634561044-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/959-official-1793634562097-1.jpg"
+    ],
+    "sources": [
+      "https://cdn.prod.website-files.com/68826ce881e7c6875d46ed2a/68f2ae49c2385e4f4fa86055_DrySana.avif",
+      "https://cdn.prod.website-files.com/68826ce881e7c6875d46ed2a/68f37fd064ace7f9baef0cd4_ColdPlunges.avif"
+    ]
+  },
+  {
+    "id": 960,
+    "name": "Trove Wellbeing",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/960-official-1793634563090-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/960-official-1793634563634-1.jpg"
+    ],
+    "sources": [
+      "https://trovewellbeing.com/wp-content/uploads/2026/04/fs-trove-3364-3-1024x683.jpg",
+      "https://trovewellbeing.com/wp-content/uploads/2026/04/fs-trove-3388-683x1024.jpg"
+    ]
+  },
+  {
+    "id": 961,
+    "name": "Alter College West",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/961-official-1793634564376-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/961-official-1793634565204-1.jpg"
+    ],
+    "sources": [
+      "https://cdn.prod.website-files.com/659ff802cf5099809f495169/65ac5bcba78ed7f6ff4f6520_sauna.jpeg",
+      "https://cdn.prod.website-files.com/659ff802cf5099809f495169/6601c0da934bb8bde6e42f0e_ALTER-0804-min.jpg"
+    ]
+  },
+  {
+    "id": 962,
+    "name": "Alter Leslieville",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/962-official-1793634566316-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/962-official-1793634566846-1.jpg"
+    ],
+    "sources": [
+      "https://cdn.prod.website-files.com/659ff802cf5099809f495169/695715560944872f18189885_D54A3174.jpg",
+      "https://cdn.prod.website-files.com/659ff802cf5099809f495169/69571557423a4b377ecd16f6_D54A3472.jpg"
+    ]
+  },
+  {
+    "id": 963,
+    "name": "Tonic Spa at The Well",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/963-official-1793634567499-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/963-official-1793634567992-1.jpg"
+    ],
+    "sources": [
+      "https://sweatandtonic.com/cdn/shop/files/HotandColdTherapyTonicSpSweatandTonic.jpg?width=1200",
+      "https://sweatandtonic.com/cdn/shop/files/HotColdTherapy_Sauna.png?width=1200"
+    ]
+  },
+  {
+    "id": 964,
+    "name": "RCVRI Toronto",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/964-official-1793634568617-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/964-official-1793634569222-1.jpg"
+    ],
+    "sources": [
+      "https://www.rcvri.co/en-ca/wp-content/uploads/sites/9/2025/06/24.png",
+      "https://www.rcvri.co/en-ca/wp-content/uploads/sites/9/2025/06/Untitled-design-4-copy-2.png"
+    ]
+  },
+  {
+    "id": 965,
+    "name": "10XTO Contrast Zone",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/965-official-1793634569853-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/965-official-1793634570413-1.jpg"
+    ],
+    "sources": [
+      "https://static.wixstatic.com/media/dacce5_0a5577e7ad9a4a80b75abf06118cc790~mv2.jpg",
+      "https://static.wixstatic.com/media/dacce5_58b13524bdbf4ba2a013faf35134e3e2~mv2.jpg"
+    ]
+  }
+]

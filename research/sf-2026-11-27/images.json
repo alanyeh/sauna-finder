@@ -1,0 +1,103 @@
+[
+  {
+    "venue": "mnt-marina",
+    "page": "https://mntstudio.co/marina/sauna",
+    "image": "http://static1.squarespace.com/static/516cd467e4b06cb596b9d567/t/66c8f57ae4d3a2464375c771/1724446074749/LMX02980.jpg?format=1500w",
+    "file": "images/mnt-marina-1.webp",
+    "bytes": 97358,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "mnt-marina",
+    "page": "https://mntstudio.co/marina/sauna",
+    "image": "https://images.squarespace-cdn.com/content/v1/516cd467e4b06cb596b9d567/98ccc591-de79-4353-a298-7ebbf815a616/MNT+Brand+Board.png?format=1500w",
+    "file": "images/mnt-marina-2.webp",
+    "bytes": 33802,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "mnt-marina",
+    "page": "https://mntstudio.co/marina/sauna",
+    "image": "https://images.squarespace-cdn.com/content/v1/516cd467e4b06cb596b9d567/4dc81106-f5af-4f98-ad2c-b72e9ba66acd/Alistair_20-10-07_1180-Edit+%281%29.jpg",
+    "file": "images/mnt-marina-3.webp",
+    "bytes": 492114,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "sweathouz-daly-city",
+    "page": "https://sweathouz.com/daly-city-book-now/",
+    "error": "HTTP 403"
+  },
+  {
+    "venue": "kasumi-waitlist",
+    "page": "https://kasumisauna.com/",
+    "image": "https://kasumisauna.com/og-image.png",
+    "file": "images/kasumi-waitlist-1.png",
+    "bytes": 2927928,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "kasumi-waitlist",
+    "page": "https://kasumisauna.com/",
+    "image": "https://kasumisauna.com/_next/image?url=%2Fimages%2Fsauna-dark.png&w=3840&q=75&dpl=dpl_3g6PP3e5xAn384tYYhrDXhxTaruS",
+    "file": "images/kasumi-waitlist-2.png",
+    "bytes": 777227,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "kasumi-waitlist",
+    "page": "https://kasumisauna.com/",
+    "image": "https://kasumisauna.com/_next/image?url=%2Fimages%2Fcold-plunge.png&w=3840&q=75&dpl=dpl_3g6PP3e5xAn384tYYhrDXhxTaruS",
+    "file": "images/kasumi-waitlist-3.png",
+    "bytes": 1323920,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "vital-ice",
+    "page": "https://www.vitalicesf.com/",
+    "image": "https://media.vitalicesf.com/seo/desktop-home.png",
+    "file": "images/vital-ice-1.png",
+    "bytes": 1253085,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "vital-ice",
+    "page": "https://www.vitalicesf.com/",
+    "image": "https://www.vitalicesf.com/_next/image?url=%2Fimages%2Fhero%2Fcold-ambient-1.jpg&w=3840&q=75",
+    "file": "images/vital-ice-2.jpg",
+    "bytes": 69329,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "vital-ice",
+    "page": "https://www.vitalicesf.com/",
+    "image": "https://www.vitalicesf.com/_next/image?url=https%3A%2F%2Fmedia.vitalicesf.com%2Ftexture_blacksand.jpg&w=3840&q=75",
+    "file": "images/vital-ice-3.jpg",
+    "bytes": 3993052,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "mission-cliffs",
+    "page": "https://touchstoneclimbing.com/mission-cliffs/",
+    "image": "https://touchstoneclimbing.com/mission-cliffs/wp-content/uploads/sites/6/2025/12/climbing-mobile-min.png",
+    "file": "images/mission-cliffs-1.png",
+    "bytes": 21795,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "mission-cliffs",
+    "page": "https://touchstoneclimbing.com/mission-cliffs/",
+    "image": "https://touchstoneclimbing.com/mission-cliffs/wp-content/uploads/sites/6/2025/12/fitness-mobile-min.png",
+    "file": "images/mission-cliffs-2.png",
+    "bytes": 20591,
+    "status": "downloaded; requires visual review before publication"
+  },
+  {
+    "venue": "mission-cliffs",
+    "page": "https://touchstoneclimbing.com/mission-cliffs/",
+    "image": "https://touchstoneclimbing.com/mission-cliffs/wp-content/uploads/sites/6/2025/12/community-mobile-min.png",
+    "file": "images/mission-cliffs-3.png",
+    "bytes": 28507,
+    "status": "downloaded; requires visual review before publication"
+  }
+]

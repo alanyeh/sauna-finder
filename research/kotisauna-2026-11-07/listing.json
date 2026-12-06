@@ -1,0 +1,36 @@
+{
+  "name": "Kotisauna at Evergreen Brick Works",
+  "city_slug": "toronto",
+  "address": "550 Bayview Ave, Toronto, ON M4W 3X8, Canada",
+  "lat": 43.6848506,
+  "lng": -79.3661266,
+  "place_id": "ChIJr3mua57N1IkRBSZ80I5ftYw",
+  "neighborhood": "Don Valley",
+  "types": [
+    "Finnish Sauna",
+    "Outdoor Sauna"
+  ],
+  "amenities": [
+    "dry_sauna",
+    "private"
+  ],
+  "description": "Community sauna at Evergreen Brick Works with a 16-seat Finnish electric sauna, cold showers, outdoor rest space, and hosted 90-minute sessions.",
+  "website_url": "https://www.kotisauna.ca/",
+  "hours": "Monday, Thursday–Friday: 1–9 pm; Saturday–Sunday: 8 am–9 pm; Tuesday–Wednesday: closed. Book a session in advance.",
+  "listing_status": "active",
+  "access_policy": "public",
+  "access_source_url": "https://www.kotisauna.ca/visit",
+  "access_checked_at": "2026-11-07T20:55:42.410Z",
+  "access_notes": "Book hosted 90-minute sessions at https://koti.saunu.app/. First visit CAD $25 plus HST (fall introductory offer). Ages 12–17 require a parent or guardian. Swimsuits required; bring two towels. Private group bookings available. Cold showers, no cold plunge.",
+  "sauna_source_url": "https://www.kotisauna.ca/",
+  "sauna_checked_at": "2026-11-07T20:55:42.410Z",
+  "review_notes": "Verified official home and visit pages plus Google Places on 2026-11-07. Electric stove confirmed by operator. Separate permanent venue from Toronto Sauna Festival (851). Introductory pricing is conditional; no standard admission price inferred.",
+  "photos": [],
+  "pricing_options": [
+    {
+      "duration": "90 min",
+      "price": 25,
+      "description": "CAD + HST; first visit only, fall introductory offer"
+    }
+  ]
+}

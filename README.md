@@ -109,8 +109,9 @@ scripts/
 | Command            | What it does                                  |
 | ------------------ | --------------------------------------------- |
 | `npm run dev`      | Prefetch data, then Vite dev server on :3000   |
-| `npm run build`    | Prefetch → Vite build → prerender + sitemap    |
+| `npm run build`    | Prefetch → Vite build → prerender + SEO audit    |
 | `npm run preview`  | Serve the production `dist/` build locally     |
+| `npm run audit:seo` | Check live HTML and sitemap without JavaScript |
 | `npm run lint`     | ESLint over `src/` and `scripts/`              |
 
 ## Deployment
@@ -118,6 +119,8 @@ scripts/
 Deploys to **Vercel**. Set the `VITE_` env vars in the Vercel project dashboard.
 `vercel.json` rewrites unknown routes to `index.html` for client-side routing;
 prerendered `dist/city/*/index.html` files are served directly by the filesystem.
+
+Every production build checks all generated city and venue pages for sitemap coverage, canonical URLs, indexability, metadata, structured data, and internal links. A failed check blocks the build. Run `node scripts/audit-seo.mjs --local` to recheck `dist/`, or `npm run audit:seo` to check production. Database additions require a new deployment before they appear in crawler-visible HTML.
 
 See `CLAUDE.md` for deeper architecture notes and the data model.
 

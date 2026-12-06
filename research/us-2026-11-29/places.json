@@ -1,0 +1,120 @@
+[
+  {
+    "query": "Ebb and Ember Portland",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJN9ib_RinlVQRdFVlZx-JTHk",
+          "formattedAddress": "173 NE Bridgeton Rd, Portland, OR 97211, USA",
+          "location": {
+            "latitude": 45.601962199999996,
+            "longitude": -122.66311069999999
+          },
+          "websiteUri": "https://www.ebbandember.com/",
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "Ebb & Ember Floating Saunas",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "query": "Secret Sauna Portland",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJkXWrczihlVQR5EcIg8CEzqw",
+          "formattedAddress": "2511 SE Belmont St, Portland, OR 97214, USA",
+          "location": {
+            "latitude": 45.516635099999995,
+            "longitude": -122.6397963
+          },
+          "websiteUri": "https://secretsaunapdx.com/",
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "Secret Sauna PDX",
+            "languageCode": "en"
+          }
+        },
+        {
+          "id": "ChIJ27gsnxuhlVQRQRchAy_EtMY",
+          "formattedAddress": "7033 NE Glisan St, Portland, OR 97213, USA",
+          "location": {
+            "latitude": 45.5266428,
+            "longitude": -122.5906742
+          },
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "Secret Sauna PDX",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "query": "Embrace North Denver",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJBf-VLl15bIcR4EhLJXkOCzs",
+          "formattedAddress": "3863 Steele St Ste 1172, Denver, CO 80205, USA",
+          "location": {
+            "latitude": 39.7708817,
+            "longitude": -104.95748309999999
+          },
+          "websiteUri": "https://embracenorth.com/denver",
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "Embrace North",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "query": "Alls Well Sauna Waterspa Minneapolis",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJkWyT-pszs1IRaeps2kdTzfI",
+          "formattedAddress": "201 N Irving Ave, Minneapolis, MN 55405, USA",
+          "location": {
+            "latitude": 44.9783664,
+            "longitude": -93.30014039999999
+          },
+          "websiteUri": "https://www.allswellwaterspa.com/",
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "All’s Well Sauna & Waterspa",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "query": "Bathhouse Berkeley Heights",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJPZHCrna7w4kRc0Pn935YgzU",
+          "formattedAddress": "700 District Dr Suite E, Berkeley Heights, NJ 07922, USA",
+          "location": {
+            "latitude": 40.662487,
+            "longitude": -74.41920549999999
+          },
+          "websiteUri": "https://bathhouse.com/berkeley-heights?utm_source=google&utm_medium=organic&utm_campaign=gbp-website-berkeley-heights",
+          "businessStatus": "OPERATIONAL",
+          "displayName": {
+            "text": "Bathhouse Berkeley Heights",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  }
+]

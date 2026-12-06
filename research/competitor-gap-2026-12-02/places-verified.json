@@ -1,0 +1,1186 @@
+[
+  {
+    "name": "Sacred Rain Healing Center",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJb273XLYVkFQRM8PHt625-0E",
+          "formattedAddress": "1100 NW 50th St, Seattle, WA 98107, USA",
+          "location": {
+            "latitude": 47.66519160000001,
+            "longitude": -122.37102469999998
+          },
+          "rating": 4.6,
+          "websiteUri": "http://sacredrainhealing.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 22,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 10:00 AM – 8:00 PM",
+              "Tuesday: 10:00 AM – 8:00 PM",
+              "Wednesday: 10:00 AM – 8:00 PM",
+              "Thursday: 10:00 AM – 8:00 PM",
+              "Friday: 10:00 AM – 10:00 PM",
+              "Saturday: 10:00 AM – 10:00 PM",
+              "Sunday: 10:00 AM – 8:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T18:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 167,
+          "displayName": {
+            "text": "Sacred Rain Healing Center",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gangnam Spa",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJnScQY_XZQIYRMJiPw_VKKjo",
+          "formattedAddress": "4055 Hwy 6 N, Houston, TX 77084, USA",
+          "location": {
+            "latitude": 29.832537499999997,
+            "longitude": -95.64637739999999
+          },
+          "rating": 4.4,
+          "websiteUri": "https://gangnamspa.org/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 23,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 9:00 AM – 10:00 PM",
+              "Tuesday: 9:00 AM – 10:00 PM",
+              "Wednesday: 9:00 AM – 10:00 PM",
+              "Thursday: 9:00 AM – 10:00 PM",
+              "Friday: 9:00 AM – 10:00 PM",
+              "Saturday: 9:00 AM – 11:00 PM",
+              "Sunday: 9:00 AM – 10:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T15:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 2152,
+          "displayName": {
+            "text": "Gangnam Spa Healing Paradise",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "BASK Detroit",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJ4dFo8GfTJIgR-nu1F4PFQII",
+          "formattedAddress": "81 Erskine St, Detroit, MI 48201, USA",
+          "location": {
+            "latitude": 42.3462422,
+            "longitude": -83.05577129999999
+          },
+          "rating": 4.9,
+          "websiteUri": "https://baskdetroit.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 7,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 7,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 7,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 7,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 7,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 21,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 7:00 AM – 9:00 PM",
+              "Tuesday: 7:00 AM – 9:00 PM",
+              "Wednesday: Closed",
+              "Thursday: 7:00 AM – 9:00 PM",
+              "Friday: 7:00 AM – 9:00 PM",
+              "Saturday: 7:00 AM – 9:00 PM",
+              "Sunday: 10:00 AM – 8:00 PM"
+            ],
+            "nextOpenTime": "2026-12-03T12:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 163,
+          "displayName": {
+            "text": "BASK Detroit",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Enso Float",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJrc2QD_4JlVQRrZu2wWWbaF4",
+          "formattedAddress": "1102 NW 10th Ave, Portland, OR 97209, USA",
+          "location": {
+            "latitude": 45.5309913,
+            "longitude": -122.68117769999998
+          },
+          "rating": 4.8,
+          "websiteUri": "https://ensofloat.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 21,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: Closed",
+              "Tuesday: Closed",
+              "Wednesday: 9:00 AM – 9:00 PM",
+              "Thursday: 9:00 AM – 9:00 PM",
+              "Friday: 9:00 AM – 9:00 PM",
+              "Saturday: 9:00 AM – 9:00 PM",
+              "Sunday: 9:00 AM – 9:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T17:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 110,
+          "displayName": {
+            "text": "Ensõ Float",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Izba Spa",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJabZpYjN_bIcRH70jjKu-jTY",
+          "formattedAddress": "1441 York St, Denver, CO 80206, USA",
+          "location": {
+            "latitude": 39.7394418,
+            "longitude": -104.96003950000001
+          },
+          "rating": 4.8,
+          "websiteUri": "https://www.izbaspa.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 18,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 18,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 10:00 AM – 6:00 PM",
+              "Tuesday: 10:00 AM – 6:00 PM",
+              "Wednesday: 10:00 AM – 6:00 PM",
+              "Thursday: 10:00 AM – 6:00 PM",
+              "Friday: 10:00 AM – 6:00 PM",
+              "Saturday: 10:00 AM – 6:00 PM",
+              "Sunday: 10:00 AM – 6:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T17:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 94,
+          "displayName": {
+            "text": "Izba Spa",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Rytual Recovery",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJCU11H9T1UocR12kKpTXliDk",
+          "formattedAddress": "972 S 300 W, Salt Lake City, UT 84101, USA",
+          "location": {
+            "latitude": 40.7478356,
+            "longitude": -111.9000756
+          },
+          "rating": 5,
+          "websiteUri": "https://www.zettlor.com/c/rytual",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 14,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 0,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 14,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 12:00 – 8:00 PM",
+              "Tuesday: 12:00 AM – 8:00 PM",
+              "Wednesday: 12:00 – 8:00 PM",
+              "Thursday: 12:00 – 8:00 PM",
+              "Friday: 12:00 – 8:00 PM",
+              "Saturday: 10:00 AM – 2:00 PM",
+              "Sunday: 10:00 AM – 2:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T19:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 248,
+          "displayName": {
+            "text": "Rytual Recovery",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "The Kura Door",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJOYdWc4dfUocRLcOYuzXFMlY",
+          "formattedAddress": "1136 E 3rd Ave, Salt Lake City, UT 84103, USA",
+          "location": {
+            "latitude": 40.772670999999995,
+            "longitude": -111.85537599999999
+          },
+          "rating": 4.7,
+          "websiteUri": "http://www.thekuradoor.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 21,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 21,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 9:00 AM – 9:00 PM",
+              "Tuesday: 9:00 AM – 9:00 PM",
+              "Wednesday: 9:00 AM – 9:00 PM",
+              "Thursday: 9:00 AM – 9:00 PM",
+              "Friday: 9:00 AM – 9:00 PM",
+              "Saturday: 9:00 AM – 9:00 PM",
+              "Sunday: 9:00 AM – 9:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T16:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 789,
+          "displayName": {
+            "text": "The Kura Door",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Kabuki Springs & Spa",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJG1VwBLmAhYARL7PsbVbgBuk",
+          "formattedAddress": "1750 Geary Blvd, San Francisco, CA 94115, USA",
+          "location": {
+            "latitude": 37.7847765,
+            "longitude": -122.4326245
+          },
+          "rating": 4.6,
+          "websiteUri": "http://www.kabukisprings.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 21,
+                  "minute": 30
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 14,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 20,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 21,
+                  "minute": 30
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 21,
+                  "minute": 30
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 21,
+                  "minute": 30
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 21,
+                  "minute": 30
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 21,
+                  "minute": 30
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 2:00 – 8:00 PM",
+              "Tuesday: 10:00 AM – 9:30 PM",
+              "Wednesday: 10:00 AM – 9:30 PM",
+              "Thursday: 10:00 AM – 9:30 PM",
+              "Friday: 10:00 AM – 9:30 PM",
+              "Saturday: 10:00 AM – 9:30 PM",
+              "Sunday: 10:00 AM – 9:30 PM"
+            ],
+            "nextOpenTime": "2026-12-02T18:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 869,
+          "displayName": {
+            "text": "Kabuki Springs & Spa",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Watershed Spa — Main",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJ2xjf2jIts1IRtDCt-6HbRVY",
+          "formattedAddress": "514 2nd St SE, Minneapolis, MN 55414, USA",
+          "location": {
+            "latitude": 44.983098700000006,
+            "longitude": -93.24972629999999
+          },
+          "rating": 4.8,
+          "websiteUri": "https://www.watershedspa.com/watershed-main?utm_source=google-my-business&utm_medium=organic-search&utm_campaign=gmb-main-cta",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 23,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 23,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 9:00 AM – 11:00 PM",
+              "Tuesday: 9:00 AM – 11:00 PM",
+              "Wednesday: 9:00 AM – 11:00 PM",
+              "Thursday: 9:00 AM – 11:00 PM",
+              "Friday: 9:00 AM – 11:00 PM",
+              "Saturday: 9:00 AM – 11:00 PM",
+              "Sunday: 9:00 AM – 11:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T15:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 486,
+          "displayName": {
+            "text": "watershed spa",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "Russian & Turkish Baths",
+    "result": {
+      "places": [
+        {
+          "id": "ChIJT6uag51ZwokRBV2vUMM3FWQ",
+          "formattedAddress": "268 E 10th St, New York, NY 10009, USA",
+          "location": {
+            "latitude": 40.728232,
+            "longitude": -73.9835859
+          },
+          "rating": 4.2,
+          "websiteUri": "http://www.russianturkishbaths.com/",
+          "regularOpeningHours": {
+            "openNow": false,
+            "periods": [
+              {
+                "open": {
+                  "day": 0,
+                  "hour": 9,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 0,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 1,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 1,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 2,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 2,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 3,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 3,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 4,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 4,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 5,
+                  "hour": 12,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 5,
+                  "hour": 22,
+                  "minute": 0
+                }
+              },
+              {
+                "open": {
+                  "day": 6,
+                  "hour": 10,
+                  "minute": 0
+                },
+                "close": {
+                  "day": 6,
+                  "hour": 22,
+                  "minute": 0
+                }
+              }
+            ],
+            "weekdayDescriptions": [
+              "Monday: 12:00 – 10:00 PM",
+              "Tuesday: 12:00 – 10:00 PM",
+              "Wednesday: 12:00 – 10:00 PM",
+              "Thursday: 12:00 – 10:00 PM",
+              "Friday: 12:00 – 10:00 PM",
+              "Saturday: 10:00 AM – 10:00 PM",
+              "Sunday: 9:00 AM – 10:00 PM"
+            ],
+            "nextOpenTime": "2026-12-02T17:00:00Z"
+          },
+          "businessStatus": "OPERATIONAL",
+          "userRatingCount": 756,
+          "displayName": {
+            "text": "Russian & Turkish Baths",
+            "languageCode": "en"
+          }
+        }
+      ]
+    }
+  }
+]

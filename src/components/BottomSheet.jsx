@@ -172,14 +172,6 @@ export default function BottomSheet({
 
           {/* CTA buttons */}
           <div className="flex gap-2 mt-3">
-            <a
-              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="ui-button ui-button-primary flex-1"
-            >
-              View on Maps
-            </a>
             {sauna.website_url && (
               <a
                 href={sauna.website_url}
@@ -190,6 +182,14 @@ export default function BottomSheet({
                 Visit Website
               </a>
             )}
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ui-button ui-button-primary flex-1"
+            >
+              View on Maps
+            </a>
           </div>
         </div>
       </div>

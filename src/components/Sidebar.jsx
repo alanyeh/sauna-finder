@@ -1,4 +1,3 @@
-import CitySelector from './CitySelector';
 import { ACCOUNT_FEATURES_ENABLED } from '../lib/features';
 import { useState, useEffect, lazy, Suspense } from 'react';
 import Filters from './Filters';
@@ -37,8 +36,9 @@ export default function Sidebar({
   onEditSauna,
   onAddSauna,
   children,
+  showFilters,
+  setShowFilters,
 }) {
-  const [showFilters, setShowFilters] = useState(false);
   const [isMobile, setIsMobile] = useState(false);
   useEffect(() => {
     const query = window.matchMedia('(max-width: 767px)');
@@ -47,25 +47,13 @@ export default function Sidebar({
     query.addEventListener('change', updateViewport);
     return () => query.removeEventListener('change', updateViewport);
   }, []);
-  const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price))
-    + selectedAmenities.length + selectedTypes.length + Number(Boolean(showFavoritesOnly));
-  const clearActiveFilters = () => {
-    setNeighborhood('');
-    setPrice('');
-    selectedAmenities.forEach(toggleAmenity);
-    selectedTypes.forEach(toggleType);
-    setShowFavoritesOnly(false);
-  };
 
   return (
     <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
-      <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream flex flex-wrap items-center justify-between gap-3">
-        <div className="contents">
-          <CitySelector value={citySlug} onChange={setCitySlug} />
-          <span className="text-sm text-warm-gray truncate">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
-        </div>
-        <div className="flex gap-1 md:gap-2 flex-shrink-0">
+      <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream grid grid-cols-[1fr_auto_1fr] items-center gap-3">
+        <span className="col-start-2 text-center text-sm text-warm-gray whitespace-nowrap">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
+        <div className="col-start-3 justify-self-end flex gap-1 md:gap-2">
           {ACCOUNT_FEATURES_ENABLED && <button
             onClick={isAdmin ? onAddSauna : onSubmitSauna}
             className="ui-button hidden md:inline-flex px-3"
@@ -74,25 +62,11 @@ export default function Sidebar({
             + Add Sauna
           </button>}
           <button
-            onClick={() => setShowFilters(!showFilters)}
-            className={`ui-button px-3 ${
-              showFilters || activeFilterCount > 0
-                ? 'bg-charcoal text-white'
-                : 'bg-white text-charcoal'
-            }`}
-            aria-expanded={showFilters}
-            aria-label={activeFilterCount ? `Filters, ${activeFilterCount} active` : 'Filters'}
-            title="Toggle filters"
-          >
-            Filter
-            {activeFilterCount > 0 && <span aria-hidden="true" className="ml-1 inline-flex min-w-5 h-5 items-center justify-center rounded-full bg-white text-charcoal text-[11px] px-1">{activeFilterCount}</span>}
-          </button>
-          <button
             onClick={() => setMobileView('list')}
             className={`min-h-11 min-w-11 inline-flex items-center justify-center rounded-sm transition-colors md:hidden ${
               mobileView === 'list'
-                ? 'bg-charcoal text-white'
-                : 'text-charcoal hover:bg-charcoal hover:text-white'
+                ? 'bg-warm-gray text-white'
+                : 'text-charcoal hover:bg-warm-gray hover:text-white'
             }`}
             aria-pressed={mobileView === 'list'}
             aria-label="List view"
@@ -105,8 +79,8 @@ export default function Sidebar({
             onClick={() => setMobileView('map')}
             className={`min-h-11 min-w-11 inline-flex items-center justify-center rounded-sm transition-colors md:hidden ${
               mobileView === 'map'
-                ? 'bg-charcoal text-white'
-                : 'text-charcoal hover:bg-charcoal hover:text-white'
+                ? 'bg-warm-gray text-white'
+                : 'text-charcoal hover:bg-warm-gray hover:text-white'
             }`}
             aria-pressed={mobileView === 'map'}
             aria-label="Map view"
@@ -117,11 +91,6 @@ export default function Sidebar({
           </button>
         </div>
       </div>
-
-      {activeFilterCount > 0 && <div className="flex items-center justify-between gap-3 sidebar-gutter py-2 border-b border-light-border bg-cream">
-        <p role="status" className="text-xs text-warm-gray">{activeFilterCount} filter{activeFilterCount !== 1 ? 's' : ''} active</p>
-        <button onClick={clearActiveFilters} className="min-h-11 text-sm underline underline-offset-4 hover:text-accent-blue">Clear filters</button>
-      </div>}
 
       {/* Map or List content */}
       {isMobile && mobileView === 'map' ? (

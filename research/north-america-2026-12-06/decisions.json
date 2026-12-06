@@ -1,0 +1,19 @@
+{
+  "existing": [
+    "Grotto Baths \u2014 preserved ID 1103"
+  ],
+  "excluded": [
+    "SE Spa at Grand Velas Riviera Maya \u2014 Mexico excluded by request",
+    "The Ritz-Carlton Spa Fort Lauderdale \u2014 not prioritized under curated sauna-focused scope"
+  ],
+  "pending": [
+    {
+      "name": "Tierra Santa Healing House at Faena Miami Beach",
+      "reason": "Thermal access verified; held until suitable sauna or thermal facility imagery is available."
+    }
+  ],
+  "notes": [
+    "Rock Spa access shown as eligible treatment package, not unverified standalone spa admission.",
+    "Pool and cold plunge are independent; hot pools, showers and ice rooms do not establish cold immersion."
+  ]
+}

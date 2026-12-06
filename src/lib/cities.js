@@ -1,4 +1,15 @@
 export const CITY_CONFIG = {
+  'anchorage': { slug: 'anchorage', label: 'Anchorage', fullName: 'Anchorage', country: 'US', currency: 'USD', center: { lat: 61.18, lng: -149.78 } },
+  'homer': { slug: 'homer', label: 'Homer', fullName: 'Homer', country: 'US', currency: 'USD', center: { lat: 59.635, lng: -151.521 } },
+  'fairbanks': { slug: 'fairbanks', label: 'Fairbanks', fullName: 'Fairbanks', country: 'US', currency: 'USD', center: { lat: 64.845, lng: -147.695 } },
+
+  'santa-fe': { slug: 'santa-fe', label: 'Santa Fe', fullName: 'Santa Fe', country: 'US', currency: 'USD', center: { lat: 35.718, lng: -105.89 } },
+  'girdwood': { slug: 'girdwood', label: 'Girdwood', fullName: 'Girdwood', country: 'US', currency: 'USD', center: { lat: 60.971, lng: -149.096 } },
+  'montreal': { slug: 'montreal', label: 'Montréal', fullName: 'Montréal', country: 'CA', currency: 'CAD', center: { lat: 45.5, lng: -73.55 } },
+  'chelsea': { slug: 'chelsea', label: 'Chelsea', fullName: 'Chelsea', country: 'CA', currency: 'CAD', center: { lat: 45.505, lng: -75.803 } },
+  'whistler': { slug: 'whistler', label: 'Whistler', fullName: 'Whistler', country: 'CA', currency: 'CAD', center: { lat: 50.137, lng: -122.948 } },
+  'kananaskis': { slug: 'kananaskis', label: 'Kananaskis', fullName: 'Kananaskis', country: 'CA', currency: 'CAD', center: { lat: 50.918, lng: -115.146 } },
+
   all: { slug: 'all', label: 'All', fullName: 'All Cities', center: { lat: 45, lng: -50 } },
   nyc: { slug: 'nyc', label: 'NYC', fullName: 'New York City', country: 'US', center: { lat: 40.68, lng: -73.97 } },
   sf: { slug: 'sf', label: 'SF', fullName: 'San Francisco', country: 'US', center: { lat: 37.77, lng: -122.42 } },

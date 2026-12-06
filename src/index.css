@@ -124,7 +124,7 @@
     @apply inline-flex items-center justify-center gap-2 border border-light-border bg-white px-4 py-3 hover:bg-stone-50 hover:border-warm-gray focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue;
     flex: 0 0 auto;
     min-height: 3.5rem;
-    border-radius: 9999px;
+    border-radius: theme('borderRadius.sm');
     scroll-snap-align: start;
   }
 
@@ -168,7 +168,7 @@
   }
 
   .sauna-card-action-primary {
-    @apply border-charcoal bg-charcoal text-white hover:border-accent-blue hover:bg-accent-blue/90 hover:shadow-sm;
+    @apply border-warm-gray bg-warm-gray text-white hover:border-charcoal-700 hover:bg-charcoal-700 hover:shadow-sm;
   }
 
   .ui-button {
@@ -181,7 +181,7 @@
   }
 
   .category-map-button {
-    @apply rounded-none border-0 bg-black text-white text-sm hover:bg-charcoal;
+    @apply rounded-none border-0 bg-warm-gray text-white text-sm hover:bg-charcoal-700;
   }
 
   .ui-field {

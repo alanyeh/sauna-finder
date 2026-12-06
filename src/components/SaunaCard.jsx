@@ -159,18 +159,6 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             <path d="M5 12h14m-5-5 5 5-5 5" />
           </svg>
         </Link>
-        {sauna.address && (
-          <a
-            href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="sauna-card-action"
-            aria-label={`Directions to ${sauna.name} on Google Maps (opens in a new tab)`}
-          >
-            Directions
-          </a>
-        )}
         {sauna.website_url && (
           <a
             href={sauna.website_url}
@@ -184,6 +172,18 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             <svg aria-hidden="true" className="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7 17 17 7M7 7h10v10" />
             </svg>
+          </a>
+        )}
+        {sauna.address && (
+          <a
+            href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            className="sauna-card-action"
+            aria-label={`Directions to ${sauna.name} on Google Maps (opens in a new tab)`}
+          >
+            Directions
           </a>
         )}
       </div>

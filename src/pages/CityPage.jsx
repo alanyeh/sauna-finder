@@ -1,10 +1,12 @@
 import { formatPriceRange } from '../lib/pricing';
+import { amenityDescriptions } from '../lib/amenities';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
 import { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react';
 import { useParams, useNavigate, useLocation } from 'react-router-dom';
 import Header from '../components/Header';
 import Sidebar from '../components/Sidebar';
+import CitySelector from '../components/CitySelector';
 import { useSaunaData } from '../contexts/SaunaDataContext';
 import { useFilters } from '../hooks/useFilters';
 import { useAuth } from '../contexts/AuthContext';
@@ -39,6 +41,7 @@ export default function CityPage() {
   const userIsAdmin = isAdmin(user);
   const { favorites, toggleFavorite, isFavorite } = useFavorites(user?.id);
 
+  const [showFilters, setShowFilters] = useState(false);
   const [selectedSauna, setSelectedSauna] = useState(null);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   const [mobileView, setMobileView] = useState(() => location.state?.mobileView === 'map' ? 'map' : 'list');
@@ -104,6 +107,20 @@ export default function CityPage() {
     if (!showFavoritesOnly) return filteredSaunas;
     return filteredSaunas.filter((s) => favorites.includes(s.id));
   }, [filteredSaunas, showFavoritesOnly, favorites]);
+
+  const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
+  const quickFilters = [
+    ['cold_plunge', 'Cold Plunge'], ['dry_sauna', 'Dry Sauna'],
+    ['infrared_sauna', 'Infrared'], ['steam_room', 'Steam Room'], ['private', 'Private'], ['pool', 'Pool'],
+  ];
+  const clearFilters = () => {
+    setNeighborhood(''); setPrice('');
+    selectedAmenities.forEach(toggleAmenity); selectedTypes.forEach(toggleType);
+    setShowFavoritesOnly(false);
+  };
+  useEffect(() => {
+    if (selectedSauna && !displayedSaunas.some(sauna => sauna.id === selectedSauna.id)) setSelectedSauna(null);
+  }, [displayedSaunas, selectedSauna]);
 
   const handleSubmitSauna = () => {
     if (user) {
@@ -192,9 +209,27 @@ export default function CityPage() {
       <div className="flex flex-col overflow-hidden" style={{ height: '100dvh' }}>
         <Header citySlug={citySlug} setCitySlug={handleCityChange} />
 
+        <div className="relative z-30 shrink-0 flex items-center gap-4 px-4 md:px-6 py-3 border-b border-light-border bg-cream">
+          <div className="shrink-0">
+            <CitySelector value={citySlug} onChange={handleCityChange} />
+          </div>
+          <div aria-label="Quick filters" className="min-w-0 flex-1 overflow-x-auto scrollbar-hide">
+          <div className="flex w-max mx-auto items-center gap-2">
+          <button onClick={() => setShowFilters(true)} aria-expanded={showFilters} className="ui-button shrink-0 !text-sm">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="16" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg>
+            More filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}
+          </button>
+          <span aria-hidden="true" className="h-6 border-l border-light-border mx-1" />
+          {quickFilters.map(([value, label]) => <button key={value} title={amenityDescriptions[value]} aria-pressed={selectedAmenities.includes(value)} onClick={() => toggleAmenity(value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${selectedAmenities.includes(value) ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>{label}</button>)}
+          {activeFilterCount > 0 && <button onClick={clearFilters} className="shrink-0 text-sm underline px-2 min-h-10">Clear all</button>}
+          </div>
+          </div>
+        </div>
         <div className="flex flex-col md:flex-row flex-1 min-h-0">
           <div className="flex flex-col flex-1 h-full md:flex-none md:w-[420px] md:h-auto">
             <Sidebar
+              showFilters={showFilters}
+              setShowFilters={setShowFilters}
               neighborhoods={neighborhoods}
               neighborhood={neighborhood}
               setNeighborhood={setNeighborhood}

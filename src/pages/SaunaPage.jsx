@@ -114,7 +114,7 @@ export default function SaunaPage() {
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
           <section><h2 className="content-heading">Plan your visit</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
-            {website && <a href={website} target="_blank" rel="noopener noreferrer" className="ui-button bg-charcoal text-white text-center">Visit official website ↗</a>}
+            {website && <a href={website} target="_blank" rel="noopener noreferrer" className="ui-button bg-warm-gray text-white text-center">Visit official website ↗</a>}
             <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
             <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
           </div>

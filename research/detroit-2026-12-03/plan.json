@@ -1,0 +1,141 @@
+{
+  "additions": [
+    {
+      "after": {
+        "name": "Float Clarkston",
+        "neighborhood": "Clarkston",
+        "city_slug": "detroit",
+        "address": "7126 Sashabaw Rd, Village of Clarkston, MI 48348, USA",
+        "lat": 42.7413143,
+        "lng": -83.37878359999999,
+        "place_id": "ChIJmTOXCAWXJIgR6niqMdHnh5Y",
+        "rating": 5,
+        "rating_count": 435,
+        "website_url": "https://www.floatclarkston.com/contrasttherapy",
+        "types": [
+          "Infrared Sauna"
+        ],
+        "amenities": [
+          "cold_plunge",
+          "massage"
+        ],
+        "description": "Float spa offering infrared sauna sessions and contrast therapy with a cold plunge. Book individual services online.",
+        "photos": [],
+        "pricing_options": [],
+        "listing_status": "active",
+        "access_policy": "public",
+        "access_source_url": "https://www.floatclarkston.com/contrasttherapy",
+        "sauna_source_url": "https://www.floatclarkston.com/contrasttherapy",
+        "access_checked_at": "2026-12-03T13:42:54.235Z",
+        "sauna_checked_at": "2026-12-03T13:42:54.235Z",
+        "updated_at": "2026-12-03T13:42:54.235Z",
+        "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+        "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked."
+      }
+    },
+    {
+      "after": {
+        "name": "SweatHouz Rochester Hills",
+        "neighborhood": "Rochester Hills",
+        "city_slug": "detroit",
+        "address": "1479 N Rochester Rd, Rochester Hills, MI 48307, USA",
+        "lat": 42.6944807,
+        "lng": -83.1345876,
+        "place_id": "ChIJ9z7S63fpJIgRHCX01ccnBX4",
+        "rating": 4.8,
+        "rating_count": 70,
+        "website_url": "https://sweathouz.com/rochester-hills-book-now/",
+        "types": [
+          "Infrared Sauna"
+        ],
+        "amenities": [
+          "cold_plunge",
+          "private"
+        ],
+        "description": "Private contrast-therapy suites with an infrared sauna, cold plunge and vitamin C shower. Drop-in sessions and memberships available.",
+        "photos": [],
+        "pricing_options": [],
+        "listing_status": "active",
+        "access_policy": "public",
+        "access_source_url": "https://sweathouz.com/rochester-hills-book-now/",
+        "sauna_source_url": "https://sweathouz.com/rochester-hills-book-now/",
+        "access_checked_at": "2026-12-03T13:42:54.235Z",
+        "sauna_checked_at": "2026-12-03T13:42:54.235Z",
+        "updated_at": "2026-12-03T13:42:54.235Z",
+        "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+        "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked."
+      }
+    },
+    {
+      "after": {
+        "name": "Perspire Sauna Studio — Rochester Hills",
+        "neighborhood": "Rochester Hills",
+        "city_slug": "detroit",
+        "address": "1198 Walton Blvd., Rochester Hills, MI 48307, USA",
+        "lat": 42.6825842,
+        "lng": -83.15033559999999,
+        "place_id": "ChIJEW3quynpJIgRQPDrfptckXY",
+        "rating": 4.9,
+        "rating_count": 112,
+        "website_url": "https://www.perspiresaunastudio.com/locations/rochester",
+        "types": [
+          "Infrared Sauna"
+        ],
+        "amenities": [
+          "private"
+        ],
+        "description": "Private infrared sauna suites with red light therapy and a cooling SNØ shower. Single sessions, packages and memberships available.",
+        "photos": [],
+        "pricing_options": [],
+        "listing_status": "active",
+        "access_policy": "public",
+        "access_source_url": "https://www.perspiresaunastudio.com/locations/rochester",
+        "sauna_source_url": "https://www.perspiresaunastudio.com/locations/rochester",
+        "access_checked_at": "2026-12-03T13:42:54.235Z",
+        "sauna_checked_at": "2026-12-03T13:42:54.235Z",
+        "updated_at": "2026-12-03T13:42:54.235Z",
+        "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+        "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked."
+      }
+    }
+  ],
+  "baskBefore": {
+    "id": 1092,
+    "name": "BASK Detroit",
+    "address": "81 Erskine St, Detroit, MI 48201, USA",
+    "neighborhood": "Brush Park",
+    "lat": 42.3462422,
+    "lng": -83.0557713,
+    "rating": 4.9,
+    "rating_count": 163,
+    "price": null,
+    "types": [
+      "Finnish Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "coed"
+    ],
+    "hours": "Monday–Saturday: 7 AM–9 PM (official FAQ; Google hours differ, confirm before visiting).",
+    "place_id": "ChIJ4dFo8GfTJIgR-nu1F4PFQII",
+    "description": "Communal Finnish sauna and four individual cold plunges in Detroit’s Brush Park neighborhood.",
+    "created_at": "2026-12-02T12:11:55.546738",
+    "updated_at": "2026-12-02T12:11:53.924",
+    "photos": [],
+    "gender_policy": null,
+    "website_url": "https://baskdetroit.com/",
+    "city_slug": "detroit",
+    "pricing_options": [],
+    "listing_status": "active",
+    "access_policy": "public",
+    "access_source_url": "https://baskdetroit.com/pages/faqs",
+    "access_checked_at": "2026-12-02T12:11:53.924+00:00",
+    "access_notes": "Book a two-hour session; swimwear or suitable sporting attire required.",
+    "sauna_source_url": "https://baskdetroit.com/pages/faqs",
+    "sauna_checked_at": "2026-12-02T12:11:53.924+00:00",
+    "review_notes": "2026-12-02: Official sauna/access evidence reviewed; Google Places location and operational status checked. Competitor used for discovery only.",
+    "duplicate_of": null
+  },
+  "photoSource": "https://baskdetroit.com/cdn/shop/files/DSC02942_VSCO.jpg?width=1200"
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "after": {
+      "id": 1097,
+      "name": "Float Clarkston",
+      "address": "7126 Sashabaw Rd, Village of Clarkston, MI 48348, USA",
+      "neighborhood": "Clarkston",
+      "lat": 42.7413143,
+      "lng": -83.3787836,
+      "rating": 5,
+      "rating_count": 435,
+      "price": null,
+      "types": [
+        "Infrared Sauna"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "massage"
+      ],
+      "hours": null,
+      "place_id": "ChIJmTOXCAWXJIgR6niqMdHnh5Y",
+      "description": "Float spa offering infrared sauna sessions and contrast therapy with a cold plunge. Book individual services online.",
+      "created_at": "2026-12-03T13:42:54.391231",
+      "updated_at": "2026-12-03T13:42:54.235",
+      "photos": [],
+      "gender_policy": null,
+      "website_url": "https://www.floatclarkston.com/contrasttherapy",
+      "city_slug": "detroit",
+      "pricing_options": [],
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.floatclarkston.com/contrasttherapy",
+      "access_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+      "sauna_source_url": "https://www.floatclarkston.com/contrasttherapy",
+      "sauna_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked.",
+      "duplicate_of": null
+    }
+  },
+  {
+    "after": {
+      "id": 1098,
+      "name": "SweatHouz Rochester Hills",
+      "address": "1479 N Rochester Rd, Rochester Hills, MI 48307, USA",
+      "neighborhood": "Rochester Hills",
+      "lat": 42.6944807,
+      "lng": -83.1345876,
+      "rating": 4.8,
+      "rating_count": 70,
+      "price": null,
+      "types": [
+        "Infrared Sauna"
+      ],
+      "amenities": [
+        "cold_plunge",
+        "private"
+      ],
+      "hours": null,
+      "place_id": "ChIJ9z7S63fpJIgRHCX01ccnBX4",
+      "description": "Private contrast-therapy suites with an infrared sauna, cold plunge and vitamin C shower. Drop-in sessions and memberships available.",
+      "created_at": "2026-12-03T13:42:54.592682",
+      "updated_at": "2026-12-03T13:42:54.235",
+      "photos": [],
+      "gender_policy": null,
+      "website_url": "https://sweathouz.com/rochester-hills-book-now/",
+      "city_slug": "detroit",
+      "pricing_options": [],
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://sweathouz.com/rochester-hills-book-now/",
+      "access_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+      "sauna_source_url": "https://sweathouz.com/rochester-hills-book-now/",
+      "sauna_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked.",
+      "duplicate_of": null
+    }
+  },
+  {
+    "after": {
+      "id": 1099,
+      "name": "Perspire Sauna Studio — Rochester Hills",
+      "address": "1198 Walton Blvd., Rochester Hills, MI 48307, USA",
+      "neighborhood": "Rochester Hills",
+      "lat": 42.6825842,
+      "lng": -83.1503356,
+      "rating": 4.9,
+      "rating_count": 112,
+      "price": null,
+      "types": [
+        "Infrared Sauna"
+      ],
+      "amenities": [
+        "private"
+      ],
+      "hours": null,
+      "place_id": "ChIJEW3quynpJIgRQPDrfptckXY",
+      "description": "Private infrared sauna suites with red light therapy and a cooling SNØ shower. Single sessions, packages and memberships available.",
+      "created_at": "2026-12-03T13:42:54.692633",
+      "updated_at": "2026-12-03T13:42:54.235",
+      "photos": [],
+      "gender_policy": null,
+      "website_url": "https://www.perspiresaunastudio.com/locations/rochester",
+      "city_slug": "detroit",
+      "pricing_options": [],
+      "listing_status": "active",
+      "access_policy": "public",
+      "access_source_url": "https://www.perspiresaunastudio.com/locations/rochester",
+      "access_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "access_notes": "Advance booking recommended; check the official site for current sessions and pricing.",
+      "sauna_source_url": "https://www.perspiresaunastudio.com/locations/rochester",
+      "sauna_checked_at": "2026-12-03T13:42:54.235+00:00",
+      "review_notes": "2026-12-03: Official sauna and booking evidence reviewed; Google Places operational status, address and coordinates checked.",
+      "duplicate_of": null
+    }
+  }
+]

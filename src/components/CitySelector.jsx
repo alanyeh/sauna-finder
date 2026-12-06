@@ -34,12 +34,12 @@ export default function CitySelector({ value, onChange }) {
     return <li key={city.slug} id={`${listId}-${index}`} role="option"
       aria-selected={city.slug === value} onMouseDown={event => event.preventDefault()}
       onClick={() => select(city)} onMouseMove={() => setActive(index)}
-      className={`flex items-center justify-between gap-3 px-3 py-3 text-sm cursor-pointer rounded-sm ${active === index ? 'bg-charcoal text-white' : 'text-charcoal'}`}>
+      className={`flex items-center justify-between gap-3 px-3 py-3 text-sm cursor-pointer rounded-sm ${active === index ? 'bg-warm-gray text-white' : 'text-charcoal'}`}>
       <span>{city.fullName}</span><span aria-hidden="true" className="shrink-0">{city.slug === value ? '✓' : ''}</span>
     </li>;
   };
 
-  return <div ref={root} className="min-w-0" onBlur={event => {
+  return <div ref={root} className="relative min-w-0" onBlur={event => {
     if (!event.currentTarget.contains(event.relatedTarget)) close();
   }}>
     <button ref={trigger} type="button" aria-label={`Choose a city, currently ${CITY_CONFIG[value]?.fullName || 'All Cities'}`}
@@ -51,7 +51,7 @@ export default function CitySelector({ value, onChange }) {
         <path d="m3 4.5 3 3 3-3" stroke="currentColor" strokeWidth="1.5" />
       </svg>
     </button>
-    {open && <div className="absolute top-full left-4 right-4 sm:left-auto sm:right-auto sm:w-80 mt-2 bg-cream border border-light-border rounded-sm shadow-lg overflow-hidden">
+    {open && <div className="absolute top-full left-0 w-80 max-w-[calc(100vw-2rem)] mt-2 bg-cream border border-light-border rounded-sm shadow-lg overflow-hidden">
       <ul ref={list} id={listId} role="listbox" tabIndex={-1} aria-label="Cities"
         aria-activedescendant={`${listId}-${active}`}
         onKeyDown={event => {

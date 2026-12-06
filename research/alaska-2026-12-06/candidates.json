@@ -1,0 +1,173 @@
+[
+  {
+    "name": "Alyeska Nordic Spa",
+    "locality": "Girdwood",
+    "street": "1000 Arlberg Ave",
+    "zip": "99587",
+    "state": "AK",
+    "country": "US",
+    "style": "Nordic spa",
+    "description": "Finnish and forest-loop barrel saunas with outdoor hot and cold pools.",
+    "access": "Reserve hydrotherapy from $125. Entrance by the lower tram terminal.",
+    "cold_plunge": true,
+    "review": "merge with North America handoff",
+    "sources": [
+      "https://anordicspa.com/access/",
+      "https://anordicspa.com/faq/",
+      "https://anordicspa.com/elements/",
+      "https://anordicspa.com/transformation/"
+    ]
+  },
+  {
+    "name": "Nordic Spa at The Alaska Club East",
+    "locality": "Anchorage",
+    "street": "5201 E Tudor Rd",
+    "zip": "99507",
+    "state": "AK",
+    "country": "US",
+    "style": "Nordic spa",
+    "description": "Salt stone sauna, hot tubs and cold plunge.",
+    "access": "Reserve a guest session. Ages 21+. $95 on your own or $65 with a member.",
+    "cold_plunge": true,
+    "review": "check for duplicates",
+    "sources": [
+      "https://www.thealaskaclub.com/nordic-spa"
+    ]
+  },
+  {
+    "name": "Homer Inn & Spa",
+    "locality": "Homer",
+    "street": "895 Ocean Drive Loop",
+    "zip": "99603",
+    "state": "AK",
+    "country": "US",
+    "style": "Hotel spa",
+    "description": "Cedar Finnish sauna, hot soaking tubs, rain shower and sky deck.",
+    "access": "Book Thermal Escape for two hours of shared access. Call to confirm summer dates and pricing.",
+    "cold_plunge": null,
+    "review": "check for duplicates",
+    "sources": [
+      "https://www.homerinnandspa.com/spa-services"
+    ]
+  },
+  {
+    "name": "Warmstone Wellness Spa",
+    "locality": "Fairbanks",
+    "street": "552 3rd St",
+    "zip": "99701",
+    "state": "AK",
+    "country": "US",
+    "style": "Private sauna studio",
+    "description": "Private suite with dry sauna, steam room and cold plunge.",
+    "access": "Two hours by reservation. $350 for the first guest and $100 per additional guest.",
+    "cold_plunge": true,
+    "review": "check for duplicates",
+    "sources": [
+      "https://www.warmstonewellness.com/"
+    ]
+  },
+  {
+    "name": "Augustus G. Brown Pool",
+    "locality": "Juneau",
+    "street": "1619 Glacier Ave",
+    "zip": "99801",
+    "state": "AK",
+    "country": "US",
+    "style": "Public recreation center",
+    "description": "The city maintains its roughly ten-seat sauna at 195\u00b0F.",
+    "access": "Adult single swim admission $9. Check public swim hours.",
+    "cold_plunge": null,
+    "review": "check for duplicates",
+    "sources": [
+      "https://juneau.org/parks-recreation/juneau-pools/juneau-pools-history",
+      "https://juneau.org/parks-recreation/juneau-pools/swim-fees",
+      "https://juneau.org/parks-recreation/juneau-pools/contact-us"
+    ]
+  },
+  {
+    "name": "Dimond Park Aquatic Center",
+    "locality": "Juneau",
+    "street": "3045 Dimond Park Loop",
+    "zip": "99801",
+    "state": "AK",
+    "country": "US",
+    "style": "Public recreation center",
+    "description": "A 20-seat dry sauna maintained at 180\u00b0F, plus a hot tub.",
+    "access": "Adult single swim admission $9. The city limits sauna use to patrons over 16.",
+    "cold_plunge": null,
+    "review": "check for duplicates",
+    "sources": [
+      "https://juneau.org/parks-recreation/juneau-pools/juneau-pools-history",
+      "https://juneau.org/parks-recreation/juneau-pools/swim-fees",
+      "https://juneau.org/parks-recreation/juneau-pools/contact-us"
+    ]
+  },
+  {
+    "name": "Mary Siah Recreation Center",
+    "locality": "Fairbanks",
+    "street": "965 14th Ave",
+    "zip": "99701",
+    "state": "AK",
+    "country": "US",
+    "style": "Public recreation center",
+    "description": "A borough swimming pool with a hot tub and sauna.",
+    "access": "Adult drop-in $8. Check the calendar for public sessions and sauna closures.",
+    "cold_plunge": null,
+    "review": "check for duplicates",
+    "sources": [
+      "https://www.fnsb.gov/1191/Aquatic-Programs"
+    ]
+  },
+  {
+    "name": "Gateway Aquatic Center",
+    "locality": "Ketchikan",
+    "street": "601 Schoenbar Rd",
+    "zip": "99901",
+    "state": "AK",
+    "country": "US",
+    "style": "Public recreation center",
+    "description": "A sauna inside the borough aquatic center.",
+    "access": "Regular single admission $10 for ages 14\u201364. Check the aquatic schedule and sauna rules.",
+    "cold_plunge": null,
+    "review": "check for duplicates",
+    "sources": [
+      "https://www.borough.ketchikan.ak.us/Facilities/Facility/Details/Gateway-Aquatic-Center-27",
+      "https://www.kgbak.us/492/Prices"
+    ]
+  },
+  {
+    "name": "The Wellness Lounge",
+    "locality": "Anchorage",
+    "street": "1005 E Dimond Blvd, Suite 2A",
+    "zip": "99515",
+    "state": "AK",
+    "country": "US",
+    "style": "Infrared studio",
+    "description": "The contrast suite pairs infrared heat with a cold plunge.",
+    "access": "Membership plans published. Confirm single-session access and price before displaying a day-pass label.",
+    "cold_plunge": true,
+    "review": "verify visitor access",
+    "sources": [
+      "https://www.akwellnesslounge.com/contrast-therapy",
+      "https://www.akwellnesslounge.com/contactus"
+    ]
+  },
+  {
+    "name": "Sauna Valdez",
+    "locality": "Valdez",
+    "street": null,
+    "zip": "99686",
+    "state": "AK",
+    "country": "US",
+    "style": "Wood-fired sauna",
+    "description": "Finnish-inspired outdoor sauna with community and private sessions.",
+    "access": "Reserve online. Local sources place it at Eagles Rest RV Park with a cold plunge. Confirm location and current amenities with the operator.",
+    "cold_plunge": null,
+    "review": "hold map pin until confirmed",
+    "sources": [
+      "https://saunavaldezak.com/",
+      "https://www.kvakradio.com/sauna-valdez/",
+      "https://etsauna.com/s/sauna-valdez"
+    ]
+  }
+]

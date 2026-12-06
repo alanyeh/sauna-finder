@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1137,
+    "name": "Acqualina Spa",
+    "city_slug": "miami",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-acqualina-spa-1796595144727-0.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://www.acqualinaresort.com/wp-content/uploads/2026/06/Spa-Finnish-Sauna-2026-01-Jackie-Knabben-lores-5-682x1024.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1138,
+    "name": "Rock Spa & Salon at Seminole Hard Rock",
+    "city_slug": "miami",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595145516-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595145775-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/miami-rock-spa-salon-at-seminole-hard-rock-1796595146039-2.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://casino.hardrock.com/hollywood/-/media/project/shrss/sga/casinos/hard-rock/hollywood/amenities/rock-spa-and-salon/signature-spa-packages-746x420.jpg?rev=d1c919926c6346e0a2e7d8c8fa1aa9a0",
+        "alt": "woman in bathing suit using sauna at Rock Spa",
+        "score": 100
+      },
+      {
+        "url": "https://casino.hardrock.com/hollywood/-/media/project/shrss/sga/casinos/hard-rock/hollywood/amenities/rock-spa-and-salon/spa-pool-1100x750.jpg?rev=f099e600709e4ad596551fdc895f05df",
+        "alt": "",
+        "score": 50
+      },
+      {
+        "url": "https://casino.hardrock.com/hollywood/-/media/project/shrss/sga/casinos/hard-rock/hollywood/amenities/rock-spa-and-salon/rock-spa-and-salon-3150x2150.jpg?rev=154aa6e5797e45dc8dbe4a1dc261efad&hash=0C5B7E8400B0AB6C302595B2D4EE8080",
+        "alt": "Rock Spa &amp; Salon",
+        "score": 50
+      }
+    ]
+  },
+  {
+    "id": 1139,
+    "name": "Ten Thousand Waves",
+    "city_slug": "santa-fe",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595146967-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595147468-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/santa-fe-ten-thousand-waves-1796595147969-2.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://tenthousandwaves.com/uploads/images/_webp/temp-shin-kobuta-sauna_.jpg_webp_7d417d97e6405583651a427e3a57bdc4.webp",
+        "alt": "",
+        "score": 100
+      },
+      {
+        "url": "https://tenthousandwaves.com/uploads/images/_webp/temp-shin-kobuta-cp_.jpg_webp_5c004e0c8be567d8b8c36cac9a9849df.webp",
+        "alt": "kobuta at night",
+        "score": 1
+      },
+      {
+        "url": "https://tenthousandwaves.com/uploads/images/_webp/temp-shin-kobuta-4_.jpg_webp_5c004e0c8be567d8b8c36cac9a9849df.webp",
+        "alt": "kobuta in day",
+        "score": 1
+      }
+    ]
+  },
+  {
+    "id": 1140,
+    "name": "Alyeska Nordic Spa",
+    "city_slug": "girdwood",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148392-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148629-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595148876-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/girdwood-alyeska-nordic-spa-1796595149120-3.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://anordicspa.com/wp-content/uploads/2025/10/Halotherapy-Signature-Sauna-683x1024.webp"
+      },
+      {
+        "url": "https://anordicspa.com/wp-content/uploads/2022/11/Barrel-Saunas-683x1024.jpg"
+      },
+      {
+        "url": "https://anordicspa.com/wp-content/uploads/2025/10/ANS-Forest-Sauna-973x1024.webp"
+      },
+      {
+        "url": "https://anordicspa.com/wp-content/uploads/2025/06/ANS-Couples-Sauna.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1141,
+    "name": "Bota Bota, spa-sur-l’eau",
+    "city_slug": "montreal",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595149720-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595149909-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595150115-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/montreal-bota-bota-spa-sur-l-eau-1796595150464-3.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://botabota.ca/wp-content/uploads/2018/11/20101222BotaBota24_hires-768x384.jpg"
+      },
+      {
+        "url": "https://botabota.ca/wp-content/uploads/2026/07/20260709-_MG_4549-768x1152.jpg"
+      },
+      {
+        "url": "https://botabota.ca/wp-content/uploads/2018/10/femme-enceinte-768x512.jpg"
+      },
+      {
+        "url": "https://botabota.ca/wp-content/uploads/2026/07/Bota_090726-25-768x432.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1142,
+    "name": "Nordik Spa Village Chelsea",
+    "city_slug": "chelsea",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151249-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151436-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/chelsea-nordik-spa-village-chelsea-1796595151602-2.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://chelsea.lenordik.com/uploads/attachments/cm51963tw6zff0jlbckom6hty-1x1-nordik-hiver2020-2-17-20-2951.one-third.jpg",
+        "alt": "man exiting a steamy sauna",
+        "score": 100
+      },
+      {
+        "url": "https://chelsea.lenordik.com/uploads/attachments/v3subwmpr8uvxz27jrmwwrib-16x9-nordik-chelseahiverjour2-2-25-20256796.one-half.jpg",
+        "alt": "wintry view of the Spa Village",
+        "score": 50
+      },
+      {
+        "url": "https://chelsea.lenordik.com/uploads/attachments/k70e1llfu9wjpe5vueamn037-2x3-md-nordik-4756.one-third.jpg",
+        "alt": "guests in a thermal bath",
+        "score": 50
+      }
+    ]
+  },
+  {
+    "id": 1143,
+    "name": "Scandinave Spa Whistler",
+    "city_slug": "whistler",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152105-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152429-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/whistler-scandinave-spa-whistler-1796595152723-2.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://login.scandinave.com/whistler/wp-content/uploads/sites/10/2025/09/SSW-Rates-Quiz-Intro-Sauna-1000x800-1.jpg"
+      },
+      {
+        "url": "https://login.scandinave.com/whistler/wp-content/uploads/sites/10/2025/04/Design-sans-titre-2025-04-08T134745.769.jpg"
+      },
+      {
+        "url": "https://login.scandinave.com/whistler/wp-content/uploads/sites/10/2022/08/cold-water-cover.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1144,
+    "name": "Yora Nordic Spa Kananaskis",
+    "city_slug": "kananaskis",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153208-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153528-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595153738-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/kananaskis-yora-nordic-spa-kananaskis-1796595154039-3.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://yoranordicspa.com/wp-content/uploads/2026/05/DSC_7290-scaled.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://yoranordicspa.com/wp-content/uploads/2026/05/082A7211-scaled.jpg",
+        "alt": ""
+      },
+      {
+        "url": "https://yoranordicspa.com/wp-content/uploads/2026/05/Yora-Forest-Sauna.webp",
+        "alt": ""
+      },
+      {
+        "url": "https://yoranordicspa.com/wp-content/uploads/2026/05/082A4008.webp",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "id": 1145,
+    "name": "Nordic Spa at The Alaska Club East",
+    "city_slug": "anchorage",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595154733-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155148-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155500-2.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/anchorage-nordic-spa-at-the-alaska-club-east-1796595155908-3.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://www.thealaskaclub.com/hubfs/Nordic%20Spa/Facility%20Photos/NORDIC-SPA-sauna-1.png"
+      },
+      {
+        "url": "https://www.thealaskaclub.com/hubfs/Nordic%20Spa/Facility%20Photos/NORDIC-SPA-sauna-2.png"
+      },
+      {
+        "url": "https://www.thealaskaclub.com/hubfs/Nordic%20Spa/Facility%20Photos/NORDIC-SPA-steam-room-2.png"
+      },
+      {
+        "url": "https://www.thealaskaclub.com/hubfs/Nordic%20Spa/Facility%20Photos/Nordic%20SPA%20Facility%20Photos/NORDIC-SPA-0109.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1146,
+    "name": "Homer Inn & Spa",
+    "city_slug": "homer",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595159688-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595162235-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/homer-homer-inn-spa-1796595163612-2.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://static.wixstatic.com/media/5302fc_c411b917d0ec49f78417b68c62bd1266~mv2.jpg"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/5302fc_259bc52fa86b47b18caed0bc2cf650d0~mv2.jpg"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/5302fc_951771b72b0e4a87876c4534fe641781~mv2.jpg"
+      }
+    ]
+  },
+  {
+    "id": 1147,
+    "name": "Warmstone Wellness Spa",
+    "city_slug": "fairbanks",
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/fairbanks-warmstone-wellness-spa-1796595165107-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/fairbanks-warmstone-wellness-spa-1796595165801-1.jpg"
+    ],
+    "source_photos": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6a6120731a9637510e5519cb/cf46ff53-bd41-4914-bf10-a20bf8d957e1/2B865DE0-7525-461C-BCA7-7FD90757BF80.PNG"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/6a6120731a9637510e5519cb/0d0fbb1b-17c2-4065-8b06-473d2c8993b9/IMG_7386.png"
+      }
+    ]
+  }
+]

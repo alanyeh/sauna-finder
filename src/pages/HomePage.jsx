@@ -5,7 +5,7 @@ import KommaFooter from '../components/KommaFooter';
 import { useMemo, useRef, useState, useCallback, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
-import { getCityFullName, findClosestCity } from '../lib/cities';
+import { getCityFullName, findClosestCity, COUNTRY_GROUPS } from '../lib/cities';
 import { useGeolocation } from '../hooks/useGeolocation';
 import HomeSaunaCard from '../components/HomeSaunaCard';
 import CarouselArrowButton from '../components/CarouselArrowButton';
@@ -166,7 +166,7 @@ export default function HomePage() {
               <h2 className="section-heading">
                 Popular Saunas in {city.fullName}
               </h2>
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5 md:h-6 md:w-6 shrink-0 text-warm-gray group-hover:text-charcoal transition-colors">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5 md:h-6 md:w-6 shrink-0 -translate-y-[2px] text-charcoal">
                 <path d="m9 5 7 7-7 7" />
               </svg>
             </Link>
@@ -178,6 +178,22 @@ export default function HomePage() {
           <CityCarousel saunas={city.saunas} citySlug={city.slug} />
         </section>
       ))}
+
+      <nav aria-labelledby="browse-cities-heading" className="site-content-gutter page-section border-t border-light-border pt-8">
+        <h2 id="browse-cities-heading" className="section-heading mb-6">Browse all cities</h2>
+        <div className="grid gap-8 sm:grid-cols-3">
+          {COUNTRY_GROUPS.map(country => (
+            <div key={country.code}>
+              <h3 className="font-sans text-sm font-semibold mb-3">{country.name}</h3>
+              <ul className="flex flex-wrap gap-x-5 gap-y-3">
+                {country.cities.map(city => (
+                  <li key={city.slug}><Link to={`/city/${city.slug}`} className="font-sans text-sm text-warm-gray hover:text-charcoal hover:underline">{city.fullName}</Link></li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </nav>
 
       <KommaFooter />
     </div>

@@ -5,11 +5,20 @@ import { saunaPath, saunaRoutes } from '../src/lib/saunaRoutes.js';
 import { isDiscoverableSauna } from '../src/lib/publicSaunas.js';
 const site = 'https://sauna-finder.kommasauna.com';
 const origin = process.argv[2] || site;
+const local = origin === '--local';
+async function readPage(path) {
+  if (!local) return fetch(origin + path, { signal: AbortSignal.timeout(30000) });
+  const file = path === '/' ? 'index.html' : /\.(xml|txt)$/.test(path) ? path.slice(1) : `${path.slice(1)}/index.html`;
+  const body = await fs.readFile(new URL(`../dist/${file}`, import.meta.url), 'utf8');
+  return { status: 200, text: async () => body };
+}
 const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).filter(isDiscoverableSauna);
 const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows)];
-const sitemap = await (await fetch(`${origin}/sitemap.xml`)).text();
+const sitemapResponse = await readPage('/sitemap.xml');
+const sitemap = await sitemapResponse.text();
 const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
 const failures = [];
+if (sitemapResponse.status !== 200) failures.push(`sitemap.xml: HTTP ${sitemapResponse.status}`);
 for (const path of routes) if (!listed.includes(site + path)) failures.push(`${path}: missing from sitemap`);
 for (const url of listed) if (!routes.includes(url.replace(site, ''))) failures.push(`${url}: stale sitemap entry`);
 const attr = (tag, name) => tag.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1];
@@ -18,10 +27,16 @@ await Promise.all(Array.from({ length: 8 }, async () => {
   while (cursor < routes.length) {
     const path = routes[cursor++];
     try {
-      const response = await fetch(origin + path, { signal: AbortSignal.timeout(30000) });
+      const response = await readPage(path);
       const html = await response.text();
       const check = (ok, reason) => { if (!ok) failures.push(`${path}: ${reason}`); };
       check(response.status === 200, `HTTP ${response.status}`);
+      check(!/noindex|none/i.test(response.headers?.get('x-robots-tag') || ''), 'HTTP header blocks indexing');
+      if (path === '/') {
+        for (const slug of Object.keys(CITY_CONFIG).filter(s => s !== 'all')) {
+          check(html.includes(`href="/city/${slug}"`), `missing city link to ${slug}`);
+        }
+      }
       const links = html.match(/<link\b[^>]*>/g) || [];
       const canonical = links.filter(t => attr(t, 'rel') === 'canonical');
       check(canonical.length === 1 && attr(canonical[0], 'href') === site + path, 'canonical mismatch');
@@ -53,7 +68,7 @@ await Promise.all(Array.from({ length: 8 }, async () => {
     } catch (error) { failures.push(`${path}: ${error.message}`); }
   }
 }));
-const robots = await (await fetch(`${origin}/robots.txt`)).text();
+const robots = await (await readPage('/robots.txt')).text();
 if (!robots.includes(`Sitemap: ${site}/sitemap.xml`)) failures.push('robots.txt: missing sitemap');
 console.log(JSON.stringify({ pages: routes.length, cities: Object.keys(CITY_CONFIG).length - 1, venues: rows.length, failures }, null, 2));
 if (failures.length) process.exitCode = 1;

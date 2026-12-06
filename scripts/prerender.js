@@ -48,7 +48,7 @@ if (IS_CI) {
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const distDir = resolve(__dirname, '..', 'dist')
-const PORT = 4319
+const PORT = Number.parseInt(process.env.PRERENDER_PORT, 10) || 4319
 const ORIGIN = `http://localhost:${PORT}`
 // Lower the worker count on resource-constrained local machines.
 const WORKER_COUNT = Math.max(1, Math.min(4, Number.parseInt(process.env.PRERENDER_CONCURRENCY, 10) || 4))
@@ -124,6 +124,8 @@ function startStaticServer() {
 
 async function prerenderRoute(browser, route) {
   const page = await browser.newPage()
+  // Keep request interception independent of cached assets from other pages.
+  await page.setCacheEnabled(false)
 
   // Flag tells React components (via ClientOnly) not to render DOM-mutating
   // libraries like Google Maps during the prerender pass.

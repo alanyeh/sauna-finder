@@ -1,0 +1,140 @@
+[
+  {
+    "city": "New York",
+    "count": 41,
+    "returned": 41,
+    "capped": false
+  },
+  {
+    "city": "Brooklyn",
+    "count": 18,
+    "returned": 18,
+    "capped": false
+  },
+  {
+    "city": "Queens",
+    "count": 1,
+    "returned": 1,
+    "capped": false
+  },
+  {
+    "city": "San Francisco",
+    "count": 50,
+    "returned": 50,
+    "capped": true
+  },
+  {
+    "city": "Sausalito",
+    "count": 2,
+    "returned": 2,
+    "capped": false
+  },
+  {
+    "city": "Oakland",
+    "count": 8,
+    "returned": 8,
+    "capped": false
+  },
+  {
+    "city": "Berkeley",
+    "count": 8,
+    "returned": 8,
+    "capped": false
+  },
+  {
+    "city": "Chicago",
+    "count": 22,
+    "returned": 22,
+    "capped": false
+  },
+  {
+    "city": "Seattle",
+    "count": 28,
+    "returned": 28,
+    "capped": false
+  },
+  {
+    "city": "Los Angeles",
+    "count": 40,
+    "returned": 40,
+    "capped": false
+  },
+  {
+    "city": "San Diego",
+    "count": 33,
+    "returned": 33,
+    "capped": false
+  },
+  {
+    "city": "Minneapolis",
+    "count": 19,
+    "returned": 19,
+    "capped": false
+  },
+  {
+    "city": "Saint Paul",
+    "count": 12,
+    "returned": 12,
+    "capped": false
+  },
+  {
+    "city": "Portland",
+    "count": 32,
+    "returned": 32,
+    "capped": false
+  },
+  {
+    "city": "Denver",
+    "count": 49,
+    "returned": 49,
+    "capped": false
+  },
+  {
+    "city": "Park City",
+    "count": 18,
+    "returned": 18,
+    "capped": false
+  },
+  {
+    "city": "Salt Lake City",
+    "count": 30,
+    "returned": 30,
+    "capped": false
+  },
+  {
+    "city": "Austin",
+    "count": 50,
+    "returned": 50,
+    "capped": true
+  },
+  {
+    "city": "Houston",
+    "count": 50,
+    "returned": 50,
+    "capped": true
+  },
+  {
+    "city": "Detroit",
+    "count": 13,
+    "returned": 13,
+    "capped": false
+  },
+  {
+    "city": "Grand Marais",
+    "count": 1,
+    "returned": 1,
+    "capped": false
+  },
+  {
+    "city": "Durham",
+    "count": 11,
+    "returned": 11,
+    "capped": false
+  },
+  {
+    "city": "Greenville",
+    "count": 0,
+    "returned": 0,
+    "capped": false
+  }
+]
