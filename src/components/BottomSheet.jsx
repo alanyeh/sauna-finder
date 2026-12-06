@@ -138,7 +138,7 @@ export default function BottomSheet({
           {/* Rating + price */}
           <div className="flex items-center gap-2 mt-1.5">
             {sauna.rating != null && (
-              <div className="flex items-center gap-1 text-[15px]">
+              <div className="flex items-center gap-1 text-sm">
                 <span className="text-accent-blue">★</span>
                 <span className="font-medium">{sauna.rating}</span>
                 {sauna.ratingCount != null && (
@@ -149,7 +149,7 @@ export default function BottomSheet({
               </div>
             )}
             {sauna.price && (
-              <span className="text-[15px] font-medium text-charcoal">
+              <span className="text-sm font-medium text-charcoal">
                 {sauna.price}
               </span>
             )}

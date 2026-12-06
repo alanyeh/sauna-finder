@@ -15,7 +15,7 @@
   }
 
   body {
-    @apply bg-cream text-charcoal font-sans antialiased;
+    @apply bg-cream text-charcoal font-sans text-sm antialiased;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -45,7 +45,7 @@
   }
 
   p {
-    @apply text-base leading-relaxed;
+    @apply text-sm leading-relaxed;
   }
 
   a {
@@ -139,7 +139,7 @@
   }
 
   .body-copy {
-    @apply text-base leading-7;
+    @apply text-sm leading-6;
   }
 
   .sidebar-gutter {
@@ -172,7 +172,7 @@
   }
 
   .ui-button {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-sm border border-light-border bg-white px-4 py-2 text-base leading-snug font-medium text-charcoal hover:border-warm-gray hover:bg-stone-50 hover:no-underline;
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-sm border border-light-border bg-white px-4 py-2 text-sm leading-snug font-medium text-charcoal hover:border-warm-gray hover:bg-stone-50 hover:no-underline;
     transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
   }
 
