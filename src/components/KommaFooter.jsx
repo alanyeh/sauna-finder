@@ -1,17 +1,17 @@
 import './KommaFooter.css';
 
 const links = [
+  ['Our story', '/pages/about-us'],
   ['Contact', '/pages/contact'],
   ['Refund policy', '/policies/refund-policy'],
   ['Privacy policy', '/policies/privacy-policy'],
   ['Terms of service', '/policies/terms-of-service'],
+  ['Partnerships', '/pages/wholesale'],
 ];
 
 export default function KommaFooter() {
   return <footer className="km-footer">
-    <a className="km-footer-logo" href="https://kommasauna.com/" aria-label="KOMMA home">
-      <img src="/komma-footer-logo.png" alt="KOMMA" width="460" height="154" loading="lazy" />
-    </a>
+    <p className="km-footer-copyright">© {new Date().getFullYear()} KOMMA, All rights reserved.</p>
     <div className="km-footer-bottom">
       <nav aria-label="Footer navigation">
         {links.map(([label, path]) => <a key={path} href={`https://kommasauna.com${path}`}>{label}</a>)}
