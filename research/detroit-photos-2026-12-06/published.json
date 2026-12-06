@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1097,
+    "images": [
+      {
+        "url": "https://static.wixstatic.com/media/cbd2a9_f26b6ec886de46a8964feac465b8c941~mv2.jpg"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/cbd2a9_67f5d81ed5d540d2bdc40bb8115fa3f4~mv2.jpg"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/cbd2a9_9292aa977c7645cf849f1ba6ce6111fa~mv2.jpg"
+      }
+    ],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1097-reviewed-1796595477191-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1097-reviewed-1796595478883-1.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1097-reviewed-1796595480275-2.jpg"
+    ]
+  },
+  {
+    "id": 1099,
+    "images": [
+      {
+        "url": "https://cdn.prod.website-files.com/68efba7a47d275fc151ce8c6/69d6158d69c6ea46a9cc8cb1_858da8d9f97c4a9fc5054154893aa796_Location%20Hero%20Image%203-p-1080.png"
+      }
+    ],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1099-reviewed-1796595481805-0.jpg"
+    ]
+  },
+  {
+    "id": 1098,
+    "images": [
+      {
+        "url": "https://sweathouz.com/wp-content/uploads/2026/01/UN2-1024x576.png"
+      }
+    ],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1098-reviewed-1796595482334-0.jpg"
+    ]
+  },
+  {
+    "id": 1132,
+    "images": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/67646fd32657411ec8f4bc46/2c55df41-8ef1-4f5e-9b95-0eb16f4fa2fb/WhatsApp+Image+2025-10-28+at+14.12.28_16c3dcb3.jpg"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/67646fd32657411ec8f4bc46/a338eaac-6e5b-446c-a292-f371c686ec0e/IMG_9520.jpg"
+      }
+    ],
+    "photos": [
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1132-reviewed-1796595482756-0.jpg",
+      "https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/public/1132-reviewed-1796595483121-1.jpg"
+    ]
+  }
+]
