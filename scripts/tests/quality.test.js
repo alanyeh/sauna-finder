@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isPublicSauna, publicationIssue, normalizeCategories, distanceKm, isHotelSauna } from '../../src/lib/saunaQuality.js';
+import { isPublicSauna, publicationIssue, normalizeCategories, availableCategories, distanceKm, isHotelSauna } from '../../src/lib/saunaQuality.js';
 import { discoveryLocationIssue, hasSpecificSaunaName, classifySaunaTypes } from '../lib/discovery-quality.js';
 import { inferAmenityEvidence } from '../lib/amenities.js';
 const venue = { name:'Example',city_slug:'nyc',lat:40.7,lng:-74,types:['Modern Bathhouse'],listing_status:'active' };
@@ -33,6 +33,12 @@ test('publication requires source evidence, supported types and correct geograph
 });
 test('normalization deduplicates synonyms without equating Finnish sauna and banya',()=>{
   assert.deepEqual(normalizeCategories(['Infrared Studio','Infrared Sauna','Russian Bathhouse','Finnish Sauna']),['Infrared Sauna','Russian Banya','Finnish Sauna']);
+});
+test('wellness and recovery share one category while bathhouses and studios stay distinct',()=>{
+  const types = ['Wellness Center', 'Recovery Center', 'Modern Wellness Club', 'Wellness & Recovery', 'Modern Bathhouse', 'Sauna Studio'];
+  assert.deepEqual(normalizeCategories(types), ['Wellness & Recovery', 'Modern Bathhouse', 'Sauna Studio']);
+  assert.deepEqual(availableCategories([{types}]), ['Modern Bathhouse', 'Sauna Studio', 'Wellness & Recovery']);
+  assert.equal(publicationIssue({...venue,...checked,types:['Wellness & Recovery']}), null);
 });
 test('discovery enforces distance despite Places search bias',()=>{
   const config={center:{lat:29.76,lng:-95.37},radius:50000};

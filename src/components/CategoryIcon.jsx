@@ -34,7 +34,9 @@ export default function CategoryIcon({ type, className = '' }) {
     <svg viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="currentColor"
       strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round"
       aria-hidden="true" focusable="false" className={className}>
-      {artwork[type]}
+      {artwork[type] || <>
+        <path d="M5 28V13h22v15M4 28h24M10 19h12v9M10 5c-3 3 3 4 0 7M16 3c-3 3 3 4 0 7M22 5c-3 3 3 4 0 7" />
+      </>}
     </svg>
   );
 }

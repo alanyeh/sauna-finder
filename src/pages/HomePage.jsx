@@ -10,24 +10,17 @@ import { useGeolocation } from '../hooks/useGeolocation';
 import HomeSaunaCard from '../components/HomeSaunaCard';
 import CarouselArrowButton from '../components/CarouselArrowButton';
 import SEO from '../components/SEO';
+import { availableCategories } from '../lib/saunaQuality';
 import { orderHomeCities } from '../lib/homeCityOrder';
 
-const CATEGORIES = [
-  { type: 'Russian Banya',    label: 'Russian Banya' },
-  { type: 'Korean Spa',       label: 'Korean Spa' },
-  { type: 'Modern Bathhouse', label: 'Modern Bathhouse' },
-  { type: 'Infrared Sauna',   label: 'Infrared Sauna' },
-  { type: 'Hotel Spa',        label: 'Hotel Spa' },
-  { type: 'Gym Sauna',        label: 'Gym Sauna' },
-  { type: 'Japanese Sauna',   label: 'Japanese Sauna' },
-];
-
-function CategoryGrid({ lat, lng }) {
+function CategoryGrid({ lat, lng, saunas }) {
   const navigate = useNavigate();
   const dragScroll = useDragScroll();
   const closestCitySlug = Number.isFinite(lat) && Number.isFinite(lng) ? findClosestCity(lat, lng) : null;
   const closestCityName = closestCitySlug ? getCityFullName(closestCitySlug) : null;
   const targetCity = closestCitySlug || 'all';
+  const categories = availableCategories(targetCity === 'all'
+    ? saunas : saunas.filter(sauna => (sauna.city_slug || 'nyc') === targetCity));
   const headingText = closestCityName ? `Saunas in ${closestCityName}` : 'Find your next sauna';
 
   return (
@@ -35,9 +28,8 @@ function CategoryGrid({ lat, lng }) {
       <div className="category-heading-row">
         <div className="min-w-0">
           <h2 id="category-heading" className="section-heading">{headingText}</h2>
-          <p className="mt-1 text-sm text-warm-gray">Explore by category</p>
         </div>
-        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button ui-button-primary shrink-0 whitespace-nowrap">
+        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button category-map-button shrink-0 whitespace-nowrap">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15" />
           </svg>
@@ -45,14 +37,14 @@ function CategoryGrid({ lat, lng }) {
         </Link>
       </div>
       <div {...dragScroll} className="category-strip drag-scroll" role="group" aria-label="Sauna categories">
-        {CATEGORIES.map(({ type, label }) => (
+        {categories.map(type => (
           <button
             key={type}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
             className="category-tile group"
           >
             <CategoryIcon type={type} className="category-icon text-[#50392B] transition-transform duration-200 ease-out group-hover:scale-110 group-focus-visible:scale-110 motion-reduce:transition-none" />
-            <span className="text-sm text-[#50392B] whitespace-nowrap">{label}</span>
+            <span className="text-sm text-[#50392B] whitespace-nowrap">{type}</span>
           </button>
         ))}
       </div>
@@ -160,7 +152,7 @@ export default function HomePage() {
       <h1 className="sr-only">KOMMA Sauna Finder</h1>
 
       {/* Category grid */}
-      <CategoryGrid lat={lat} lng={lng} />
+      <CategoryGrid lat={lat} lng={lng} saunas={saunas} />
 
       {/* City sections */}
       {citySections.map(city => (

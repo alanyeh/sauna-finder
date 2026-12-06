@@ -4,13 +4,13 @@ const PRICE_ORDER = { '$': 1, '$$': 2, '$$$': 3 };
 
 // Shared category names are also used by cards, admin forms and scrapers.
 export { normalizeCategory as getCategory } from '../lib/saunaQuality';
-import { normalizeCategory as getCategory } from '../lib/saunaQuality';
+import { availableCategories, normalizeCategories, normalizeCategory as getCategory } from '../lib/saunaQuality';
 
 export const useFilters = (saunas, citySlug, initialTypes = []) => {
   const [neighborhood, setNeighborhood] = useState('');
   const [price, setPrice] = useState('');
   const [selectedAmenities, setSelectedAmenities] = useState([]);
-  const [selectedTypes, setSelectedTypes] = useState(initialTypes);
+  const [selectedTypes, setSelectedTypes] = useState(() => normalizeCategories(initialTypes));
   const [sortBy, setSortBy] = useState('default');
 
   // Track previous city to only reset when city actually changes (not on StrictMode double-invoke)
@@ -41,7 +41,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
   }, [citySaunas]);
 
   const saunaTypes = useMemo(() => {
-    return [...new Set(citySaunas.flatMap(s => (s.types || []).map(getCategory)))].sort();
+    return availableCategories(citySaunas);
   }, [citySaunas]);
 
   const filteredSaunas = useMemo(() => {

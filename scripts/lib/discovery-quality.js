@@ -34,6 +34,6 @@ export function classifySaunaTypes(place) {
   if (googleTypes.some(t => ['hotel','lodging','resort_hotel'].includes(t)) || /\bhotel|\bresort\b/i.test(name)) types.push('Hotel Spa');
   if (!types.length && /sauna/i.test(name)) types.push('Boutique Sauna');
   if (!types.length && /spa/i.test(name)) types.push('Day Spa');
-  if (!types.length && /wellness|recovery/i.test(name)) types.push('Wellness Center');
+  if (!types.length && /wellness|recovery/i.test(name)) types.push('Wellness & Recovery');
   return normalizeCategories(types);
 }

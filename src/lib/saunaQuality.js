@@ -1,6 +1,8 @@
 import { CITY_CONFIG } from './cities.js';
 
 export const CATEGORY_ALIASES = {
+  'Boutique Sauna': 'Sauna Studio',
+  'Wellness Center': 'Wellness & Recovery', 'Recovery Center': 'Wellness & Recovery',
   'Russian Bathhouse': 'Russian Banya', 'Traditional Banya': 'Russian Banya',
   'Traditional Russian Banya': 'Russian Banya',
   'Korean Day Spa': 'Korean Spa', 'Korean Fitness & Spa': 'Korean Spa',
@@ -10,16 +12,22 @@ export const CATEGORY_ALIASES = {
   'Gym': 'Gym Sauna', 'Luxury Athletic Club': 'Gym Sauna',
   'Luxury Spa': 'Day Spa', 'Italian Spa': 'Day Spa', 'Wellness Spa': 'Day Spa',
   'World Spa': 'Modern Bathhouse', 'Bathhouse': 'Modern Bathhouse',
-  'Modern Wellness Club': 'Wellness Center', 'Resort': 'Hotel Spa',
+  'Modern Wellness Club': 'Wellness & Recovery', 'Resort': 'Hotel Spa',
 };
 export const SAUNA_CATEGORIES = [
   'Modern Bathhouse', 'Traditional Bathhouse', 'Finnish Sauna', 'Traditional Sauna',
   'Nordic Spa', 'Russian Banya', 'Korean Spa', 'Japanese Sauna', 'Infrared Sauna',
-  'Boutique Sauna', 'Private Sauna Studio', 'Outdoor Sauna', 'Float Spa',
-  'Day Spa', 'Day Spa & Sauna Resort', 'Wellness Center', 'Recovery Center', 'Hotel Spa', 'Gym Sauna',
+  'Sauna Studio', 'Private Sauna Studio', 'Outdoor Sauna', 'Float Spa',
+  'Day Spa', 'Day Spa & Sauna Resort', 'Wellness & Recovery', 'Hotel Spa', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
 export const normalizeCategories = types => [...new Set((types || []).map(normalizeCategory))];
+// Both discovery entry points use the same normalized, populated categories.
+export function availableCategories(saunas) {
+  const present = new Set(saunas.flatMap(sauna => normalizeCategories(sauna.types)));
+  return [...SAUNA_CATEGORIES.filter(type => present.has(type)),
+    ...[...present].filter(type => !SAUNA_CATEGORIES.includes(type)).sort()];
+}
 export const ACCESS_LABELS = {
   unknown: 'Access not confirmed', public: 'Open to non-guests', day_pass: 'Day pass available',
   treatment: 'Sauna included with treatment', guests_only: 'Hotel guests only', members_only: 'Members only',

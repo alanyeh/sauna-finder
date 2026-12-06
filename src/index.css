@@ -125,7 +125,6 @@
     flex: 0 0 auto;
     min-height: 3.5rem;
     border-radius: 9999px;
-    box-shadow: 0 2px 3px rgb(0 0 0 / 5%);
     scroll-snap-align: start;
   }
 
@@ -179,6 +178,10 @@
 
   .ui-button-primary {
     @apply border-accent-blue bg-accent-blue text-white hover:border-accent-blue hover:bg-accent-blue/90;
+  }
+
+  .category-map-button {
+    @apply rounded-none border-0 bg-black text-white hover:bg-charcoal;
   }
 
   .ui-field {
