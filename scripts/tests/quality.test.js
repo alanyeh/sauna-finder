@@ -51,13 +51,18 @@ test('sound baths, floating boats and red-light therapy are not sauna name short
   for(const name of ['Sound Baths & Somatics','Float Therapy','Infrared Light Therapy','Cold Plunge Club']) assert.equal(hasSpecificSaunaName(name),false);
   assert.equal(hasSpecificSaunaName('Wild Haus Floating Saunas'),true);
 });
-test('floating sauna and float therapy receive different categories',()=>{
+test('float therapy uses wellness category while floating saunas stay traditional',()=>{
   const types=classifySaunaTypes({displayName:{text:'Wild Haus Floating Saunas'},editorialSummary:{text:'Book our wood-fired sauna boats.'}});
   assert.ok(types.includes('Traditional Sauna'));
   assert.ok(!types.includes('Float Spa'));
-  assert.ok(classifySaunaTypes({displayName:{text:'Float Spa'},editorialSummary:{text:'Float tank therapy and infrared sauna.'}}).includes('Float Spa'));
+  assert.ok(classifySaunaTypes({displayName:{text:'Float Spa'},editorialSummary:{text:'Float tank therapy and infrared sauna.'}}).includes('Wellness & Recovery'));
 });
 test('paused sauna facilities are not positive amenity evidence',()=>{
   assert.deepEqual(inferAmenityEvidence(['Our dry sauna is on pause.']),{});
   assert.deepEqual(inferAmenityEvidence(['Infrared sauna service is suspended.']),{});
+});
+
+test('legacy float categories merge without duplicating wellness filters',()=>{
+  assert.deepEqual(normalizeCategories(['Float Spa', 'Wellness & Recovery']), ['Wellness & Recovery']);
+  assert.deepEqual(availableCategories([{types:['Float Spa']}]), ['Wellness & Recovery']);
 });

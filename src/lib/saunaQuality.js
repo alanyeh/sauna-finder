@@ -2,6 +2,7 @@ import { CITY_CONFIG } from './cities.js';
 
 export const CATEGORY_ALIASES = {
   'Boutique Sauna': 'Sauna Studio',
+  'Float Spa': 'Wellness & Recovery',
   'Wellness Center': 'Wellness & Recovery', 'Recovery Center': 'Wellness & Recovery',
   'Russian Bathhouse': 'Russian Banya', 'Traditional Banya': 'Russian Banya',
   'Traditional Russian Banya': 'Russian Banya',
@@ -17,7 +18,7 @@ export const CATEGORY_ALIASES = {
 export const SAUNA_CATEGORIES = [
   'Modern Bathhouse', 'Traditional Bathhouse', 'Finnish Sauna', 'Traditional Sauna',
   'Nordic Spa', 'Russian Banya', 'Korean Spa', 'Japanese Sauna', 'Infrared Sauna',
-  'Sauna Studio', 'Private Sauna Studio', 'Outdoor Sauna', 'Float Spa',
+  'Sauna Studio', 'Private Sauna Studio', 'Outdoor Sauna',
   'Day Spa', 'Day Spa & Sauna Resort', 'Wellness & Recovery', 'Hotel Spa', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
