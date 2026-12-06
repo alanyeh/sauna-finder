@@ -13,7 +13,7 @@ const artwork = {
   'Korean Spa': <>
     <path d="M5 18h22c-1 7-5 10-11 10S6 25 5 18ZM9 28h14M11 5c-4 4 4 5 0 9M17 4c-4 4 4 5 0 9M23 6c-4 3 3 4 0 7" />
   </>,
-  'Modern Bathhouse': <>
+  'Bathhouse': <>
     <path d="M7 20V12a9 9 0 0 1 18 0v8M12 19v-7a4 4 0 0 1 8 0v7M4 24c3-3 5 3 8 0s5 3 8 0 5 3 8 0M4 29c3-3 5 3 8 0s5 3 8 0 5 3 8 0" />
   </>,
   'Infrared Sauna': <>

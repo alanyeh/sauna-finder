@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-06",
+  "sources": [
+    "https://www.cntraveller.com/article/best-saunas-in-london",
+    "https://www.instagram.com/p/DJ4v6AhgrZE/?img_index=6"
+  ],
+  "deferred": [
+    {
+      "name": "SOAK Bathhouse",
+      "reason": "Official site says the canal boat changes location every fortnight; current mooring not confirmed. Do not publish a permanent map pin.",
+      "source": "https://www.soakbathhouse.co.uk/"
+    },
+    {
+      "name": "Guerlain Spa at Raffles London",
+      "reason": "Sauna confirmed, but current non-guest facility access terms not clearly confirmed. Older brochure requires two-hour treatments; verify before publishing.",
+      "source": "https://www.raffles.com/london/guerlain-spa/"
+    }
+  ]
+}

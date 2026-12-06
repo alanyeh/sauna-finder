@@ -1,4 +1,5 @@
 import AccessDetails from './AccessDetails';
+import { CITY_CONFIG } from '../lib/cities';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
@@ -16,7 +17,7 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
   useEffect(() => {
     if (!map) return;
     map.panTo(cityCenter);
-    map.setZoom(citySlug === 'all' ? 4 : citySlug === 'park-city' ? 10 : 12);
+    map.setZoom(citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12);
   }, [cityCenter, citySlug, map]);
 
   useEffect(() => {
@@ -36,7 +37,7 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
       }
     } else if (citySlug === 'all') {
       map.panTo(cityCenter);
-      map.setZoom(4);
+      map.setZoom(2);
     }
   }, [selectedSauna, map, citySlug, cityCenter]);
 
@@ -144,48 +145,8 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
   );
 }
 
-const CITY_CENTERS = {
-  nyc: { lat: 40.68, lng: -73.97 },
-  sf: { lat: 37.77, lng: -122.42 },
-  chicago: { lat: 41.88, lng: -87.63 },
-  seattle: { lat: 47.61, lng: -122.33 },
-  la: { lat: 34.052, lng: -118.291 },
-  'san-diego': { lat: 32.83, lng: -117.15 },
-  minneapolis: { lat: 44.963, lng: -93.272 },
-  portland: { lat: 45.523, lng: -122.676 },
-  denver: { lat: 39.7392, lng: -104.9903 },
-  'park-city': { lat: 40.7, lng: -111.68 },
-  austin: { lat: 30.2672, lng: -97.7431 },
-  houston: { lat: 29.7604, lng: -95.3698 },
-  'detroit': { lat: 42.365, lng: -83.04 },
-  'grand-marais': { lat: 47.75125, lng: -90.33004 },
-  'durham': { lat: 36.00401, lng: -78.89959 },
-  'greenville': { lat: 34.85468, lng: -82.40934 },
-  vancouver: { lat: 49.2827, lng: -123.1207 },
-  toronto: { lat: 43.6532, lng: -79.3832 },
-  all: { lat: 39.5, lng: -98.35 },
-};
-
-const CITY_LABELS = {
-  nyc: 'NYC',
-  sf: 'SF',
-  chicago: 'Chicago',
-  seattle: 'Seattle',
-  la: 'LA',
-  'san-diego': 'San Diego',
-  minneapolis: 'Minneapolis',
-  portland: 'Portland',
-  denver: 'Denver',
-  'park-city': 'Park City & Salt Lake City',
-  austin: 'Austin',
-  houston: 'Houston',
-  'detroit': 'Detroit',
-  'grand-marais': 'Grand Marais',
-  'durham': 'Durham',
-  'greenville': 'Greenville',
-  vancouver: 'Vancouver',
-  toronto: 'Toronto',
-};
+const CITY_CENTERS = Object.fromEntries(Object.entries(CITY_CONFIG).map(([slug, city]) => [slug, city.center]));
+const CITY_LABELS = Object.fromEntries(Object.entries(CITY_CONFIG).map(([slug, city]) => [slug, city.fullName]));
 
 function CityMarker({ citySlug, center, count, label, onClick }) {
   return (
@@ -207,7 +168,7 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
 
 export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
   const center = CITY_CENTERS[citySlug] || CITY_CENTERS.nyc;
-  const [defaultZoom] = useState(citySlug === 'all' ? 4 : citySlug === 'park-city' ? 10 : 12);
+  const [defaultZoom] = useState(citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12);
 
   const cityCounts = useMemo(() => {
     if (citySlug !== 'all') return null;
@@ -241,7 +202,7 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
   }
 
   return (
-    <APIProvider apiKey={GOOGLE_MAPS_API_KEY}>
+    <APIProvider apiKey={GOOGLE_MAPS_API_KEY} version="quarterly">
       <Map
         mapId={MAP_ID}
         defaultCenter={center}

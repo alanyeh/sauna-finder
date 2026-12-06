@@ -1,3 +1,4 @@
+import { formatPriceRange } from '../lib/pricing';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
 import { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react';
@@ -146,7 +147,7 @@ export default function CityPage() {
         ...(sauna.lat && sauna.lng && {
           geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng },
         }),
-        ...(sauna.price && { priceRange: sauna.price }),
+        ...(sauna.price && { priceRange: formatPriceRange(sauna.price, sauna.city_slug) }),
         ...(sauna.photos?.length > 0 && { image: sauna.photos[0] }),
         ...(sauna.website_url && { sameAs: sauna.website_url }),
       },

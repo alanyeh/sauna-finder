@@ -1,3 +1,4 @@
+import { formatPrice, formatPriceRange } from '../lib/pricing';
 import KommaNav from '../components/KommaNav';
 import ContactLink from '../components/ContactLink';
 import ShopLink from '../components/ShopLink';
@@ -104,7 +105,7 @@ export default function SaunaPage() {
             {sauna.gender_policy && <p className="text-base mb-3">{sauna.gender_policy}</p>}
             {sauna.pricing_options?.length ? <ul className="divide-y divide-light-border">{sauna.pricing_options.map((option, i) => <li key={i} className="py-3 text-base flex justify-between gap-4">
               <span>{option.duration || 'Admission'}{option.description && <span className="block text-sm text-warm-gray mt-1">{option.description}</span>}</span>
-              <span className="shrink-0">{option.currency || (['toronto', 'vancouver'].includes(citySlug) ? 'CAD' : 'USD')} ${option.price}</span>
+              <span className="shrink-0">{formatPrice(option.price, citySlug, option.currency)}</span>
             </li>)}</ul> : <p className="text-base text-warm-gray">Admission prices are not listed yet.</p>}
             <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included with the venue before visiting.</p>
           </section>

@@ -13,6 +13,8 @@ dotenv.config({ path: '.env.local' });
 // Add new cities here. Each config needs: city_slug, full_name, center coords,
 // search radius (meters), and major neighborhoods (used for search + auto-detect).
 const CITY_CONFIGS = {
+  london: { city_slug: 'london', full_name: 'London, United Kingdom', center: { lat: 51.5074, lng: -0.1278 }, radius: 35000, neighborhoods: ['Hackney', 'Hoxton', 'Peckham', 'Walthamstow', 'Camberwell', 'Chiswick'], zipToNeighborhood: {} },
+  miami: { city_slug: 'miami', full_name: 'Miami and Fort Lauderdale, Florida', center: { lat: 25.94, lng: -80.15 }, radius: 45000, neighborhoods: ['Wynwood', 'Miami Beach', 'North Miami', 'Hollywood', 'Fort Lauderdale'], zipToNeighborhood: {} },
   'detroit': { city_slug: 'detroit', full_name: 'Detroit', center: { lat: 42.365, lng: -83.04 }, radius: 20000, neighborhoods: [], zipToNeighborhood: {} },
   'grand-marais': { city_slug: 'grand-marais', full_name: 'Grand Marais', center: { lat: 47.75125, lng: -90.33004 }, radius: 20000, neighborhoods: [], zipToNeighborhood: {} },
   'durham': { city_slug: 'durham', full_name: 'Durham', center: { lat: 36.00401, lng: -78.89959 }, radius: 20000, neighborhoods: [], zipToNeighborhood: {} },

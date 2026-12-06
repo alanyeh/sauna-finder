@@ -16,6 +16,7 @@ function transform(rows) {
     .map(sauna => ({
       ...sauna,
       types: normalizeCategories(sauna.types),
+      amenities: [...new Set([...(sauna.amenities || []), ...(sauna.types?.includes('Private Sauna Studio') ? ['private'] : [])])],
       ratingCount: sauna.rating_count,
       placeId: sauna.place_id,
     }));

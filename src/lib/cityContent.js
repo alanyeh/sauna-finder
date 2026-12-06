@@ -11,6 +11,26 @@
 // specific venues whose details may go stale.
 
 export const CITY_CONTENT = {
+  london: {
+    intro: [
+      'Explore London sauna experiences, from outdoor and rooftop saunas to traditional banyas and social sauna studios. Find venues across Hackney, Shoreditch, Peckham, Brixton, Canary Wharf, Walthamstow and beyond. Check each venue’s address and booking page before travelling.',
+      'Prices are shown in pounds sterling. Public access can mean a timed booking rather than walk-in admission, and mixed or single-gender sessions may follow different schedules. The listing access notes explain how to visit.'
+    ],
+    faqs: [
+      { q: 'Can I visit a London sauna without a membership?', a: 'The featured London venues offer individually bookable public sessions. Memberships and multi-visit passes may also be available.' },
+      { q: 'Does the London collection include cold plunges?', a: 'Yes. Use the Cold Plunge filter to find listings with confirmed immersion facilities alongside sauna access.' }
+    ]
+  },
+  miami: {
+    intro: [
+      'Find saunas and bathhouses across Miami, Hollywood and Fort Lauderdale. This South Florida collection includes communal bathhouses, Russian and Finnish sauna facilities, and infrared contrast-therapy studios.',
+      'Prices are shown in US dollars. Day passes and individual appointments are listed separately from memberships where confirmed. Check the address before booking: these venues span several cities, and travel times depend on your starting point.'
+    ],
+    faqs: [
+      { q: 'Does this collection include Fort Lauderdale?', a: 'Yes. It covers Miami and Fort Lauderdale, including Hollywood between them. Each listing shows its full address and map location.' },
+      { q: 'Do I need a membership?', a: 'The featured venues offer public day passes or individual service bookings. Membership options are optional; check the access notes and official booking page.' }
+    ]
+  },
   "detroit": {
     "intro": [
         "Explore Detroit’s sauna scene, from a historic North End bathhouse to an outdoor wood-fired sauna club in Islandview. These are separate venues in different neighborhoods; use the map to plan your visit.",

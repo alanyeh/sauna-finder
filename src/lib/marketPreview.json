@@ -1,0 +1,865 @@
+[
+  {
+    "name": "Community Sauna Baths — Hackney Wick",
+    "city_slug": "london",
+    "website_url": "https://www.community-sauna.co.uk/locations/hackneywick",
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Outdoor community sauna in Hackney Wick with shared sauna and cold-plunge sessions. Book a session through the official location page.",
+    "access_policy": "public",
+    "access_notes": "Public sessions require booking; concessions and memberships are also available.",
+    "id": 9000000,
+    "address": "Eastway Baths, 80 Eastway, London E9 5JH, UK",
+    "lat": 51.5471462,
+    "lng": -0.029311999999999998,
+    "place_id": "ChIJwXJhTIYddkgRAQNwF1vtOdY",
+    "rating": 4.8,
+    "rating_count": 770,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.community-sauna.co.uk/locations/hackneywick",
+    "sauna_source_url": "https://www.community-sauna.co.uk/locations/hackneywick",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "Banya No.1 — Hoxton",
+    "city_slug": "london",
+    "website_url": "https://gobanya.co.uk/",
+    "types": [
+      "Russian Banya"
+    ],
+    "amenities": [
+      "steam_room",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Russian banya in Hoxton offering public steam-sauna and cold-plunge sessions, with bucket showers and a shared lounge. Private banya bookings and ritual treatments are available separately.",
+    "access_policy": "public",
+    "access_notes": "Book ahead. Mixed and single-gender sessions run at different times; check the official schedule.",
+    "id": 9000001,
+    "address": "17 Micawber St, London N1 7TB, UK",
+    "lat": 51.53015,
+    "lng": -0.094344,
+    "place_id": "ChIJscLxT6ccdkgR4JQC5l_JcD8",
+    "rating": 4.8,
+    "rating_count": 881,
+    "pricing_options": [
+      {
+        "price": 35,
+        "currency": "GBP",
+        "duration": "90 minutes",
+        "description": "Sauna & Plunge session, from; peak pricing varies"
+      }
+    ],
+    "price": null,
+    "photos": [
+      "https://gobanya.co.uk/wp-content/uploads/2024/09/banya-hoxton-russian-sauna-london-01-scaled.jpg"
+    ],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://gobanya.co.uk/packages/sauna-and-plunge/",
+    "sauna_source_url": "https://gobanya.co.uk/packages/sauna-and-plunge/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "Revitalise Urban Spa",
+    "city_slug": "london",
+    "website_url": "https://www.revitaliseurbanspa.co.uk/",
+    "types": [
+      "Sauna Studio",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "infrared_sauna",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Hackney sauna and contrast-therapy studio with traditional and infrared saunas, copper ice baths, and guided sessions. Private sauna and plunge bookings are also offered.",
+    "access_policy": "public",
+    "access_notes": "Book individual sessions or private hire through the official site.",
+    "id": 9000002,
+    "address": "Revitalise Urban Spa, 2 Maple Path, Lower Clapton, London E5 8FD, UK",
+    "lat": 51.5558993,
+    "lng": -0.0664616,
+    "place_id": "ChIJber5jZoddkgRvCDpXNT_vGI",
+    "rating": 4.8,
+    "rating_count": 194,
+    "pricing_options": [],
+    "price": null,
+    "photos": [
+      "https://static.wixstatic.com/media/b19470_625796251c9f487d9619a50bf492dcad~mv2.png/v1/fill/w_1209,h_1284,al_c/b19470_625796251c9f487d9619a50bf492dcad~mv2.png"
+    ],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.revitaliseurbanspa.co.uk/",
+    "sauna_source_url": "https://www.revitaliseurbanspa.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "Grotto Baths",
+    "city_slug": "miami",
+    "website_url": "https://www.grottobaths.com/",
+    "types": [
+      "Modern Bathhouse",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "infrared_sauna",
+      "steam_room",
+      "cold_plunge",
+      "pool"
+    ],
+    "description": "Wynwood social bathhouse with ceremonial and infrared saunas, cold plunge, mineral pool, thermal bath, steam room and a cafe. Day passes and memberships are available.",
+    "access_policy": "day_pass",
+    "access_notes": "Book a day pass through the official site; membership is optional.",
+    "id": 9000003,
+    "address": "325 NW 28th St, Miami, FL 33127, USA",
+    "lat": 25.803155300000004,
+    "lng": -80.2017833,
+    "place_id": "ChIJwfuvem232YgRwpe_S84BF5E",
+    "rating": 5,
+    "rating_count": 23,
+    "pricing_options": [],
+    "price": null,
+    "photos": [
+      "https://cdn.sanity.io/images/czgh73h1/production/b0f68828f69fd8c995cf086b5aea1f2367ba07d7-4000x2668.jpg?rect=0,284,4000,2100&w=1200&h=630&fm=jpg&q=75&fit=max&auto=format"
+    ],
+    "neighborhood": "South Florida",
+    "listing_status": "active",
+    "access_source_url": "https://www.grottobaths.com/",
+    "sauna_source_url": "https://www.grottobaths.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "Federal Spa & Restaurant",
+    "city_slug": "miami",
+    "website_url": "https://federalspa.com/",
+    "types": [
+      "Russian Banya",
+      "Finnish Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "cold_plunge",
+      "pool",
+      "private"
+    ],
+    "description": "Hollywood bathhouse with a traditional banya, Finnish sauna, steam room, cold plunge, indoor and outdoor hot tubs, and an outdoor pool. Public admission and private morning sessions are available.",
+    "access_policy": "day_pass",
+    "access_notes": "Walk-ins accepted for public spa hours. Spa access is for ages 16 and over.",
+    "id": 9000004,
+    "address": "1203 N Federal Hwy, Hollywood, FL 33020, USA",
+    "lat": 26.0216697,
+    "lng": -80.1429215,
+    "place_id": "ChIJzdu7IyCr2YgRxmghnBasci0",
+    "rating": 4.9,
+    "rating_count": 741,
+    "pricing_options": [
+      {
+        "price": 80,
+        "currency": "USD",
+        "duration": "day pass",
+        "description": "Monday–Thursday"
+      },
+      {
+        "price": 100,
+        "currency": "USD",
+        "duration": "day pass",
+        "description": "Friday–Sunday"
+      }
+    ],
+    "price": null,
+    "photos": [
+      "https://cdn.b12.io/client_media/rJaeBV6V/8ecf056d-8b61-11f1-a07f-0242ac110002-jpg-og_image.jpeg"
+    ],
+    "neighborhood": "South Florida",
+    "listing_status": "active",
+    "access_source_url": "https://federalspa.com/",
+    "sauna_source_url": "https://federalspa.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "CALMA Fort Lauderdale",
+    "city_slug": "miami",
+    "website_url": "https://calma.club/day-visit",
+    "types": [
+      "Wellness & Recovery",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "cold_plunge"
+    ],
+    "description": "Fort Lauderdale wellness and coworking lounge with infrared sauna, cold plunge and red-light facilities. Public day passes include wellness access and use of the coworking lounge.",
+    "access_policy": "day_pass",
+    "access_notes": "A day pass is available without membership. Book a visit through the official site.",
+    "id": 9000005,
+    "address": "710 NW 5th Ave Ste 1091, Fort Lauderdale, FL 33311, USA",
+    "lat": 26.132399,
+    "lng": -80.1484249,
+    "place_id": "ChIJz2PYWBgB2YgRNi98-wrpGgg",
+    "rating": 4.9,
+    "rating_count": 31,
+    "pricing_options": [
+      {
+        "price": 59,
+        "currency": "USD",
+        "duration": "day pass",
+        "description": "Wellness and coworking access"
+      }
+    ],
+    "price": null,
+    "photos": [
+      "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4c0fss20q08kcap89x3f1r6eqs/c1d157d71a15640cab83f8186dad6876_1796311907369.png"
+    ],
+    "neighborhood": "South Florida",
+    "listing_status": "active",
+    "access_source_url": "https://calma.club/day-visit",
+    "sauna_source_url": "https://calma.club/day-visit",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "name": "Pause Studio Fort Lauderdale",
+    "city_slug": "miami",
+    "website_url": "https://pausestudio.com/locations/fort-lauderdale",
+    "types": [
+      "Wellness & Recovery",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna",
+      "cold_plunge"
+    ],
+    "description": "Fort Lauderdale recovery studio offering infrared sauna and sauna–cold-plunge contrast sessions alongside other recovery services. Individual services, packages and memberships are available.",
+    "access_policy": "public",
+    "access_notes": "Reserve a sauna or contrast-therapy service; memberships are optional.",
+    "id": 9000006,
+    "address": "2071 E Oakland Park Blvd, Fort Lauderdale, FL 33306, USA",
+    "lat": 26.167451699999997,
+    "lng": -80.11829569999999,
+    "place_id": "ChIJqURdgf4B2YgRu40CFG0GBk8",
+    "rating": 4.9,
+    "rating_count": 182,
+    "pricing_options": [],
+    "price": null,
+    "photos": [
+      "https://images.ctfassets.net/xlosfajxk15z/60JFk83PKaYmyeefFkg9sz/1c8fc704c5fc9e891b062e4f76c98c56/fort.png"
+    ],
+    "neighborhood": "South Florida",
+    "listing_status": "active",
+    "access_source_url": "https://pausestudio.com/locations/fort-lauderdale",
+    "sauna_source_url": "https://pausestudio.com/locations/fort-lauderdale",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000007,
+    "name": "Arvo Sauna",
+    "city_slug": "london",
+    "website_url": "https://arvosauna.co.uk/",
+    "types": [
+      "Traditional Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Walthamstow sauna with separate social and silent Finnish saunas and three cold plunges. Book individual sessions or optional memberships.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "93 Shernhall St, London E17 9HS, UK",
+    "lat": 51.5842509,
+    "lng": -0.0072126000000000004,
+    "place_id": "ChIJzReWM9EddkgROAD0yeGZi4I",
+    "rating": 5,
+    "rating_count": 203,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://arvosauna.co.uk/",
+    "sauna_source_url": "https://arvosauna.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000008,
+    "name": "Oru Space — East Dulwich",
+    "city_slug": "london",
+    "website_url": "https://oruspace.co/east-dulwich/sauna",
+    "types": [
+      "Sauna Studio",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "infrared_sauna"
+    ],
+    "description": "East Dulwich wellness space with a shared sauna combining traditional and infrared heat. Book a timed sauna session through the official schedule.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "20 – 22 Lordship Ln, London SE22 8HN, UK",
+    "lat": 51.4599285,
+    "lng": -0.0754378,
+    "place_id": "ChIJATtCP6oDdkgR0J5cCxOjUQU",
+    "rating": 4.4,
+    "rating_count": 246,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://oruspace.co/east-dulwich/sauna",
+    "sauna_source_url": "https://oruspace.co/east-dulwich/sauna",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000009,
+    "name": "Lowlu North London Sauna Village",
+    "city_slug": "london",
+    "website_url": "https://lowlu.com/locations/kentish-town",
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Kentish Town sauna village with Finnish saunas and cold plunges. Individual sauna sessions are available to book online.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "44 Caversham Rd, London NW5 2DS, UK",
+    "lat": 51.5487311,
+    "lng": -0.137184,
+    "place_id": "ChIJGwFbocMbdkgRY9eFmtTbpCo",
+    "rating": 4.8,
+    "rating_count": 302,
+    "pricing_options": [
+      {
+        "price": 10,
+        "currency": "GBP",
+        "description": "Off-peak session"
+      },
+      {
+        "price": 15.5,
+        "currency": "GBP",
+        "description": "Peak session"
+      }
+    ],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://lowlu.com/locations/kentish-town",
+    "sauna_source_url": "https://lowlu.com/locations/kentish-town",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000010,
+    "name": "Arc Community — Canary Wharf",
+    "city_slug": "london",
+    "website_url": "https://www.arc-community.com/",
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Canary Wharf contrast-therapy space offering guided sauna classes, free-flow sauna and ice-bath sessions, and evening socials.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "Unit 46, Minus, Level -2, 1 Crossrail Pl, Canary Wharf Estate, London E14 5AR, UK",
+    "lat": 51.506013599999996,
+    "lng": -0.017088600000000002,
+    "place_id": "ChIJK4dhZ18DdkgRlPm-un69cFI",
+    "rating": 4.6,
+    "rating_count": 243,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.arc-community.com/",
+    "sauna_source_url": "https://www.arc-community.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000011,
+    "name": "Sauna Social Club",
+    "city_slug": "london",
+    "website_url": "https://www.saunasocialclub.co.uk/",
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Peckham sauna and listening lounge with Finnish-style saunas and ice baths. Book sauna sessions, including music-led and guided formats.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "Railway Arch, 839 Brayards Rd, London SE15 2AG, UK",
+    "lat": 51.4698103,
+    "lng": -0.0630488,
+    "place_id": "ChIJ8107sC8DdkgRiwQiMhW7xfc",
+    "rating": 4.9,
+    "rating_count": 611,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.saunasocialclub.co.uk/",
+    "sauna_source_url": "https://www.saunasocialclub.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000012,
+    "name": "Rebase Recovery",
+    "city_slug": "london",
+    "website_url": "https://www.rebaserecovery.com/contact",
+    "types": [
+      "Spa & Wellness"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "infrared_sauna",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Marylebone recovery studio offering sauna and cold-plunge sessions alongside other recovery services. Single-use passes are available without membership.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "1a St Vincent St, London W1U 4DA, UK",
+    "lat": 51.518795499999996,
+    "lng": -0.152065,
+    "place_id": "ChIJJed7e5AbdkgR9tscfj7Xb-s",
+    "rating": 4.8,
+    "rating_count": 78,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.rebaserecovery.com/contact",
+    "sauna_source_url": "https://www.rebaserecovery.com/contact",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000013,
+    "name": "Sauna & Plunge",
+    "city_slug": "london",
+    "website_url": "https://saunaandplunge.life/",
+    "types": [
+      "Sauna Studio",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "infrared_sauna",
+      "cold_plunge"
+    ],
+    "description": "Shoreditch contrast-therapy studio with Finnish and infrared saunas, temperature-controlled cold plunges and separately bookable studio classes.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "124 Tabernacle St, London EC2A 4SA, UK",
+    "lat": 51.52555280000001,
+    "lng": -0.0843008,
+    "place_id": "ChIJm3nOc9cddkgRLVxAPWkSFeg",
+    "rating": 4.6,
+    "rating_count": 258,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://saunaandplunge.life/",
+    "sauna_source_url": "https://saunaandplunge.life/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000014,
+    "name": "SweatLounge",
+    "city_slug": "london",
+    "website_url": "https://sweatlounge.co.uk/",
+    "types": [
+      "Sauna Studio",
+      "Infrared Sauna"
+    ],
+    "amenities": [
+      "infrared_sauna"
+    ],
+    "description": "Chiswick infrared sauna studio offering bookable sauna sessions. Choose a session through the official booking page.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "48 Chiswick High Rd., Chiswick, London W4 1SZ, UK",
+    "lat": 51.4933717,
+    "lng": -0.2484167,
+    "place_id": "ChIJZfqOyZIPdkgRSyq0SDdn9NU",
+    "rating": 5,
+    "rating_count": 406,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://sweatlounge.co.uk/",
+    "sauna_source_url": "https://sweatlounge.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000015,
+    "name": "Rooftop Saunas — Hackney",
+    "city_slug": "london",
+    "website_url": "https://rooftopsaunas.com/locations/hackney/",
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Private rooftop sauna cabins at Netil Corner with shared outdoor cold plunges. Book a cabin for one to four people; price depends on group size and session time.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "Netil Corner, 2 Bocking St, London E8 4RU, UK",
+    "lat": 51.537392399999995,
+    "lng": -0.0573377,
+    "place_id": "ChIJR6W5PrwddkgRvUEdGqE2Iik",
+    "rating": 4.8,
+    "rating_count": 272,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://rooftopsaunas.com/locations/hackney/",
+    "sauna_source_url": "https://rooftopsaunas.com/locations/hackney/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000016,
+    "name": "Rooftop Saunas — Brixton",
+    "city_slug": "london",
+    "website_url": "https://rooftopsaunas.com/locations/brixton/",
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Private rooftop sauna cabins at International House with outdoor cold plunges and views across London. Book a cabin for one to four people.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "International House, 6 Canterbury Cres, London SW9 7QD, UK",
+    "lat": 51.4642018,
+    "lng": -0.11310210000000001,
+    "place_id": "ChIJj1WksWsFdkgRQ1O_RHZDKIc",
+    "rating": 4.8,
+    "rating_count": 233,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://rooftopsaunas.com/locations/brixton/",
+    "sauna_source_url": "https://rooftopsaunas.com/locations/brixton/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000017,
+    "name": "Sweheat Sauna",
+    "city_slug": "london",
+    "website_url": "https://www.sweheatsauna.co.uk/",
+    "types": [
+      "Outdoor Sauna"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Outdoor sauna beside Royal Victoria Dock offering sauna and cold-plunge sessions, guided events and private hire.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "1 Dock Rd., London E16 1AH, UK",
+    "lat": 51.505857899999995,
+    "lng": 0.0165768,
+    "place_id": "ChIJw2IpE6Gn2EcRl-XMfVOYudg",
+    "rating": 4.8,
+    "rating_count": 167,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.sweheatsauna.co.uk/",
+    "sauna_source_url": "https://www.sweheatsauna.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000018,
+    "name": "Reset Sauna",
+    "city_slug": "london",
+    "website_url": "https://resetsauna.com/",
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Islington contrast-therapy studio with a communal sauna, cold plunges and a breathwork lounge. Book a guided or self-paced session online.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "240 Upper St, London N1 1RU, UK",
+    "lat": 51.544984,
+    "lng": -0.1035067,
+    "place_id": "ChIJv8biDQQbdkgR5zmgXvkSC6w",
+    "rating": 4.9,
+    "rating_count": 141,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://resetsauna.com/",
+    "sauna_source_url": "https://resetsauna.com/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000019,
+    "name": "Druid Street Saunas",
+    "city_slug": "london",
+    "website_url": "https://www.druidstreetsaunas.co.uk/",
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Bermondsey sauna venue with four saunas and three cold plunges. Check the official schedule for bookable sessions.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "132 Druid St, London SE1 2HH, UK",
+    "lat": 51.4984583,
+    "lng": -0.0729746,
+    "place_id": "ChIJ0QjnWNUDdkgRTjrfAp0kQqw",
+    "rating": 4.9,
+    "rating_count": 116,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.druidstreetsaunas.co.uk/",
+    "sauna_source_url": "https://www.druidstreetsaunas.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000020,
+    "name": "New Docklands Steam Baths",
+    "city_slug": "london",
+    "website_url": "https://newdocklands.uk/",
+    "types": [
+      "Bathhouse",
+      "Russian Banya"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "steam_room",
+      "cold_plunge"
+    ],
+    "description": "Canning Town bathhouse with sauna, steam rooms, a banya suite and indoor cold plunge. Check the schedule for mixed and single-gender sessions; advance booking is recommended.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "30a Stephenson St, London E16 4SA, UK",
+    "lat": 51.5173651,
+    "lng": 0.0048947,
+    "place_id": "ChIJ9VZxwv6n2EcRpcM_eckNC1c",
+    "rating": 4.6,
+    "rating_count": 437,
+    "pricing_options": [
+      {
+        "price": 27,
+        "currency": "GBP",
+        "description": "Standard pre-booked adult session"
+      }
+    ],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://newdocklands.uk/",
+    "sauna_source_url": "https://newdocklands.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000021,
+    "name": "Old Kent Road Sauna",
+    "city_slug": "london",
+    "website_url": "https://www.oldkentroadsauna.com/faqs",
+    "types": [
+      "Sauna Studio"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Sauna and cold-plunge venue on Old Kent Road with public sessions and private hire. Bring swimwear and two towels; bookings and pay-on-the-door visits are available.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "897a Old Kent Rd, London SE15 1NL, UK",
+    "lat": 51.4786827,
+    "lng": -0.0539679,
+    "place_id": "ChIJ4zaxJokDdkgR0972tE0TdVk",
+    "rating": 4.9,
+    "rating_count": 69,
+    "pricing_options": [
+      {
+        "price": 13,
+        "currency": "GBP",
+        "duration": "60 minutes",
+        "description": "Public session"
+      }
+    ],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://www.oldkentroadsauna.com/home",
+    "sauna_source_url": "https://www.oldkentroadsauna.com/faqs",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000022,
+    "name": "WellNest",
+    "city_slug": "london",
+    "website_url": "https://wellnest.london/",
+    "types": [
+      "Spa & Wellness"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "London Bridge wellness space with saunas, ice baths and a hot tub, alongside classes, treatments and a cafe. Spa passes are available separately from memberships.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "7 Crucifix Ln, London SE1 3JW, UK",
+    "lat": 51.5023215,
+    "lng": -0.0816106,
+    "place_id": "ChIJG0Y1BAADdkgR4BQe6EN_TW0",
+    "rating": 4.9,
+    "rating_count": 321,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://wellnest.london/",
+    "sauna_source_url": "https://wellnest.london/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000023,
+    "name": "The Bath House — Banya London",
+    "city_slug": "london",
+    "website_url": "https://banyalondon.co.uk/",
+    "types": [
+      "Russian Banya"
+    ],
+    "amenities": [
+      "steam_room",
+      "cold_plunge",
+      "private"
+    ],
+    "description": "Belgravia bathhouse offering public banya sessions and private hire, with cold-water plunges and separately bookable rituals and treatments. Mixed and single-gender days follow a weekly schedule.",
+    "access_policy": "public",
+    "access_notes": "Book through the official website; check session times and admission conditions before visiting.",
+    "address": "1 Grosvenor Gardens, London SW1W 0BD, UK",
+    "lat": 51.4980767,
+    "lng": -0.146611,
+    "place_id": "ChIJ1TkqM0cFdkgR2PDqe3g8BsY",
+    "rating": 4.8,
+    "rating_count": 472,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://banyalondon.co.uk/",
+    "sauna_source_url": "https://banyalondon.co.uk/",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  },
+  {
+    "id": 9000024,
+    "name": "AndSoul Sanctuary",
+    "city_slug": "london",
+    "website_url": "https://andsoulsanctuary.com/book-now",
+    "types": [
+      "Spa & Wellness"
+    ],
+    "amenities": [
+      "dry_sauna",
+      "cold_plunge"
+    ],
+    "description": "Shoreditch wellness space with sauna, cold plunges, coached classes and community events. Drop-in classes include sauna access; memberships are optional.",
+    "access_policy": "public",
+    "access_notes": "Book a drop-in class or sauna session through the official schedule; membership is optional.",
+    "address": "114-116 Cheshire St, London E2 6EJ, UK",
+    "lat": 51.5238936,
+    "lng": -0.0666577,
+    "place_id": "ChIJDezpDAAddkgREhZd4hePLpI",
+    "rating": 4.5,
+    "rating_count": 269,
+    "pricing_options": [],
+    "price": null,
+    "photos": [],
+    "neighborhood": "London",
+    "listing_status": "active",
+    "access_source_url": "https://andsoulsanctuary.com/book-now",
+    "sauna_source_url": "https://andsoulsanctuary.com/sauna-shoreditch",
+    "access_checked_at": "2026-12-06T00:00:00Z",
+    "sauna_checked_at": "2026-12-06T00:00:00Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "venue": {
+      "name": "AndSoul Sanctuary",
+      "query": "AndSoul Sanctuary 114 116 Cheshire Street London"
+    },
+    "matches": [
+      {
+        "id": "ChIJDezpDAAddkgREhZd4hePLpI",
+        "formattedAddress": "114-116 Cheshire St, London E2 6EJ, UK",
+        "location": {
+          "latitude": 51.5238936,
+          "longitude": -0.0666577
+        },
+        "rating": 4.5,
+        "websiteUri": "https://andsoulsanctuary.com/",
+        "businessStatus": "OPERATIONAL",
+        "userRatingCount": 269,
+        "displayName": {
+          "text": "AndSoul Sanctuary Sauna and Wellness Studio",
+          "languageCode": "en"
+        }
+      }
+    ]
+  }
+]

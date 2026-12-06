@@ -184,9 +184,9 @@ export default function Filters({
               className="ui-field"
             >
               <option value="">All Prices</option>
-              <option value="$">$ - Budget</option>
-              <option value="$$">$$ - Moderate</option>
-              <option value="$$$">$$$ - Upscale</option>
+              <option value="$">Budget</option>
+              <option value="$$">Moderate</option>
+              <option value="$$$">Upscale</option>
             </select>
           </div>
         </div>

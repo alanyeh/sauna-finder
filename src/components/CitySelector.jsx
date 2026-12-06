@@ -1,8 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
-import { CITY_CONFIG } from '../lib/cities';
+import { CITY_CONFIG, COUNTRY_GROUPS } from '../lib/cities';
 
-const cities = [CITY_CONFIG.all, ...Object.values(CITY_CONFIG)
-  .filter(city => city.slug !== 'all').sort((a, b) => a.fullName.localeCompare(b.fullName))];
+const cities = [CITY_CONFIG.all, ...COUNTRY_GROUPS.flatMap(group => group.cities)];
 
 export default function CitySelector({ value, onChange }) {
   const [open, setOpen] = useState(false);
@@ -29,6 +28,16 @@ export default function CitySelector({ value, onChange }) {
   useEffect(() => {
     if (open) document.getElementById(`${listId}-${active}`)?.scrollIntoView({ block: 'nearest' });
   }, [active, open, listId]);
+
+  const renderOption = city => {
+    const index = cities.findIndex(item => item.slug === city.slug);
+    return <li key={city.slug} id={`${listId}-${index}`} role="option"
+      aria-selected={city.slug === value} onMouseDown={event => event.preventDefault()}
+      onClick={() => select(city)} onMouseMove={() => setActive(index)}
+      className={`flex items-center justify-between gap-3 px-3 py-3 text-sm cursor-pointer rounded-sm ${active === index ? 'bg-charcoal text-white' : 'text-charcoal'}`}>
+      <span>{city.fullName}</span><span aria-hidden="true" className="shrink-0">{city.slug === value ? '✓' : ''}</span>
+    </li>;
+  };
 
   return <div ref={root} className="min-w-0" onBlur={event => {
     if (!event.currentTarget.contains(event.relatedTarget)) close();
@@ -57,11 +66,12 @@ export default function CitySelector({ value, onChange }) {
           if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(cities[active]); }
         }}
         className="max-h-[min(360px,50dvh)] overflow-y-auto overscroll-contain p-1 outline-none">
-        {cities.map((city, index) => <li key={city.slug} id={`${listId}-${index}`} role="option"
-          aria-selected={city.slug === value} onMouseDown={event => event.preventDefault()}
-          onClick={() => select(city)} onMouseMove={() => setActive(index)}
-          className={`flex items-center justify-between gap-3 px-3 py-3 text-sm cursor-pointer rounded-sm ${active === index ? 'bg-charcoal text-white' : 'text-charcoal'}`}>
-          <span>{city.fullName}</span><span aria-hidden="true" className="shrink-0">{city.slug === value ? '✓' : ''}</span>
+        {renderOption(CITY_CONFIG.all)}
+        {COUNTRY_GROUPS.map(group => <li key={group.code} role="presentation">
+          <ul role="group" aria-labelledby={`${listId}-country-${group.code}`}>
+            <li role="presentation" id={`${listId}-country-${group.code}`} className="px-3 pt-4 pb-2 text-xs font-semibold text-warm-gray uppercase tracking-wider">{group.name}</li>
+            {group.cities.map(renderOption)}
+          </ul>
         </li>)}
       </ul>
     </div>}

@@ -1,3 +1,4 @@
+import { formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { useRef, useState, useMemo, useCallback } from 'react';
 import PhotoCarousel from './PhotoCarousel';
@@ -150,7 +151,7 @@ export default function BottomSheet({
             )}
             {sauna.price && (
               <span className="text-sm font-medium text-charcoal">
-                {sauna.price}
+                {formatPriceRange(sauna.price, sauna.city_slug)}
               </span>
             )}
           </div>

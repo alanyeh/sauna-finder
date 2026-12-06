@@ -138,14 +138,14 @@ export default function HomePage() {
     '@type': 'WebSite',
     name: 'KOMMA Sauna Finder',
     url: 'https://sauna-finder.kommasauna.com',
-    description: 'Find the best saunas and bathhouses across major US and Canadian cities.',
+    description: 'Find the best saunas and bathhouses across cities in the US, Canada and UK.',
   };
 
   return (
     <div className="min-h-screen bg-cream">
       <SEO
         title="Sauna Finder — Discover the Best Saunas & Bathhouses Near You"
-        description="Find the best saunas and bathhouses across major US and Canadian cities. Browse by neighborhood, price, amenities, and type. Discover Korean spas, Russian banyas, Finnish saunas, and more."
+        description="Find the best saunas and bathhouses across cities in the US, Canada and UK. Browse by neighborhood, price, amenities, and type. Discover Korean spas, Russian banyas, Finnish saunas, and more."
         path="/"
         jsonLd={websiteJsonLd}
       />

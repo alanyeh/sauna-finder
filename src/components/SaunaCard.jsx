@@ -1,3 +1,4 @@
+import { formatPrice, formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { Link, useNavigate } from 'react-router-dom';
 import { saunaPath } from '../lib/saunaRoutes';
@@ -101,7 +102,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
           </div>
         )}
         {sauna.price && <div className="text-sm leading-5 font-medium text-charcoal">
-          {sauna.price}
+          {formatPriceRange(sauna.price, sauna.city_slug)}
         </div>}
       </div>
 
@@ -115,7 +116,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-warm-gray">
             {sauna.pricing_options.map((opt, i) => (
               <span key={i}>
-                {opt.price && `$${opt.price}`}
+                {formatPrice(opt.price, sauna.city_slug, opt.currency)}
                 {opt.duration && ` / ${opt.duration}`}
                 {opt.description && ` (${opt.description})`}
               </span>
