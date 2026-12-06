@@ -22,6 +22,9 @@ export const SAUNA_CATEGORIES = [
   'Day Spa', 'Day Spa & Sauna Resort', 'Wellness & Recovery', 'Hotel Spa', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
+export const CATEGORY_DESCRIPTIONS = {
+  'Outdoor Sauna': 'Sauna experiences in outdoor settings, including floating saunas, beachside cabins and sauna gardens. An outdoor lounge alone does not qualify.',
+};
 export const normalizeCategories = types => [...new Set((types || []).map(normalizeCategory))];
 // Both discovery entry points use the same normalized, populated categories.
 export function availableCategories(saunas) {

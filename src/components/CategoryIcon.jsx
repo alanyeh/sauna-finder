@@ -1,4 +1,8 @@
 const artwork = {
+  'Outdoor Sauna': <>
+    <path d="m3 17 9-7 9 7M5 16v12h14V16M10 28v-8h5v8M24 7l-4 7h3l-4 7h10l-4-7h3l-4-7ZM24 21v7M2 29h28" />
+    <path d="M9 3c-2 2 2 3 0 5M15 2c-2 2 2 3 0 5" />
+  </>,
   'Russian Banya': <>
     <path d="M16 12v17M9 14l6 10M23 14l-6 10M9 21l6 4M23 21l-6 4" />
     <path d="M16 3c-5 3-5 6 0 9 5-3 5-6 0-9Z" />

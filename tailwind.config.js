@@ -44,8 +44,8 @@ export default {
         'error': '#00AEEF',
       },
       fontFamily: {
-        serif: ['Libre Baskerville', 'serif'],
-        sans: ['IBM Plex Mono', 'monospace'],
+        serif: ['Newsreader', 'Georgia', 'serif'],
+        sans: ['Inter', 'Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
       },
       borderRadius: {
         'none': '0px',

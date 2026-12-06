@@ -10,7 +10,7 @@ import { useGeolocation } from '../hooks/useGeolocation';
 import HomeSaunaCard from '../components/HomeSaunaCard';
 import CarouselArrowButton from '../components/CarouselArrowButton';
 import SEO from '../components/SEO';
-import { availableCategories } from '../lib/saunaQuality';
+import { availableCategories, CATEGORY_DESCRIPTIONS } from '../lib/saunaQuality';
 import { orderHomeCities } from '../lib/homeCityOrder';
 
 function CategoryGrid({ lat, lng, saunas }) {
@@ -40,6 +40,7 @@ function CategoryGrid({ lat, lng, saunas }) {
         {categories.map(type => (
           <button
             key={type}
+            title={CATEGORY_DESCRIPTIONS[type]}
             onClick={() => navigate(`/city/${targetCity}`, { state: { selectedType: type } })}
             className="category-tile group"
           >
