@@ -9,7 +9,7 @@ export default {
       colors: {
         /* KOMMA Neutrals */
         cream: '#FFFFFF',
-        charcoal: '#1A1A18',
+        charcoal: '#303030',
         'charcoal-800': '#2E2E2B',
         'charcoal-700': '#4A4A47',
         'warm-gray': '#6B6B67',

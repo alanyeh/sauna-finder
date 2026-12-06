@@ -1,4 +1,4 @@
-.km-footer{background:#fff;padding:34px 3% 25px;border-top:1px solid #4c372b25;color:#0d0900;display:flex;align-items:center;justify-content:space-between;gap:28px;font:400 13px/1.5 Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;margin-top:32px}
+.km-footer{background:#fff;padding:34px 3% 25px;border-top:1px solid #4c372b25;color:#303030;display:flex;align-items:center;justify-content:space-between;gap:28px;font:400 13px/1.5 Inter,'Helvetica Neue',Helvetica,Arial,sans-serif;margin-top:32px}
 .km-footer-copyright{margin:0;flex-shrink:0}
 .km-footer-bottom{display:flex;align-items:center;justify-content:flex-end;gap:22px;font-size:13px;flex-wrap:wrap;margin-left:auto}
 .km-footer-bottom nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end}
