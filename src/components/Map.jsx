@@ -73,7 +73,6 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
                 <PhotoCarousel
                   photos={sauna.photos || (sauna.photo_url ? [sauna.photo_url] : [])}
                   alt={sauna.name}
-                  hideCounter
                 />
                 <button
                   onClick={() => onClick(null)}
@@ -84,7 +83,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
                 </button>
               </div>
             )}
-            <div className="px-0 py-4 font-sans">
+            <div className="px-0 py-3 font-sans">
               <h3 className="text-base font-medium mb-1.5 text-charcoal">
                 {sauna.name}
               </h3>

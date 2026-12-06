@@ -26,7 +26,7 @@ export default function SaunaList({ saunas, selectedSauna, user, toggleFavorite,
 
   return (
     <div className="flex flex-col flex-1 bg-cream overflow-hidden">
-      <div className="flex-1 overflow-y-auto custom-scrollbar" ref={scrollContainerRef} onScroll={handleScroll}>
+      <div className="flex-1 overflow-y-auto scrollbar-hide" ref={scrollContainerRef} onScroll={handleScroll}>
         {saunas.length === 0 ? (
           <div className="px-7 py-10 text-center text-warm-gray">
             No saunas match your filters. Try adjusting your search.

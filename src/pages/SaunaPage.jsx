@@ -17,7 +17,7 @@ function Gallery({ photos, name }) {
   const [index, setIndex] = useState(0);
   if (!photos.length) return null;
   return <section aria-label={`Photos of ${name}`} className="mb-8 md:mb-10">
-    <img src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full aspect-[3/2] sm:aspect-video max-h-[560px] object-cover rounded-sm bg-light-border" fetchPriority="high" />
+    <img src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full aspect-[3/2] sm:aspect-video max-h-[560px] object-cover rounded-none bg-light-border" fetchPriority="high" />
     {photos.length > 1 && <div className="flex gap-3 overflow-x-auto pt-4 pb-1">
       {photos.map((photo, i) => <button key={`${photo}-${i}`} onClick={() => setIndex(i)} aria-label={`Show photo ${i + 1}`} aria-pressed={index === i}
         className={`shrink-0 border-2 p-1 ${index === i ? 'border-charcoal' : 'border-transparent'}`}>

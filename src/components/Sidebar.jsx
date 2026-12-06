@@ -61,7 +61,7 @@ export default function Sidebar({
     <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
       <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2 min-w-0">
+        <div className="contents">
           <CitySelector value={citySlug} onChange={setCitySlug} />
           <span className="text-sm text-warm-gray truncate">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
         </div>

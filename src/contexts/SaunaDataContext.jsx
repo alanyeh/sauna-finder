@@ -3,6 +3,7 @@ import { supabase } from '../supabase';
 import { useAuth } from './AuthContext';
 import { isAdmin } from '../lib/admin';
 import { normalizeCategories } from '../lib/saunaQuality';
+import { applyVenueAccess } from '../lib/venueAccess';
 
 import { isDiscoverableSauna } from '../lib/publicSaunas';
 
@@ -10,6 +11,7 @@ const SaunaDataContext = createContext(null);
 
 function transform(rows) {
   return (rows || [])
+    .map(applyVenueAccess)
     .filter(isDiscoverableSauna)
     .map(sauna => ({
       ...sauna,

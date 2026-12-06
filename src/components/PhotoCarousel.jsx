@@ -1,7 +1,7 @@
 import { useState, useRef } from 'react';
 import CarouselArrowButton from './CarouselArrowButton';
 
-export default function PhotoCarousel({ photos, alt = 'Sauna', hideCounter = false }) {
+export default function PhotoCarousel({ photos, alt = 'Sauna' }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const touchStartX = useRef(null);
   const mouseStartX = useRef(null);
@@ -61,7 +61,7 @@ export default function PhotoCarousel({ photos, alt = 'Sauna', hideCounter = fal
 
   return (
     <div
-      className="relative w-full h-40 bg-gray-200 rounded-sm overflow-hidden flex items-center justify-center"
+      className="relative w-full h-40 bg-gray-200 rounded-none overflow-hidden flex items-center justify-center"
       onMouseDown={handleMouseDown}
       onMouseUp={handleMouseUp}
       onTouchStart={handleTouchStart}
@@ -88,13 +88,6 @@ export default function PhotoCarousel({ photos, alt = 'Sauna', hideCounter = fal
         <>
           <CarouselArrowButton direction="left" onClick={goToPrevious} className="absolute left-1 sm:left-2 top-1/2 -translate-y-1/2" aria-label="Previous photo" />
           <CarouselArrowButton direction="right" onClick={goToNext} className="absolute right-1 sm:right-2 top-1/2 -translate-y-1/2" aria-label="Next photo" />
-
-          {/* Photo Counter */}
-          {!hideCounter && (
-            <div className="absolute bottom-2 right-2 bg-black/50 text-white text-xs px-2 py-1 rounded">
-              {currentIndex + 1}/{photos.length}
-            </div>
-          )}
 
           {/* Dot Indicators */}
           <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1">
