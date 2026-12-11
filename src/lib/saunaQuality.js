@@ -1,13 +1,13 @@
 import { CITY_CONFIG, canonicalCitySlug } from './cities.js';
 
 export const CATEGORY_ALIASES = {
-  'Sauna': 'Sauna Studios',
-  'Traditional Sauna': 'Sauna Studios', 'Sauna Studio': 'Sauna Studios',
+  'Sauna': 'Modern Sauna', 'Sauna Studios': 'Modern Sauna',
+  'Sauna Studio': 'Modern Sauna',
   'Russian Banya': 'Bathhouse',
   'Modern Bathhouse': 'Bathhouse', 'Traditional Bathhouse': 'Bathhouse',
-  'Finnish Sauna': 'Sauna Studios', 'Nordic Spa': 'Sauna Studios',
-  'Boutique Sauna': 'Sauna Studios',
-  'Private Sauna Studio': 'Sauna Studios',
+  'Finnish Sauna': 'Traditional Sauna', 'Nordic Spa': 'Traditional Sauna',
+  'Boutique Sauna': 'Modern Sauna',
+  'Private Sauna Studio': 'Modern Sauna',
   'Day Spa': 'Spa & Wellness', 'Day Spa & Sauna Resort': 'Spa & Wellness',
   'Wellness & Recovery': 'Spa & Wellness',
   'Float Spa': 'Spa & Wellness',
@@ -24,13 +24,14 @@ export const CATEGORY_ALIASES = {
   'Modern Wellness Club': 'Spa & Wellness', 'Resort': 'Hotel Spa',
 };
 export const SAUNA_CATEGORIES = [
-  'Bathhouse', 'Sauna Studios', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna',
+  'Bathhouse', 'Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
 export const CATEGORY_DESCRIPTIONS = {
   'Bathhouse': 'Communal bathing and spa circuits, including Russian banyas. Sauna and steam are part of the broader bathing experience.',
   'Korean Spa': 'Korean-style spas and jjimjilbangs with communal bathing and heated rooms. Facilities and access rules vary by venue.',
-  'Sauna Studios': 'Venues centered on traditional heated-room sauna sessions, often with cold plunges or showers.',
+  'Modern Sauna': 'Contemporary sauna studios offering private, guided or social sauna sessions.',
+  'Traditional Sauna': 'Venues classified as traditional, Finnish or Nordic sauna experiences.',
   'Infrared Sauna': 'Venues offering infrared sauna sessions, where infrared panels warm the body directly.',
   'Outdoor Sauna': 'Sauna experiences in outdoor settings, including floating saunas, beachside cabins and sauna gardens. An outdoor lounge alone does not qualify.',
 };
@@ -39,8 +40,8 @@ export const normalizeCategories = types => [...new Set((types || []).map(normal
 export function venueCategories(types) {
   const categories = normalizeCategories(types);
   const infraredStudio = categories.includes('Infrared Sauna')
-    && !(types || []).some(type => ['Sauna', 'Sauna Studios', 'Traditional Sauna', 'Finnish Sauna', 'Nordic Spa'].includes(type));
-  return categories.includes('Bathhouse') || categories.includes('Korean Spa') || infraredStudio ? categories.filter(type => type !== 'Sauna Studios') : categories;
+    && !(types || []).some(type => ['Sauna', 'Modern Sauna', 'Traditional Sauna', 'Finnish Sauna', 'Nordic Spa'].includes(type));
+  return categories.includes('Bathhouse') || categories.includes('Korean Spa') || infraredStudio ? categories.filter(type => !['Modern Sauna', 'Traditional Sauna'].includes(type)) : categories;
 }
 export function bathingStyles(types = []) {
   const styles = [];
