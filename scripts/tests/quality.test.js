@@ -79,16 +79,16 @@ test('studio and spa synonyms share one filter each',()=>{
  assert.deepEqual(availableCategories([{types}]),['Sauna','Spa & Wellness']);
 });
 
- test('eight browsing groups preserve Japanese sauna and normalize saved filters', () => {
+ test('browsing groups preserve Korean and Japanese spas and normalize saved filters', () => {
   const legacy = ['Traditional Sauna', 'Sauna Studio', 'Infrared Sauna', 'Russian Banya', 'Korean Spa', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
-  const expected = ['Bathhouse', 'Sauna', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
+  const expected = ['Bathhouse', 'Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
   assert.deepEqual(availableCategories([{ types: legacy }]), expected);
   assert.deepEqual(normalizeCategories(['Japanese Neighborhood Sauna', 'Japanese Sauna']), ['Japanese Sauna']);
   assert.deepEqual(normalizeCategories(normalizeCategories(legacy)), normalizeCategories(legacy));
 });
 
  test('bathhouses do not duplicate the general sauna group and retain bathing traditions', () => {
-  assert.deepEqual(venueCategories(['Korean Spa', 'Traditional Sauna']), ['Bathhouse']);
+  assert.deepEqual(venueCategories(['Korean Spa', 'Traditional Sauna']), ['Korean Spa']);
   assert.deepEqual(bathingStyles(['Korean Spa', 'Traditional Sauna']), ['Korean spa / jjimjilbang']);
   assert.deepEqual(bathingStyles(['Russian Banya']), ['Russian banya']);
   assert.deepEqual(venueCategories(['Infrared Studio', 'Infrared Sauna']), ['Infrared Sauna']);
