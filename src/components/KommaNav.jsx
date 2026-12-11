@@ -1,7 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { finderShopUrl, trackFinderShopClick } from '../lib/finderShop';
 import logo from './komma-logo.json';
-import './komma-drawing';
 import './KommaNav.css';
 export default function KommaNav() {
  const { citySlug, saunaSlug } = useParams();

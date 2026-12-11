@@ -1,3 +1,4 @@
+import SaunaImage from './SaunaImage';
 import { Link } from 'react-router-dom';
 import { venueEvent } from '../lib/finderAnalytics';
 
@@ -16,8 +17,9 @@ export default function HomeSaunaCard({ sauna }) {
     >
       <div className="relative w-full aspect-[8/5] md:aspect-[3/2] rounded-none overflow-hidden bg-light-border mb-3 md:mb-4">
         {primaryPhoto ? (
-          <img
+          <SaunaImage
             src={primaryPhoto}
+            sizes="(max-width: 639px) 64vw, (max-width: 767px) 40vw, 280px"
             alt={sauna.name}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
             loading="lazy"

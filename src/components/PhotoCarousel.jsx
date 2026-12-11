@@ -1,3 +1,4 @@
+import SaunaImage from './SaunaImage';
 import { useState, useRef } from 'react';
 import CarouselArrowButton from './CarouselArrowButton';
 
@@ -74,7 +75,7 @@ export default function PhotoCarousel({ photos, alt = 'Sauna' }) {
         }
       }}
     >
-      <img
+      <SaunaImage
         src={photos[currentIndex]}
         alt={`${alt} ${currentIndex + 1}`}
         className="w-full h-full object-cover"
