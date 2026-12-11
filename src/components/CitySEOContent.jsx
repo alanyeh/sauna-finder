@@ -72,7 +72,7 @@ export default function CitySEOContent({ citySlug }) {
             A sauna hat protects your hair and helps regulate head temperature
             during longer sessions — a staple in Russian and Finnish sauna
             traditions. KOMMA makes a double-layered Japanese cotton sauna
-            hat designed for real bathhouse use. A cotton alternative to wool sauna hats.
+            hat designed for real bathhouse use.
           </p>
           <a
             href={KOMMA_HATS_URL}
