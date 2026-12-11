@@ -1,4 +1,3 @@
-import NearbySaunas from '../components/NearbySaunas';
 import { LOCAL_GUIDES, guidePath } from '../lib/localGuides';
 import CitySelector from '../components/CitySelector';
 import { trackFinderEvent } from '../lib/finderShop';
@@ -165,7 +164,6 @@ export default function HomePage() {
 
       {/* Category grid */}
       <CategoryGrid lat={lat} lng={lng} saunas={saunas} />
-      <NearbySaunas saunas={saunas} location={location} />
       <nav className="site-content-gutter pb-8 flex flex-wrap gap-x-6 gap-y-3" aria-label="Local sauna guides">{LOCAL_GUIDES.map(guide => <Link className="text-sm underline" key={guide.slug} to={guidePath(guide)}>{guide.title}</Link>)}</nav>
 
       {/* City sections */}
