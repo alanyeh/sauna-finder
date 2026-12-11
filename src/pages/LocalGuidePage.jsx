@@ -30,7 +30,7 @@ export default function LocalGuidePage() {
       <nav aria-label="Breadcrumb" className="text-sm mb-6"><Link to="/">Sauna Finder</Link> / <Link to={`/city/${guide.city}`}>{getCityFullName(guide.city)}</Link></nav>
       <h1 className="text-3xl md:text-4xl mb-5">{guide.title}</h1>
       <p className="max-w-3xl body-copy mb-5">{guide.intro}</p>
-      <p className="text-sm text-warm-gray mb-6">By KOMMA Sauna Finder · Guide sources reviewed December 11, 2026. Venue access and price checks are dated separately below.</p>
+      <p className="text-sm text-warm-gray mb-6">By KOMMA Sauna Finder · Guide sources reviewed December 11, 2026. Listed prices include their recorded check dates where available.</p>
       <Link to={`/city/${guide.city}`} className="ui-button ui-button-primary mb-8">Explore the {getCityFullName(guide.city)} map</Link>
       <h2 className="content-heading">Choose the right visit</h2>
       <div className="max-w-3xl space-y-4 mb-8">{guide.advice.map(text => <p className="body-copy" key={text}>{text}</p>)}</div>

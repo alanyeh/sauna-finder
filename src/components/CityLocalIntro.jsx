@@ -12,7 +12,7 @@ export default function CityLocalIntro({ citySlug, saunas }) {
   return <section className="sidebar-gutter py-5 border-b border-light-border" aria-label={`${getCityFullName(citySlug)} sauna planning`}>
     <h2 className="listing-title mb-2">Plan a sauna visit in {getCityFullName(citySlug)}</h2>
     <p className="text-sm leading-6 text-warm-gray">{intros[citySlug]}</p>
-    <p className="text-xs text-warm-gray mt-3">Prices and opening times can change. Look for dated access checks and confirm availability on the official website.</p>
+    <p className="text-xs text-warm-gray mt-3">Prices and opening times can change. Check access requirements and confirm availability on the official website.</p>
     {guides.length > 0 && <nav aria-label="Local sauna comparisons" className="mt-3 space-y-2">{guides.map(guide => <Link className="block text-sm underline" to={guidePath(guide)} key={guide.slug}>{guide.title}: compare prices and access</Link>)}</nav>}
   </section>;
 }
