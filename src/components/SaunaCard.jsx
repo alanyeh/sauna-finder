@@ -1,4 +1,3 @@
-import { formatCheckedDate } from '../lib/localSearch';
 import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
@@ -113,7 +112,6 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       {(sauna.neighborhood || sauna.address) && <p className="text-xs leading-5 text-warm-gray">{[sauna.neighborhood, sauna.address].filter(Boolean).join(' · ')}</p>}
       {(!sauna.access_policy || sauna.access_policy === 'unknown') && <p className="text-xs text-warm-gray">Confirm public access with the venue.</p>}
       <AccessDetails sauna={sauna} />
-      {formatCheckedDate(sauna.access_checked_at) && <p className="text-xs text-warm-gray">Access checked {formatCheckedDate(sauna.access_checked_at)}</p>}
 
       {/* Pricing */}
       {sauna.pricing_options?.length > 0 && (
