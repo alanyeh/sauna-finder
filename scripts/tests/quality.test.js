@@ -81,7 +81,7 @@ test('studio and spa synonyms share one filter each',()=>{
 
  test('browsing groups preserve Korean and Japanese spas and normalize saved filters', () => {
   const legacy = ['Traditional Sauna', 'Sauna Studio', 'Infrared Sauna', 'Russian Banya', 'Korean Spa', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
-  const expected = ['Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
+  const expected = ['Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Gym Sauna'];
   assert.deepEqual(availableCategories([{ types: legacy }]), expected);
   assert.deepEqual(normalizeCategories(['Japanese Neighborhood Sauna', 'Japanese Sauna']), ['Japanese Sauna']);
   assert.deepEqual(normalizeCategories(normalizeCategories(legacy)), normalizeCategories(legacy));
@@ -100,4 +100,10 @@ test('modern bathing clubs and Russian banyas follow the requested browsing spli
   assert.deepEqual(venueCategories(['Infrared Sauna', 'Modern Bathhouse']), ['Infrared Sauna', 'Modern Sauna']);
   assert.deepEqual(venueCategories(['Boutique Sauna', 'Modern Bathhouse']), ['Modern Sauna']);
   assert.deepEqual(venueCategories(['Russian Banya', 'Traditional Banya', 'Russian Bathhouse']), ['Traditional Sauna']);
+});
+
+test('hotel browsing merges into wellness without weakening hotel access checks', () => {
+  assert.deepEqual(availableCategories([{types:['Hotel Spa','Resort','Spa & Wellness']}]), ['Spa & Wellness']);
+  assert.equal(isHotelSauna({name:'Example Retreat', types:['Resort']}), true);
+  assert.equal(isPublicSauna({...venue, name:'Example Retreat', types:['Resort']}), false);
 });

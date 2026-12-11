@@ -21,10 +21,10 @@ export const CATEGORY_ALIASES = {
   'Gym': 'Gym Sauna', 'Luxury Athletic Club': 'Gym Sauna',
   'Luxury Spa': 'Spa & Wellness', 'Italian Spa': 'Spa & Wellness', 'Wellness Spa': 'Spa & Wellness',
   'World Spa': 'Bathhouse',
-  'Modern Wellness Club': 'Spa & Wellness', 'Resort': 'Hotel Spa',
+  'Modern Wellness Club': 'Spa & Wellness', 'Hotel Spa': 'Spa & Wellness', 'Resort': 'Spa & Wellness',
 };
 export const SAUNA_CATEGORIES = [
-  'Bathhouse', 'Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna',
+  'Bathhouse', 'Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
 export const CATEGORY_DESCRIPTIONS = {
@@ -60,7 +60,7 @@ export const ACCESS_LABELS = {
   treatment: 'Sauna included with treatment', guests_only: 'Hotel guests only', members_only: 'Members only',
 };
 export function isHotelSauna(sauna) {
-  return normalizeCategories(sauna.types).includes('Hotel Spa') || /\b(?:hotel|resort)\b/i.test(sauna.name || '');
+  return (sauna.types || []).some(type => ['Hotel Spa', 'Resort'].includes(type)) || /\b(?:hotel|resort)\b/i.test(sauna.name || '');
 }
 export function validSource(url) {
   try { return ['http:', 'https:'].includes(new URL(url).protocol); } catch { return false; }
