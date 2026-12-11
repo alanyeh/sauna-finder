@@ -2,7 +2,9 @@ import { CITY_CONFIG } from './cities.js';
 import { distanceKm } from './saunaQuality.js';
 
 // Keep the initial/permission-denied order stable as city inventories change.
-const cityOrder = Object.keys(CITY_CONFIG);
+const cityOrder = Object.keys(CITY_CONFIG).map(slug =>
+  slug === 'alaska' ? 'nyc' : slug === 'nyc' ? 'alaska' : slug
+);
 
 export function orderHomeCities(cities, location) {
   return [...cities].sort((a, b) => {
