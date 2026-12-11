@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isPublicSauna, publicationIssue, normalizeCategories, availableCategories, distanceKm, isHotelSauna } from '../../src/lib/saunaQuality.js';
+import { isPublicSauna, publicationIssue, normalizeCategories, availableCategories, distanceKm, isHotelSauna, venueCategories, bathingStyles } from '../../src/lib/saunaQuality.js';
 import { discoveryLocationIssue, hasSpecificSaunaName, classifySaunaTypes } from '../lib/discovery-quality.js';
 import { inferAmenityEvidence } from '../lib/amenities.js';
 const venue = { name:'Example',city_slug:'nyc',lat:40.7,lng:-74,types:['Modern Bathhouse'],listing_status:'active' };
@@ -31,13 +31,13 @@ test('publication requires source evidence, supported types and correct geograph
   assert.equal(isPublicSauna({...venue,city_slug:'houston'}),false);
   assert.equal(isPublicSauna({...venue,lat:null}),false);
 });
-test('normalization deduplicates synonyms without equating Finnish sauna and banya',()=>{
-  assert.deepEqual(normalizeCategories(['Infrared Studio','Infrared Sauna','Russian Bathhouse','Finnish Sauna']),['Infrared Sauna','Russian Banya','Traditional Sauna']);
+test('normalization groups sauna styles and bathhouse traditions without duplicate filters',()=>{
+  assert.deepEqual(normalizeCategories(['Infrared Studio','Infrared Sauna','Russian Bathhouse','Finnish Sauna']),['Infrared Sauna','Bathhouse','Sauna']);
 });
 test('wellness and recovery share one category while bathhouses and studios stay distinct',()=>{
   const types = ['Wellness Center', 'Recovery Center', 'Modern Wellness Club', 'Wellness & Recovery', 'Modern Bathhouse', 'Sauna Studio'];
-  assert.deepEqual(normalizeCategories(types), ['Spa & Wellness', 'Bathhouse', 'Sauna Studio']);
-  assert.deepEqual(availableCategories([{types}]), ['Bathhouse', 'Sauna Studio', 'Spa & Wellness']);
+  assert.deepEqual(normalizeCategories(types), ['Spa & Wellness', 'Bathhouse', 'Sauna']);
+  assert.deepEqual(availableCategories([{types}]), ['Bathhouse', 'Sauna', 'Spa & Wellness']);
   assert.equal(publicationIssue({...venue,...checked,types:['Spa & Wellness']}), null);
 });
 test('discovery enforces distance despite Places search bias',()=>{
@@ -51,9 +51,9 @@ test('sound baths, floating boats and red-light therapy are not sauna name short
   for(const name of ['Sound Baths & Somatics','Float Therapy','Infrared Light Therapy','Cold Plunge Club']) assert.equal(hasSpecificSaunaName(name),false);
   assert.equal(hasSpecificSaunaName('Wild Haus Floating Saunas'),true);
 });
-test('float therapy uses wellness category while floating saunas stay traditional',()=>{
+test('float therapy uses wellness category while floating saunas stay in the sauna group',()=>{
   const types=classifySaunaTypes({displayName:{text:'Wild Haus Floating Saunas'},editorialSummary:{text:'Book our wood-fired sauna boats.'}});
-  assert.ok(types.includes('Traditional Sauna'));
+  assert.ok(types.includes('Sauna'));
   assert.ok(!types.includes('Float Spa'));
   assert.ok(classifySaunaTypes({displayName:{text:'Float Spa'},editorialSummary:{text:'Float tank therapy and infrared sauna.'}}).includes('Spa & Wellness'));
 });
@@ -69,12 +69,29 @@ test('legacy float categories merge without duplicating wellness filters',()=>{
 
 test('overlapping bathhouse and Nordic labels collapse without duplicate filters',()=>{
  const types=['Modern Bathhouse','Traditional Bathhouse','World Spa','Bathhouse','Finnish Sauna','Traditional Sauna','Nordic Spa'];
- assert.deepEqual(normalizeCategories(types),['Bathhouse','Traditional Sauna']);
- assert.deepEqual(availableCategories([{types}]),['Bathhouse','Traditional Sauna']);
+ assert.deepEqual(normalizeCategories(types),['Bathhouse','Sauna']);
+ assert.deepEqual(availableCategories([{types}]),['Bathhouse','Sauna']);
 });
 
 test('studio and spa synonyms share one filter each',()=>{
  const types=['Sauna Studio','Private Sauna Studio','Day Spa','Wellness Center','Recovery Center','Wellness & Recovery','Luxury Spa','Day Spa & Sauna Resort'];
- assert.deepEqual(normalizeCategories(types),['Sauna Studio','Spa & Wellness']);
- assert.deepEqual(availableCategories([{types}]),['Sauna Studio','Spa & Wellness']);
+ assert.deepEqual(normalizeCategories(types),['Sauna','Spa & Wellness']);
+ assert.deepEqual(availableCategories([{types}]),['Sauna','Spa & Wellness']);
+});
+
+ test('eight browsing groups preserve Japanese sauna and normalize saved filters', () => {
+  const legacy = ['Traditional Sauna', 'Sauna Studio', 'Infrared Sauna', 'Russian Banya', 'Korean Spa', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
+  const expected = ['Bathhouse', 'Sauna', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Hotel Spa', 'Gym Sauna'];
+  assert.deepEqual(availableCategories([{ types: legacy }]), expected);
+  assert.deepEqual(normalizeCategories(['Japanese Neighborhood Sauna', 'Japanese Sauna']), ['Japanese Sauna']);
+  assert.deepEqual(normalizeCategories(normalizeCategories(legacy)), normalizeCategories(legacy));
+});
+
+ test('bathhouses do not duplicate the general sauna group and retain bathing traditions', () => {
+  assert.deepEqual(venueCategories(['Korean Spa', 'Traditional Sauna']), ['Bathhouse']);
+  assert.deepEqual(bathingStyles(['Korean Spa', 'Traditional Sauna']), ['Korean spa / jjimjilbang']);
+  assert.deepEqual(bathingStyles(['Russian Banya']), ['Russian banya']);
+  assert.deepEqual(venueCategories(['Infrared Studio', 'Infrared Sauna']), ['Infrared Sauna']);
+  assert.deepEqual(venueCategories(['Private Sauna Studio', 'Infrared Sauna']), ['Infrared Sauna']);
+  assert.deepEqual(venueCategories(['Traditional Sauna', 'Infrared Sauna']), ['Sauna', 'Infrared Sauna']);
 });

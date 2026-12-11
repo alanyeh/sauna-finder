@@ -2,6 +2,7 @@ import { ALASKA_CITY_SLUGS } from './lib/cities';
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { lazy, Suspense } from 'react';
 
+const LocalGuidePage = lazy(() => import('./pages/LocalGuidePage'));
 const HomePage = lazy(() => import('./pages/HomePage'));
 const ReviewPage = lazy(() => import('./pages/ReviewPage'));
 const CityPage = lazy(() => import('./pages/CityPage'));
@@ -24,6 +25,7 @@ function App() {
       <Routes>
         <Route path="/admin/review" element={<ReviewPage />} />
         <Route path="/" element={<HomePage />} />
+        <Route path="/guides/:guideSlug" element={<LocalGuidePage />} />
         <Route path="/city/slc" element={<SaltLakeCityRedirect />} />
         {ALASKA_CITY_SLUGS.map(slug => <Route key={slug} path={`/city/${slug}/*`} element={<AlaskaRedirect />} />)}
         <Route path="/city/:citySlug" element={<CityPage />} />

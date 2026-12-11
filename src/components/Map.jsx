@@ -1,5 +1,6 @@
 import { ACCESS_LABELS } from '../lib/saunaQuality';
 import { saunaPath } from '../lib/saunaRoutes';
+import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
 import { useState, useEffect, useCallback, useMemo } from 'react';
@@ -199,7 +200,10 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
               key={sauna.id}
               sauna={sauna}
               isSelected={selectedSauna?.id === sauna.id}
-              onClick={onSaunaSelect}
+              onClick={sauna => {
+                if (sauna) venueEvent('finder_venue_select', sauna, 'map_pin');
+                onSaunaSelect(sauna);
+              }}
               disableInfoWindow={disableInfoWindow}
             />
           ))

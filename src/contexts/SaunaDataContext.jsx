@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useEffect, useMemo, useCallback, u
 import { supabase } from '../supabase';
 import { useAuth } from './AuthContext';
 import { isAdmin } from '../lib/admin';
-import { normalizeCategories } from '../lib/saunaQuality';
+import { venueCategories, bathingStyles } from '../lib/saunaQuality';
 import { applyVenueAccess } from '../lib/venueAccess';
 
 import { isDiscoverableSauna } from '../lib/publicSaunas';
@@ -17,7 +17,8 @@ function transform(rows) {
     .filter(isDiscoverableSauna)
     .map(sauna => ({
       ...sauna,
-      types: normalizeCategories(sauna.types),
+      types: venueCategories(sauna.types),
+      bathingStyles: bathingStyles(sauna.types),
       amenities: [...new Set([...(sauna.amenities || []), ...(sauna.types?.includes('Private Sauna Studio') ? ['private'] : [])])],
       ratingCount: sauna.rating_count,
       placeId: sauna.place_id,

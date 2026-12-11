@@ -1,3 +1,4 @@
+import CityLocalIntro from '../components/CityLocalIntro';
 import { formatPriceRange } from '../lib/pricing';
 import { amenityDescriptions } from '../lib/amenities';
 import ContactLink from '../components/ContactLink';
@@ -49,6 +50,27 @@ export default function CityPage() {
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [editingSauna, setEditingSauna] = useState(null);
   const [showAddSaunaModal, setShowAddSaunaModal] = useState(false);
+
+  const measuredView = useRef(null);
+  useEffect(() => {
+    const media = window.matchMedia('(min-width: 768px)');
+    const record = () => {
+      const view = media.matches ? 'split' : mobileView;
+      const key = `${citySlug}:${view}`;
+      if (measuredView.current === key) return;
+      measuredView.current = key;
+      trackFinderEvent('finder_view', { city: citySlug, view_mode: view });
+    };
+    record();
+    media.addEventListener('change', record);
+    return () => media.removeEventListener('change', record);
+  }, [citySlug, mobileView]);
+  const changeMobileView = view => {
+    if (view === mobileView) return;
+    trackFinderEvent('finder_view_switch', { city: citySlug, from_view: mobileView, to_view: view });
+    if (view === 'map') trackFinderEvent('finder_map_open', { city: citySlug, placement: 'city_toggle' });
+    setMobileView(view);
+  };
 
   // Capture initial type filter on mount only (using ref to survive location.state clearing)
   const initialTypesRef = useRef(location.state?.selectedType ? [location.state.selectedType] : []);
@@ -143,12 +165,13 @@ export default function CityPage() {
   };
 
   const handleCityChange = (newSlug) => {
+    trackFinderEvent('finder_city_select', { city: newSlug, placement: 'city_page' });
     navigate(`/city/${newSlug}`);
   };
 
   const cityFullName = getCityFullName(citySlug);
-  const cityTitle = `Best Saunas in ${cityFullName}`;
-  const cityDescription = `Discover ${displayedSaunas.length} top-rated saunas and bathhouses in ${cityFullName}. Compare amenities, ratings, prices, and find your perfect sauna experience.`;
+  const cityTitle = `Saunas in ${cityFullName} — Prices & Maps`;
+  const cityDescription = `Find saunas and bathhouses in ${cityFullName}. Compare neighborhoods, listed prices, cold plunges and access requirements, with maps and official booking links.`;
 
   const cityJsonLd = useMemo(() => {
     const itemListItems = displayedSaunas.map((sauna, index) => ({
@@ -228,6 +251,7 @@ export default function CityPage() {
         <div className="flex flex-col md:flex-row flex-1 min-h-0">
           <div className="flex flex-col flex-1 h-full md:flex-none md:w-[420px] md:h-auto">
             <Sidebar
+              intro={<CityLocalIntro citySlug={citySlug} saunas={saunas} />}
               showFilters={showFilters}
               setShowFilters={setShowFilters}
               neighborhoods={neighborhoods}
@@ -249,7 +273,7 @@ export default function CityPage() {
               showFavoritesOnly={showFavoritesOnly}
               setShowFavoritesOnly={setShowFavoritesOnly}
               mobileView={mobileView}
-              setMobileView={setMobileView}
+              setMobileView={changeMobileView}
               sortBy={sortBy}
               setSortBy={setSortBy}
               citySlug={citySlug}

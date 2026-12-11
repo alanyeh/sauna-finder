@@ -1,3 +1,4 @@
+import { guideRoutes, LOCAL_GUIDES, guideVenues, guidePath } from '../src/lib/localGuides.js';
 // Check the HTML served to crawlers, without executing client JavaScript.
 import fs from 'node:fs/promises';
 import { CITY_CONFIG } from '../src/lib/cities.js';
@@ -13,7 +14,7 @@ async function readPage(path) {
   return { status: 200, text: async () => body };
 }
 const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).filter(isDiscoverableSauna);
-const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows)];
+const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows), ...guideRoutes(rows)];
 const sitemapResponse = await readPage('/sitemap.xml');
 const sitemap = await sitemapResponse.text();
 const listed = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
@@ -57,6 +58,13 @@ await Promise.all(Array.from({ length: 8 }, async () => {
         check(nodes.some(n => n['@type'] === 'BreadcrumbList'), 'missing breadcrumbs');
         check(!business?.aggregateRating, 'third-party ratings in review schema');
         if (row.photos?.length) check(attr(meta('og:image') || '', 'content') === row.photos[0], 'missing venue sharing image');
+      } else if (path.startsWith('/guides/')) {
+        const guide = LOCAL_GUIDES.find(item => guidePath(item) === path);
+        const expected = guideVenues(guide, rows);
+        const list = nodes.find(n => n['@type'] === 'ItemList');
+        check(expected.length >= 3 && list?.numberOfItems === expected.length, 'wrong guide count');
+        for (const venue of expected) check(html.includes(saunaPath(venue)), `missing guide venue: ${venue.name}`);
+        check(nodes.some(n => n['@type'] === 'BreadcrumbList'), 'missing guide breadcrumbs');
       } else if (path.startsWith('/city/')) {
         const city = path.split('/')[2];
         const expected = rows.filter(r => r.city_slug === city);

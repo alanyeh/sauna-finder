@@ -1,3 +1,5 @@
+import { formatCheckedDate } from '../lib/localSearch';
+import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { Link, useNavigate } from 'react-router-dom';
@@ -83,7 +85,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       {/* Type */}
       <p className="text-sm leading-5 text-warm-gray capitalize">
-        {(sauna.types || []).join(', ')}
+        {[...(sauna.types || []), ...(sauna.bathingStyles || [])].join(' · ')}
       </p>
 
       </div>
@@ -108,7 +110,11 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       </div>
 
+      {sauna.neighborhood && <p className="text-sm text-warm-gray">{sauna.neighborhood}</p>}
+      {sauna.address && <p className="text-xs text-warm-gray">{sauna.address}</p>}
+      {(!sauna.access_policy || sauna.access_policy === 'unknown') && <p className="text-xs text-warm-gray">Confirm public access with the venue.</p>}
       <AccessDetails sauna={sauna} />
+      {formatCheckedDate(sauna.access_checked_at) && <p className="text-xs text-warm-gray">Access checked {formatCheckedDate(sauna.access_checked_at)}</p>}
 
       {/* Pricing */}
       {sauna.pricing_options?.length > 0 && (
@@ -161,10 +167,9 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
         </Link>
         {sauna.website_url && (
           <a
-            href={sauna.website_url}
+            {...venueActionProps('website', sauna, 'list_card')} href={sauna.website_url}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
             className="sauna-card-action"
             aria-label={`Visit ${sauna.name}'s website (opens in a new tab)`}
           >
@@ -176,10 +181,9 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
         )}
         {sauna.address && (
           <a
-            href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
+            {...venueActionProps('directions', sauna, 'list_card')} href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
             className="sauna-card-action"
             aria-label={`Directions to ${sauna.name} on Google Maps (opens in a new tab)`}
           >

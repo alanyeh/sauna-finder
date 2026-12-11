@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { venueEvent } from '../lib/finderAnalytics';
 
 export default function HomeSaunaCard({ sauna }) {
   const photos = sauna.photos || [];
@@ -9,6 +10,8 @@ export default function HomeSaunaCard({ sauna }) {
     <Link
       to={`/city/${sauna.city_slug}`}
       state={{ selectedSaunaId: sauna.id }}
+      onClick={() => venueEvent('finder_venue_select', sauna, 'homepage_card')}
+      onAuxClick={event => { if (event.button === 1) venueEvent('finder_venue_select', sauna, 'homepage_card'); }}
       className="flex-shrink-0 w-[64vw] sm:w-[40vw] md:w-[280px] lg:w-[280px] snap-start group hover:no-underline"
     >
       <div className="relative w-full aspect-[8/5] md:aspect-[3/2] rounded-none overflow-hidden bg-light-border mb-3 md:mb-4">

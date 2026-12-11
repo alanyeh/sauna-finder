@@ -1,7 +1,8 @@
+import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import KommaNav from '../components/KommaNav';
 import KommaFooter from '../components/KommaFooter';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
 import { getCityFullName } from '../lib/cities';
@@ -34,6 +35,14 @@ export default function SaunaPage() {
   const [shareStatus, setShareStatus] = useState('');
   const sauna = saunas.find(row => String(row.id) === saunaIdFromSlug(saunaSlug));
   useEffect(() => { window.scrollTo(0, 0); setShareStatus(''); }, [saunaSlug]);
+  const measuredVenue = useRef(null);
+  useEffect(() => {
+    if (loading || !sauna || location.pathname.replace(/\/$/, '') !== saunaPath(sauna)) return;
+    const key = `${location.key}:${sauna.id}`;
+    if (measuredVenue.current === key) return;
+    measuredVenue.current = key;
+    venueEvent('finder_venue_view', sauna, 'detail_page');
+  }, [loading, sauna, location.key, location.pathname]);
   if (loading) return <p className="p-8" role="status">Loading saunas…</p>;
   if (!sauna) return <main className="max-w-3xl mx-auto px-5 py-16">
     <SEO title="Sauna not found" description="This listing is unavailable. Browse available saunas and bathhouses." path={location.pathname} noindex />
@@ -87,6 +96,7 @@ export default function SaunaPage() {
         <div className="space-y-3"><p className="text-sm uppercase tracking-widest text-warm-gray">{sauna.neighborhood || cityName}</p>
           <h1 className="font-serif text-[32px] sm:text-[44px] leading-tight">{sauna.name}</h1>
           <p className="text-base text-warm-gray">{(sauna.types || []).join(' · ')}</p>
+          {sauna.bathingStyles?.length > 0 && <p className="text-sm text-warm-gray">{sauna.bathingStyles.join(' · ')}</p>}
           {hasRating && <p className="text-base"><span className="text-accent-blue">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}
         </div>
         <div className="self-start"><button onClick={share} className="ui-button">Share listing</button><p role="status" className={shareStatus ? 'text-sm mt-2' : 'sr-only'}>{shareStatus}</p></div>
@@ -113,8 +123,8 @@ export default function SaunaPage() {
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
           <section><h2 className="content-heading">Plan your visit</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
-            {website && <a href={website} target="_blank" rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
-            <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
+            {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} target="_blank" rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
+            <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
             <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
           </div>
           <section><h2 className="content-heading">Hours</h2>{hours.length ? <ul className="text-sm text-warm-gray leading-6 space-y-1">{hours.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="body-copy text-warm-gray">Check the official website for hours.</p>}</section>

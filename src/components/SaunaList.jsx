@@ -3,7 +3,7 @@ import SaunaCard from './SaunaCard';
 import WhatToBring from './WhatToBring';
 import { isPilotCity } from '../lib/finderShop';
 
-export default function SaunaList({ saunas, selectedSauna, onSaunaSelect, user, toggleFavorite, isFavorite, onScroll, isAdmin, onEditSauna, citySlug, children }) {
+export default function SaunaList({ saunas, selectedSauna, onSaunaSelect, user, toggleFavorite, isFavorite, onScroll, isAdmin, onEditSauna, citySlug, children, intro }) {
   const scrollContainerRef = useRef(null);
   const scrollSelectionRef = useRef(null);
   const ignoreScrollUntilRef = useRef(0);
@@ -68,6 +68,7 @@ export default function SaunaList({ saunas, selectedSauna, onSaunaSelect, user, 
   return (
     <div className="flex flex-col flex-1 bg-cream overflow-hidden">
       <div className="flex-1 overflow-y-auto scrollbar-hide" ref={scrollContainerRef} onScroll={handleScroll} onWheel={resumeScrollSelection} onTouchStart={resumeScrollSelection} onPointerDown={resumeScrollSelection} onKeyDown={resumeScrollSelection}>
+        {intro}
         {saunas.length === 0 ? (
           <div className="px-7 py-10 text-center text-warm-gray">
             No saunas match your filters. Try adjusting your search.

@@ -1,32 +1,25 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
+// Request location only after the visitor chooses it. Coordinates stay in memory.
 export function useGeolocation() {
-  const [lat, setLat] = useState(null);
-  const [lng, setLng] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [location, setLocation] = useState({ lat: null, lng: null });
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-
-  useEffect(() => {
-    if (!navigator.geolocation) {
-      setError('Geolocation not supported');
+  const mounted = useRef(true);
+  useEffect(() => { mounted.current = true; return () => { mounted.current = false; }; }, []);
+  const requestLocation = useCallback(() => {
+    if (!navigator.geolocation) { setError('Location is unavailable in this browser. Choose a city instead.'); return; }
+    setLoading(true);
+    setError(null);
+    navigator.geolocation.getCurrentPosition(position => {
+      if (!mounted.current) return;
+      setLocation({ lat: position.coords.latitude, lng: position.coords.longitude });
       setLoading(false);
-      return;
-    }
-
-    navigator.geolocation.getCurrentPosition(
-      (position) => {
-        setLat(position.coords.latitude);
-        setLng(position.coords.longitude);
-        setError(null);
-        setLoading(false);
-      },
-      (err) => {
-        setError(err.message);
-        setLoading(false);
-      },
-      { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
-    );
+    }, () => {
+      if (!mounted.current) return;
+      setError('We could not get your location. You can still search by city.');
+      setLoading(false);
+    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
   }, []);
-
-  return { lat, lng, loading, error };
+  return { ...location, loading, error, requestLocation };
 }

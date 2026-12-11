@@ -1,3 +1,4 @@
+import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { useRef, useState, useMemo, useCallback } from 'react';
@@ -174,7 +175,7 @@ export default function BottomSheet({
           <div className="flex gap-2 mt-3">
             {sauna.website_url && (
               <a
-                href={sauna.website_url}
+                {...venueActionProps('website', sauna, 'map_sheet')} href={sauna.website_url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="ui-button flex-1"
@@ -183,7 +184,7 @@ export default function BottomSheet({
               </a>
             )}
             <a
-              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
+              {...venueActionProps('directions', sauna, 'map_sheet')} href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="ui-button ui-button-primary flex-1"

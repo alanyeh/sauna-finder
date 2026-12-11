@@ -1,3 +1,4 @@
+import { guideRoutes } from '../src/lib/localGuides.js';
 // Generates dist/sitemap.xml from CITY_CONFIG so the sitemap can never drift
 // from the routes that actually ship. Invoked by scripts/prerender.js (the
 // postbuild step); can also be run directly: `node scripts/generate-sitemap.js`.
@@ -19,6 +20,7 @@ export function buildSitemapXml(saunas = []) {
   const urls = [
     { loc: '/', priority: '1.0' },
     ...cityRoutes.map((loc) => ({ loc, priority: '0.8' })),
+    ...guideRoutes(saunas).map(loc => ({ loc, priority: '0.7' })),
     ...saunaRoutes(saunas).map(loc => ({ loc, priority: '0.6' })),
   ]
 

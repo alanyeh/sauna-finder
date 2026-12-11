@@ -36,6 +36,7 @@ export default function Sidebar({
   onEditSauna,
   onAddSauna,
   children,
+  intro,
   showFilters,
   setShowFilters,
 }) {
@@ -117,6 +118,7 @@ export default function Sidebar({
         </div>
       ) : (
         <SaunaList
+          intro={intro}
           saunas={filteredSaunas}
           selectedSauna={selectedSauna}
           onSaunaSelect={onSaunaSelect}

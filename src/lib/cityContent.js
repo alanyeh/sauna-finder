@@ -33,7 +33,7 @@ export const CITY_CONTENT = {
   },
   "detroit": {
     "intro": [
-        "Explore Detroit’s sauna scene, from a historic North End bathhouse to an outdoor wood-fired sauna club in Islandview. These are separate venues in different neighborhoods; use the map to plan your visit.",
+        "Explore Detroit’s sauna scene, from The Schvitz in the North End and wood-fired saunas in Islandview to BASK’s communal sauna and cold plunges in Brush Park. The wider metro collection also includes studios in Clarkston and Rochester Hills; compare addresses before planning a visit.",
         "Public access varies by venue. The Schvitz offers walk-in public hours with separate men-only, women-only and mixed sessions. Islandview Sauna Club takes online reservations. Check current schedules, swimwear requirements and what to bring before visiting."
     ],
     "faqs": [

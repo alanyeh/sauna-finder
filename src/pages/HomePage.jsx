@@ -1,3 +1,7 @@
+import NearbySaunas from '../components/NearbySaunas';
+import { LOCAL_GUIDES, guidePath } from '../lib/localGuides';
+import CitySelector from '../components/CitySelector';
+import { trackFinderEvent } from '../lib/finderShop';
 import { useDragScroll } from '../hooks/useDragScroll';
 import CategoryIcon from '../components/CategoryIcon';
 import KommaNav from '../components/KommaNav';
@@ -21,20 +25,27 @@ function CategoryGrid({ lat, lng, saunas }) {
   const targetCity = closestCitySlug || 'all';
   const categories = availableCategories(targetCity === 'all'
     ? saunas : saunas.filter(sauna => (sauna.city_slug || 'nyc') === targetCity));
-  const headingText = closestCityName ? `Saunas in ${closestCityName}` : 'Find your next sauna';
+  const headingText = closestCityName ? `Saunas near you in ${closestCityName}` : 'Find saunas near you';
 
   return (
     <section className="site-content-gutter category-section" aria-labelledby="category-heading">
       <div className="category-heading-row">
         <div className="min-w-0">
-          <h2 id="category-heading" className="section-heading text-[30px] md:text-[36px]">{headingText}</h2>
+          <h1 id="category-heading" className="section-heading text-[30px] md:text-[36px]">{headingText}</h1>
         </div>
-        <Link to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button category-map-button shrink-0 whitespace-nowrap">
+        <Link onClick={() => trackFinderEvent('finder_map_open', { city: targetCity, placement: 'homepage' })} to={`/city/${targetCity}`} state={{ mobileView: 'map' }} className="ui-button category-map-button shrink-0 whitespace-nowrap">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15" />
           </svg>
           View map
         </Link>
+      </div>
+      <div className="relative z-20 flex flex-wrap items-center gap-3 mb-6">
+        <span className="text-sm text-warm-gray">Choose your city</span>
+        <CitySelector value={targetCity} onChange={city => {
+          trackFinderEvent('finder_city_select', { city, placement: 'homepage' });
+          navigate(`/city/${city}`);
+        }} />
       </div>
       <div {...dragScroll} className="category-strip drag-scroll" role="group" aria-label="Sauna categories">
         {categories.map(type => (
@@ -104,7 +115,8 @@ function CityCarousel({ saunas, citySlug }) {
 
 export default function HomePage() {
   const { saunas, loading } = useSaunaData();
-  const { lat, lng } = useGeolocation();
+  const location = useGeolocation();
+  const { lat, lng } = location;
   const citySections = useMemo(() => {
     const grouped = {};
     saunas.forEach(s => {
@@ -144,16 +156,17 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-cream">
       <SEO
-        title="Sauna Finder — Discover the Best Saunas & Bathhouses Near You"
-        description="Find the best saunas and bathhouses across cities in the US, Canada and UK. Browse by neighborhood, price, amenities, and type. Discover Korean spas, Russian banyas, Finnish saunas, and more."
+        title="Find Saunas Near You — Prices, Maps & Day Passes"
+        description="Find saunas near you. Compare neighborhoods, listed prices, day passes, cold plunges and access rules, with maps and official booking links."
         path="/"
         jsonLd={websiteJsonLd}
       />
       <div className="sticky top-0 z-30"><KommaNav /></div>
-      <h1 className="sr-only">KOMMA Sauna Finder</h1>
 
       {/* Category grid */}
       <CategoryGrid lat={lat} lng={lng} saunas={saunas} />
+      <NearbySaunas saunas={saunas} location={location} />
+      <nav className="site-content-gutter pb-8 flex flex-wrap gap-x-6 gap-y-3" aria-label="Local sauna guides">{LOCAL_GUIDES.map(guide => <Link className="text-sm underline" key={guide.slug} to={guidePath(guide)}>{guide.title}</Link>)}</nav>
 
       {/* City sections */}
       {citySections.map(city => (

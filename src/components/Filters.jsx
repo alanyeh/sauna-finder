@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { amenityDescriptions } from '../lib/amenities';
+import { CATEGORY_DESCRIPTIONS } from '../lib/saunaQuality';
 
 const amenities = [
   { value: 'dry_sauna', label: 'Dry Sauna' },
@@ -205,6 +206,7 @@ export default function Filters({
               {saunaTypes.map(type => (
                 <button
                   key={type}
+                  title={CATEGORY_DESCRIPTIONS[type]}
                   aria-pressed={tempTypes.includes(type)}
                   onClick={() => handleToggleTempType(type)}
                   className={`filter-chip ${

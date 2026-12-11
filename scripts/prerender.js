@@ -1,3 +1,4 @@
+import { guideRoutes } from '../src/lib/localGuides.js';
 // Build-time prerendering for sauna-finder.
 //
 // Runs after `vite build`. Starts a minimal in-process static file server
@@ -61,6 +62,7 @@ const WORKER_COUNT = Math.max(1, Math.min(4, Number.parseInt(process.env.PREREND
 const snapshot = JSON.parse(await readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8'))
 const routes = [
   ...saunaRoutes(snapshot),
+  ...guideRoutes(snapshot),
   ...Object.keys(CITY_CONFIG)
     .filter((slug) => slug !== 'all')
     .map((slug) => `/city/${slug}`),
