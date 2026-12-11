@@ -104,7 +104,7 @@ export default function BottomSheet({
       <div className="overflow-y-auto scrollbar-hide" style={{ maxHeight: '60vh' }}>
         {/* Photo carousel */}
         {photos.length > 0 && (
-          <PhotoCarousel photos={photos} alt={sauna.name} />
+          <PhotoCarousel photos={photos} alt={sauna.name} sizes="100vw" loading="eager" />
         )}
 
         <div className="px-3 py-3">

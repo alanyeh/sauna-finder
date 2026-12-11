@@ -83,6 +83,8 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
                 <PhotoCarousel
                   photos={photos}
                   alt={sauna.name}
+                  sizes="(max-width: 383px) calc(100vw - 64px), 320px"
+                  loading="eager"
                 />
                 <button
                   onClick={() => onClick(null)}

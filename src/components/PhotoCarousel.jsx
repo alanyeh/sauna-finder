@@ -2,7 +2,7 @@ import SaunaImage from './SaunaImage';
 import { useState, useRef } from 'react';
 import CarouselArrowButton from './CarouselArrowButton';
 
-export default function PhotoCarousel({ photos, alt = 'Sauna' }) {
+export default function PhotoCarousel({ photos, alt = 'Sauna', sizes = '(max-width: 767px) 100vw, 420px', loading = 'lazy' }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const touchStartX = useRef(null);
   const mouseStartX = useRef(null);
@@ -80,7 +80,8 @@ export default function PhotoCarousel({ photos, alt = 'Sauna' }) {
         alt={`${alt} ${currentIndex + 1}`}
         className="w-full h-full object-cover"
         style={{ maxWidth: '100%', maxHeight: '100%' }}
-        loading="lazy"
+        sizes={sizes}
+        loading={loading}
         decoding="async"
         draggable={false}
       />
