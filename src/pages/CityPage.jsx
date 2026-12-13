@@ -181,6 +181,7 @@ export default function CityPage() {
   };
 
   const handleCityChange = (newSlug) => {
+    setSelectedSauna(null);
     trackFinderEvent('finder_city_select', { city: newSlug, placement: 'city_page' });
     navigate(`/city/${newSlug}`);
   };

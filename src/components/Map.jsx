@@ -3,6 +3,7 @@ import { saunaPath } from '../lib/saunaRoutes';
 import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
+import { cityCamera, selectionForCity } from '../lib/mapCamera';
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
@@ -19,7 +20,7 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
   useEffect(() => {
     if (!map) return;
     map.panTo(cityCenter);
-    map.setZoom(CITY_CONFIG[citySlug]?.zoom ?? (citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12));
+    map.setZoom(cityCamera(citySlug).zoom);
   }, [cityCenter, citySlug, map]);
 
   useEffect(() => {
@@ -149,7 +150,8 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
   );
 }
 
-export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
+export default function SaunaMap({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
+  const selectedSauna = selectionForCity(requestedSelection, citySlug);
   const dialogRef = useRef(null);
   const [expanded, setExpanded] = useState(false);
   const toggleExpand = () => {
@@ -163,7 +165,7 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
     }
   };
   const center = CITY_CENTERS[citySlug] || CITY_CENTERS.nyc;
-  const [defaultZoom] = useState(CITY_CONFIG[citySlug]?.zoom ?? (citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12));
+  const defaultZoom = cityCamera(citySlug).zoom;
 
   const cityCounts = useMemo(() => {
     if (citySlug !== 'all') return null;
