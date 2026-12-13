@@ -14,7 +14,7 @@ function FAQItem({ q, a, defaultOpen }) {
       open={defaultOpen || undefined}
     >
       <summary className="flex items-start justify-between gap-4 py-4 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-        <span className="font-serif text-base text-charcoal leading-6">
+        <span className="font-sans text-base text-charcoal leading-6">
           {q}
         </span>
         <span
