@@ -445,7 +445,6 @@
   .sauna-results-grid .sauna-card-summary { min-height: 0; overflow: hidden; }
   .sauna-results-grid .sauna-card-actions { flex-shrink: 0; }
   .sauna-results-grid .listing-title,
-  .sauna-results-grid .sauna-card-description,
   .sauna-results-grid .sauna-card-pricing {
     display: -webkit-box;
     -webkit-box-orient: vertical;
@@ -477,4 +476,13 @@
   border-width: 3px;
   background: #007bb8;
   box-shadow: 0 0 0 7px rgb(0 172 255 / 25%), 0 2px 8px #0004;
+}
+
+@media (min-width: 768px) {
+  .sauna-results-grid .sauna-card-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+  }
 }

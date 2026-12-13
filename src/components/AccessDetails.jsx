@@ -3,7 +3,7 @@ export default function AccessDetails({ sauna, compact = false }) {
   if (compact) {
     const restrictions = ['members_only', 'guests_only', 'treatment'];
     const privateAccess = /private (?:spa|sauna|bookings|sessions)/i.test(sauna.access_notes || '');
-    if (!restrictions.includes(sauna.access_policy) && !privateAccess) return null;
+    if (!restrictions.includes(sauna.access_policy) && (!privateAccess || sauna.amenities?.includes('private'))) return null;
     return <p className="text-xs leading-5 text-warm-gray">{privateAccess ? 'Private bookings' : ACCESS_LABELS[sauna.access_policy]}</p>;
   }
   if (!sauna.access_policy || sauna.access_policy === 'unknown') return null;
