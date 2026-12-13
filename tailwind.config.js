@@ -44,8 +44,8 @@ export default {
         'error': '#00AEEF',
       },
       textColor: {
-        charcoal: '#0D0900',
-        black: '#0D0900',
+        charcoal: '#333333',
+        black: '#333333',
       },
       fontFamily: {
         serif: ['Newsreader', 'Georgia', 'serif'],
