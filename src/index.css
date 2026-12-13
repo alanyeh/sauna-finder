@@ -440,9 +440,9 @@
 }
 
 @media (min-width: 768px) {
-  .sauna-results-grid [data-sauna-id] { height: 600px; max-height: 600px; }
+  .sauna-results-grid [data-sauna-id] { height: auto; max-height: 600px; }
   .sauna-results-grid .listing-content { min-height: 0; overflow: hidden; }
-  .sauna-results-grid .sauna-card-summary { flex: 1; min-height: 0; overflow: hidden; }
+  .sauna-results-grid .sauna-card-summary { min-height: 0; overflow: hidden; }
   .sauna-results-grid .sauna-card-actions { flex-shrink: 0; }
   .sauna-results-grid .listing-title,
   .sauna-results-grid .sauna-card-description,

@@ -1,5 +1,5 @@
 import { venueActionProps } from '../lib/finderAnalytics';
-import { formatPrice, formatPriceRange } from '../lib/pricing';
+import { formatPrice, formatPriceRange, generalDayPass } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { Link, useNavigate } from 'react-router-dom';
 import { saunaPath } from '../lib/saunaRoutes';
@@ -8,6 +8,8 @@ import PhotoCarousel from './PhotoCarousel';
 
 export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggleFavorite, isAdmin, onEdit }) {
   const navigate = useNavigate();
+  const dayPass = generalDayPass(sauna.pricing_options);
+  const previewPrices = dayPass ? [dayPass] : sauna.pricing_options;
   const path = saunaPath(sauna);
   const openDetails = event => {
     if (event.defaultPrevented || event.target.closest('a, button, input, select, textarea') || window.getSelection()?.toString()) return;
@@ -114,10 +116,10 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       <AccessDetails sauna={sauna} compact />
 
       {/* Pricing */}
-      {sauna.pricing_options?.length > 0 && (
+      {previewPrices?.length > 0 && (
       <div className="sauna-card-pricing text-sm leading-5">
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-warm-gray">
-            {sauna.pricing_options.map((opt, i) => (
+            {previewPrices.map((opt, i) => (
               <span key={i}>
                 {formatPrice(opt.price, sauna.city_slug, opt.currency)}
                 {opt.duration && ` / ${opt.duration}`}
