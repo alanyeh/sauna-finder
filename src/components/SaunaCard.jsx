@@ -1,5 +1,5 @@
 import { venueActionProps } from '../lib/finderAnalytics';
-import { formatPrice, formatPriceRange, generalDayPass } from '../lib/pricing';
+import { formatPrice, formatPriceRange, previewPrice } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { Link, useNavigate } from 'react-router-dom';
 import { saunaPath } from '../lib/saunaRoutes';
@@ -8,8 +8,7 @@ import PhotoCarousel from './PhotoCarousel';
 
 export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggleFavorite, isAdmin, onEdit }) {
   const navigate = useNavigate();
-  const dayPass = generalDayPass(sauna.pricing_options);
-  const previewPrices = dayPass ? [dayPass] : sauna.pricing_options;
+  const priceSummary = previewPrice(sauna.pricing_options);
   const path = saunaPath(sauna);
   const openDetails = event => {
     if (event.defaultPrevented || event.target.closest('a, button, input, select, textarea') || window.getSelection()?.toString()) return;
@@ -116,18 +115,11 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       <AccessDetails sauna={sauna} compact />
 
       {/* Pricing */}
-      {previewPrices?.length > 0 && (
-      <div className="sauna-card-pricing text-sm leading-5">
-          <div className="flex flex-wrap gap-x-4 gap-y-1 text-warm-gray">
-            {previewPrices.map((opt, i) => (
-              <span key={i}>
-                {formatPrice(opt.price, sauna.city_slug, opt.currency)}
-                {opt.duration && ` / ${opt.duration}`}
-                {opt.description && ` (${opt.description})`}
-              </span>
-            ))}
-          </div>
-      </div>
+      {priceSummary && (
+        <p className="sauna-card-pricing text-sm leading-5 text-warm-gray">
+          {priceSummary.from && 'From '}{formatPrice(priceSummary.price, sauna.city_slug, priceSummary.currency)}
+          {priceSummary.duration && ` · ${priceSummary.duration}`}
+        </p>
       )}
 
       {/* Amenities */}

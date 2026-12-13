@@ -24,3 +24,12 @@ export function generalDayPass(options = []) {
       && !/member|package|\b(?:\d+)[ -]?(?:day[ -]?)?(?:pack|passes|visits)\b|child|student|senior|intro|first[ -]time|weekday|weekend|off[ -]peak|holiday|private/i.test(label);
   }) || null;
 }
+
+export function previewPrice(options = []) {
+  const valid = (options || []).filter(option => option && option.price != null
+    && String(option.price).trim() !== '' && Number.isFinite(Number(option.price)) && Number(option.price) >= 0);
+  const general = generalDayPass(valid);
+  const candidates = valid.filter(option => !/membership|monthly|package|child|student|senior|intro|first[ -]time/i.test(`${option.duration || ''} ${option.description || ''}`));
+  const option = general || candidates.reduce((lowest, item) => !lowest || Number(item.price) < Number(lowest.price) ? item : lowest, null);
+  return option ? { ...option, from: candidates.length > 1 } : null;
+}
