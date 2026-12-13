@@ -3,7 +3,7 @@ import { saunaPath } from '../lib/saunaRoutes';
 import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
@@ -45,6 +45,24 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
   }, [selectedSauna, map, citySlug, cityCenter]);
 
   return null;
+}
+
+function MapControls({ expanded, onToggleExpand }) {
+  const map = useMap();
+  const zoom = delta => {
+    if (map) map.setZoom(Math.max(2, Math.min(22, (map.getZoom() ?? 12) + delta)));
+  };
+  return <div className="sauna-map-controls" onClick={event => event.stopPropagation()}>
+    <button type="button" className="sauna-map-expand" aria-label={expanded ? 'Close expanded map' : 'Expand map'} aria-expanded={expanded} onClick={onToggleExpand}>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        {expanded ? <path d="m6 6 12 12M18 6 6 18" /> : <path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" />}
+      </svg>
+    </button>
+    <div className="sauna-map-zoom">
+      <button type="button" aria-label="Zoom in" disabled={!map} onClick={() => zoom(1)}>+</button>
+      <button type="button" aria-label="Zoom out" disabled={!map} onClick={() => zoom(-1)}>−</button>
+    </div>
+  </div>;
 }
 
 function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
@@ -134,6 +152,18 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
 }
 
 export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
+  const dialogRef = useRef(null);
+  const [expanded, setExpanded] = useState(false);
+  const toggleExpand = () => {
+    if (dialogRef.current.open) {
+      dialogRef.current.close();
+      setExpanded(false);
+    }
+    else {
+      dialogRef.current.showModal();
+      setExpanded(true);
+    }
+  };
   const center = CITY_CENTERS[citySlug] || CITY_CENTERS.nyc;
   const [defaultZoom] = useState(CITY_CONFIG[citySlug]?.zoom ?? (citySlug === 'all' ? 2 : ['park-city', 'miami'].includes(citySlug) ? 10 : 12));
 
@@ -169,16 +199,17 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
   }
 
   return (
+    <dialog ref={dialogRef} className="sauna-map-frame" role={expanded ? 'dialog' : 'region'} aria-modal={expanded || undefined} aria-label="Sauna map" onCancel={() => setExpanded(false)} onClose={() => setExpanded(false)}>
     <APIProvider apiKey={GOOGLE_MAPS_API_KEY} version="quarterly">
       <Map
         mapId={MAP_ID}
         defaultCenter={center}
         defaultZoom={defaultZoom}
         disableDefaultUI={false}
-        zoomControl={true}
+        zoomControl={false}
         mapTypeControl={false}
         streetViewControl={false}
-        fullscreenControl={true}
+        fullscreenControl={false}
         gestureHandling="greedy"
         onClick={() => onSaunaSelect(null)}
       >
@@ -211,6 +242,8 @@ export default function SaunaMap({ saunas, selectedSauna, onSaunaSelect, citySlu
           ))
         )}
       </Map>
+      <MapControls expanded={expanded} onToggleExpand={toggleExpand} />
     </APIProvider>
+    </dialog>
   );
 }

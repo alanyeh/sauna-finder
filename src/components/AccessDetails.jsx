@@ -1,5 +1,11 @@
 import { ACCESS_LABELS } from '../lib/saunaQuality';
-export default function AccessDetails({ sauna }) {
+export default function AccessDetails({ sauna, compact = false }) {
+  if (compact) {
+    const restrictions = ['members_only', 'guests_only', 'treatment'];
+    const privateAccess = /private (?:spa|sauna|bookings|sessions)/i.test(sauna.access_notes || '');
+    if (!restrictions.includes(sauna.access_policy) && !privateAccess) return null;
+    return <p className="text-xs leading-5 text-warm-gray">{privateAccess ? 'Private bookings' : ACCESS_LABELS[sauna.access_policy]}</p>;
+  }
   if (!sauna.access_policy || sauna.access_policy === 'unknown') return null;
   if (sauna.access_policy === 'public' && !sauna.access_notes) return null;
   return <div className="my-3 border-l-2 border-accent-blue pl-3">
