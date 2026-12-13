@@ -1,7 +1,7 @@
 import { formatPriceRange } from '../lib/pricing';
 import { amenityDescriptions } from '../lib/amenities';
-import ContactLink from '../components/ContactLink';
-import ShopLink from '../components/ShopLink';
+import BrowseCities from '../components/BrowseCities';
+import KommaFooter from '../components/KommaFooter';
 import { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react';
 import { useParams, useNavigate, useLocation } from 'react-router-dom';
 import Header from '../components/Header';
@@ -30,6 +30,14 @@ export default function CityPage() {
   const { citySlug } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const [isDesktop, setIsDesktop] = useState(false);
+  useEffect(() => {
+    const media = window.matchMedia('(min-width: 768px)');
+    const update = () => setIsDesktop(media.matches);
+    update();
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, []);
   const resultsScrollRef = useRef(null);
   useEffect(() => {
     const panel = resultsScrollRef.current;
@@ -256,7 +264,8 @@ export default function CityPage() {
           </div>
           </div>
         </div>
-        <div ref={resultsScrollRef} className="city-results flex flex-col md:flex-row flex-1 min-h-0">
+        <div ref={resultsScrollRef} className="city-results flex flex-col flex-1 min-h-0">
+          <div className="city-results-browse flex flex-col md:flex-row flex-1 min-h-0">
           <div className="city-results-list flex flex-col flex-1 h-full md:h-auto">
             <Sidebar
               desktopScrollRef={resultsScrollRef}
@@ -296,11 +305,7 @@ export default function CityPage() {
                   pane never forces document scrolling. */}
               <CitySEOContent citySlug={citySlug} saunas={saunas} />
 
-              <footer className="sidebar-gutter py-8 text-center border-t border-light-border bg-cream">
-                <p className="text-sm text-warm-gray mb-3">Sauna Finder by KOMMA</p>
-                <ShopLink />
-                <ContactLink />
-              </footer>
+              {!isDesktop && <div className="city-wide-footer"><BrowseCities /><KommaFooter /></div>}
             </Sidebar>
           </div>
 
@@ -317,6 +322,8 @@ export default function CityPage() {
               </Suspense>
             </ClientOnly>
           </div>
+          </div>
+          {isDesktop && <div className="city-wide-footer"><BrowseCities /><KommaFooter /></div>}
         </div>
       </div>
 

@@ -1,7 +1,6 @@
-import { Link } from 'react-router-dom';
 import CityLocalIntro from './CityLocalIntro';
 import { getCityContent } from '../lib/cityContent';
-import { CITY_CONFIG, getCityFullName } from '../lib/cities';
+import { getCityFullName } from '../lib/cities';
 
 import { KOMMA_HATS_URL, isPilotCity } from '../lib/finderShop';
 
@@ -96,26 +95,7 @@ export default function CitySEOContent({ citySlug, saunas }) {
 
         <CityLocalIntro citySlug={citySlug} saunas={saunas} />
 
-        {/* Related cities — descriptive anchor text builds the internal link
-            graph that signals to crawlers these pages are worth indexing. */}
-        <div className="mt-8 md:mt-10 pt-8 border-t border-light-border">
-          <h2 className="content-heading">
-            Find Saunas in Other Cities
-          </h2>
-          <div className="grid grid-cols-2 gap-x-4 gap-y-3">
-            {Object.values(CITY_CONFIG)
-              .filter((c) => c.slug !== 'all' && c.slug !== citySlug)
-              .map((c) => (
-                <Link
-                  key={c.slug}
-                  to={`/city/${c.slug}`}
-                  className="text-sm leading-6 text-charcoal hover:text-accent-blue transition-colors"
-                >
-                  Saunas in {c.fullName} <span aria-hidden="true">›</span>
-                </Link>
-              ))}
-          </div>
-        </div>
+
       </div>
     </section>
   );

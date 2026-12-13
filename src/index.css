@@ -453,3 +453,11 @@
     overflow: hidden;
   }
 }
+
+.city-wide-footer { background: white; width: 100%; }
+@media (min-width: 768px) {
+  .city-results { display: block; }
+  .city-results-browse { align-items: flex-start; min-height: 100%; }
+  .city-wide-footer { position: relative; }
+  .city-wide-footer .km-footer { margin-top: 0; }
+}

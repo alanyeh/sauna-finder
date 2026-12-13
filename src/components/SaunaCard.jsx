@@ -110,7 +110,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       </div>
 
-      {(sauna.neighborhood || sauna.address) && <p className="text-xs leading-5 text-warm-gray">{[sauna.neighborhood, sauna.address].filter(Boolean).join(' · ')}</p>}
+      {sauna.neighborhood && <p className="text-xs leading-5 text-warm-gray">{sauna.neighborhood}</p>}
       <AccessDetails sauna={sauna} compact />
 
       {/* Pricing */}

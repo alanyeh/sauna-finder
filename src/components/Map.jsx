@@ -6,7 +6,6 @@ import { CITY_CONFIG } from '../lib/cities';
 import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
-import { formatPrice, formatPriceRange } from '../lib/pricing';
 
 const MAP_ID = 'sauna_finder_map';
 
@@ -73,7 +72,6 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
   if (sauna.lat == null || sauna.lng == null) return null;
   const photos = sauna.photos?.length ? sauna.photos : sauna.photo_url ? [sauna.photo_url] : [];
   const reviewCount = sauna.rating_count ?? sauna.ratingCount;
-  const priceOption = sauna.pricing_options?.[0];
 
   return (
     <>
@@ -121,7 +119,7 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
               </div>
               {sauna.types?.length > 0 && <p className="text-sm text-warm-gray mb-2">{sauna.types.join(', ')}</p>}
               {sauna.access_policy && sauna.access_policy !== 'unknown' && sauna.access_policy !== 'public' && <p className="text-xs text-warm-gray mb-2">{ACCESS_LABELS[sauna.access_policy]}</p>}
-              {priceOption ? <p className="text-sm text-charcoal mt-2"><span className="font-medium">{formatPrice(priceOption.price, sauna.city_slug, priceOption.currency)}</span>{priceOption.description && <span className="text-warm-gray"> · {priceOption.description}</span>}</p> : sauna.price ? <p className="text-sm text-charcoal mt-2">{formatPriceRange(sauna.price, sauna.city_slug)}</p> : null}
+              {sauna.address && <p className="font-sans text-xs leading-5 text-warm-gray mt-2">{sauna.address}</p>}
             </div>
           </div>
         </InfoWindow>
