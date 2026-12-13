@@ -51,9 +51,9 @@ export default function Sidebar({
   }, []);
 
   return (
-    <div className="city-sidebar w-full border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
+    <div className="city-sidebar w-full flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
-      <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream flex items-center justify-between gap-3">
+      <div className="sidebar-gutter py-4 bg-cream flex items-center justify-between gap-3">
         <span className="text-left text-base font-normal text-[#333333] whitespace-nowrap">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
         <div className="ml-auto flex gap-1 md:gap-2">
           {ACCOUNT_FEATURES_ENABLED && <button
