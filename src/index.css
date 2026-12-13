@@ -421,7 +421,7 @@
   inset: 20px;
   width: calc(100vw - 40px);
   height: calc(100dvh - 40px);
-  border-radius: 24px;
+  border-radius: 4px;
   margin: auto;
 }
 .sauna-map-frame::backdrop { background: rgb(255 255 255 / 95%); }
@@ -435,7 +435,7 @@
 .sauna-map-zoom button + button { border-top: 1px solid #ddd; }
 .sauna-map-controls button:disabled { color: #aaa; cursor: default; }
 @media (max-width: 767px) {
-  .sauna-map-frame:modal { inset: 8px; width: calc(100vw - 16px); height: calc(100dvh - 16px); border-radius: 16px; }
+  .sauna-map-frame:modal { inset: 8px; width: calc(100vw - 16px); height: calc(100dvh - 16px); border-radius: 4px; }
   .sauna-map-controls { top: 12px; right: 12px; }
 }
 
