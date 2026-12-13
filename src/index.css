@@ -461,3 +461,20 @@
   .city-wide-footer { position: relative; }
   .city-wide-footer .km-footer { margin-top: 0; }
 }
+
+.sauna-map-dot {
+  width: 16px;
+  height: 16px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #00acff;
+  transition: width 150ms ease, height 150ms ease, box-shadow 150ms ease;
+}
+.sauna-map-dot:hover { box-shadow: 0 0 0 4px rgb(0 172 255 / 20%); }
+.sauna-map-dot.is-highlighted {
+  width: 28px;
+  height: 28px;
+  border-width: 3px;
+  background: #007bb8;
+  box-shadow: 0 0 0 7px rgb(0 172 255 / 25%), 0 2px 8px #0004;
+}

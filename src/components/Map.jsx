@@ -65,7 +65,7 @@ function MapControls({ expanded, onToggleExpand }) {
   </div>;
 }
 
-function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
+function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow, showPreview }) {
   const handleClick = useCallback(() => {
     onClick(sauna);
   }, [onClick, sauna]);
@@ -78,15 +78,14 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow }) {
     <>
       <AdvancedMarker
         title={sauna.name}
+        zIndex={isSelected ? 1000 : 1}
         position={{ lat: sauna.lat, lng: sauna.lng }}
         onClick={handleClick}
       >
-        <div className={`w-4 h-4 rounded-full border-2 border-white transition-all ${
-          isSelected ? 'bg-accent-blue scale-150' : 'bg-accent-blue hover:scale-110'
-        }`} />
+        <div className={`sauna-map-dot ${isSelected ? 'is-highlighted' : ''}`} />
       </AdvancedMarker>
 
-      {isSelected && !disableInfoWindow && (
+      {isSelected && showPreview && !disableInfoWindow && (
         <InfoWindow
           position={{ lat: sauna.lat, lng: sauna.lng }}
           onCloseClick={() => onClick(null)}
@@ -150,7 +149,7 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
   );
 }
 
-export default function SaunaMap({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, onCityClick }) {
+export default function SaunaMap({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
   const selectedSauna = selectionForCity(requestedSelection, citySlug);
   const dialogRef = useRef(null);
   const [expanded, setExpanded] = useState(false);
@@ -238,6 +237,7 @@ export default function SaunaMap({ saunas, selectedSauna: requestedSelection, on
                 onSaunaSelect(sauna);
               }}
               disableInfoWindow={disableInfoWindow}
+              showPreview={showPreview}
             />
           ))
         )}

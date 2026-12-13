@@ -60,6 +60,7 @@ export default function CityPage() {
 
   const [showFilters, setShowFilters] = useState(false);
   const [selectedSauna, setSelectedSauna] = useState(null);
+  const [showMapPreview, setShowMapPreview] = useState(false);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   const [mobileView, setMobileView] = useState(() => location.state?.mobileView === 'map' ? 'map' : 'list');
   const [showSubmitModal, setShowSubmitModal] = useState(false);
@@ -108,6 +109,7 @@ export default function CityPage() {
       const sauna = saunas.find(s => s.id === selectedSaunaId);
       if (sauna) {
         setSelectedSauna(sauna);
+        setShowMapPreview(true);
         // Switch to map view on mobile so the bottom sheet shows
         if (window.innerWidth < 768) {
           setMobileView('map');
@@ -172,16 +174,18 @@ export default function CityPage() {
     setShowAddSaunaModal(true);
   };
 
-  const handleSaunaSelect = (sauna) => {
+  const handleSaunaSelect = (sauna, { source = 'click' } = {}) => {
     setSelectedSauna(sauna);
+    setShowMapPreview(Boolean(sauna) && source === 'click');
     // On mobile list view, switch to map view when a sauna is tapped
-    if (sauna && mobileView === 'list' && window.innerWidth < 768) {
+    if (source === 'click' && sauna && mobileView === 'list' && window.innerWidth < 768) {
       setMobileView('map');
     }
   };
 
   const handleCityChange = (newSlug) => {
     setSelectedSauna(null);
+    setShowMapPreview(false);
     trackFinderEvent('finder_city_select', { city: newSlug, placement: 'city_page' });
     navigate(`/city/${newSlug}`);
   };
@@ -316,6 +320,7 @@ export default function CityPage() {
               <Map
                 saunas={displayedSaunas}
                 selectedSauna={selectedSauna}
+                showPreview={showMapPreview}
                 onSaunaSelect={handleSaunaSelect}
                 citySlug={citySlug}
                 onCityClick={handleCityChange}

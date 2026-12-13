@@ -73,7 +73,7 @@ export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onS
       }
       if (closest && closest.id !== selectedSauna?.id) {
         scrollSelectionRef.current = closest.id;
-        onSaunaSelect(closest);
+        onSaunaSelect(closest, { source: 'scroll' });
       }
     }, 120);
   };
