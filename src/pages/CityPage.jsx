@@ -1,4 +1,3 @@
-import CityLocalIntro from '../components/CityLocalIntro';
 import { formatPriceRange } from '../lib/pricing';
 import { amenityDescriptions } from '../lib/amenities';
 import ContactLink from '../components/ContactLink';
@@ -31,6 +30,15 @@ export default function CityPage() {
   const { citySlug } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
+  const resultsScrollRef = useRef(null);
+  useEffect(() => {
+    const panel = resultsScrollRef.current;
+    const resize = () => panel.style.setProperty('--results-height', `${panel.clientHeight}px`);
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(panel);
+    return () => observer.disconnect();
+  }, []);
   const measuredGuide = useRef(null);
   useEffect(() => {
     if (measuredGuide.current === citySlug) return;
@@ -248,10 +256,10 @@ export default function CityPage() {
           </div>
           </div>
         </div>
-        <div className="flex flex-col md:flex-row flex-1 min-h-0">
-          <div className="flex flex-col flex-1 h-full md:flex-none md:w-[420px] md:h-auto">
+        <div ref={resultsScrollRef} className="city-results flex flex-col md:flex-row flex-1 min-h-0">
+          <div className="city-results-list flex flex-col flex-1 h-full md:h-auto">
             <Sidebar
-              intro={<CityLocalIntro citySlug={citySlug} saunas={saunas} />}
+              desktopScrollRef={resultsScrollRef}
               showFilters={showFilters}
               setShowFilters={setShowFilters}
               neighborhoods={neighborhoods}
@@ -286,7 +294,7 @@ export default function CityPage() {
               {/* SEO content: unique prose + FAQ + product callout. Lives at the
                   end of the list scroll so users reach it naturally and the map
                   pane never forces document scrolling. */}
-              <CitySEOContent citySlug={citySlug} />
+              <CitySEOContent citySlug={citySlug} saunas={saunas} />
 
               <footer className="sidebar-gutter py-8 text-center border-t border-light-border bg-cream">
                 <p className="text-sm text-warm-gray mb-3">Sauna Finder by KOMMA</p>
@@ -296,7 +304,7 @@ export default function CityPage() {
             </Sidebar>
           </div>
 
-          <div className="hidden md:flex flex-1">
+          <div className="city-results-map hidden md:flex flex-1">
             <ClientOnly>
               <Suspense fallback={<p role="status">Loading map…</p>}>
               <Map

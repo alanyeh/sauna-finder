@@ -33,7 +33,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       }}
       className={`rounded-none border-l-[3px] border-light-border cursor-pointer transition-colors overflow-hidden ${
         isSelected
-          ? 'bg-white border-l-accent-blue'
+          ? 'bg-white border-l-transparent'
           : 'bg-cream border-l-transparent hover:bg-white'
       }`}
     >

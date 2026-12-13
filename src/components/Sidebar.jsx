@@ -7,6 +7,7 @@ import BottomSheet from './BottomSheet';
 const Map = lazy(() => import('./Map'));
 
 export default function Sidebar({
+  desktopScrollRef,
   neighborhoods,
   neighborhood,
   setNeighborhood,
@@ -50,7 +51,7 @@ export default function Sidebar({
   }, []);
 
   return (
-    <div className="w-full md:w-[420px] border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
+    <div className="city-sidebar w-full border-r border-light-border flex flex-col h-full overflow-hidden z-10 relative">
       {/* Sauna count and controls */}
       <div className="sticky top-0 z-20 sidebar-gutter py-4 border-b border-light-border bg-cream grid grid-cols-[1fr_auto_1fr] items-center gap-3">
         <span className="col-start-2 text-center text-sm text-warm-gray whitespace-nowrap">{filteredSaunas.length} Sauna{filteredSaunas.length !== 1 ? 's' : ''}</span>
@@ -118,6 +119,7 @@ export default function Sidebar({
         </div>
       ) : (
         <SaunaList
+          desktopScrollRef={desktopScrollRef}
           intro={intro}
           saunas={filteredSaunas}
           selectedSauna={selectedSauna}

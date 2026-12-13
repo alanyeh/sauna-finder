@@ -3,45 +3,57 @@ import { CITY_CONFIG, canonicalCitySlug } from './cities.js';
 export const CATEGORY_ALIASES = {
   'Sauna': 'Modern Sauna', 'Sauna Studios': 'Modern Sauna',
   'Sauna Studio': 'Modern Sauna',
-  'Russian Banya': 'Traditional Sauna',
-  'Modern Bathhouse': 'Modern Sauna', 'Traditional Bathhouse': 'Traditional Sauna',
-  'Finnish Sauna': 'Traditional Sauna', 'Nordic Spa': 'Traditional Sauna',
+  'Russian Banya': 'Traditional Bathhouse',
+  'Modern Bathhouse': 'Modern Sauna', 'Traditional Sauna': 'Traditional Bathhouse',
+  'Finnish Sauna': 'Traditional Bathhouse', 'Nordic Spa': 'Traditional Bathhouse',
   'Boutique Sauna': 'Modern Sauna',
   'Private Sauna Studio': 'Modern Sauna',
   'Day Spa': 'Spa & Wellness', 'Day Spa & Sauna Resort': 'Spa & Wellness',
   'Wellness & Recovery': 'Spa & Wellness',
   'Float Spa': 'Spa & Wellness',
   'Wellness Center': 'Spa & Wellness', 'Recovery Center': 'Spa & Wellness',
-  'Russian Bathhouse': 'Traditional Sauna', 'Traditional Banya': 'Traditional Sauna',
-  'Traditional Russian Banya': 'Traditional Sauna',
+  'Russian Bathhouse': 'Traditional Bathhouse', 'Traditional Banya': 'Traditional Bathhouse',
+  'Traditional Russian Banya': 'Traditional Bathhouse',
   'Korean Day Spa': 'Korean Spa', 'Korean Fitness & Spa': 'Korean Spa',
   'Japanese Neighborhood Sauna': 'Japanese Sauna',
   'Infrared Sauna Studio': 'Infrared Sauna', 'Infrared Sauna & Cold Plunge': 'Infrared Sauna',
   'Infrared Studio': 'Infrared Sauna',
   'Gym': 'Gym Sauna', 'Luxury Athletic Club': 'Gym Sauna',
   'Luxury Spa': 'Spa & Wellness', 'Italian Spa': 'Spa & Wellness', 'Wellness Spa': 'Spa & Wellness',
-  'World Spa': 'Bathhouse',
+  'World Spa': 'Spa & Wellness', 'Bathhouse': 'Traditional Bathhouse',
   'Modern Wellness Club': 'Spa & Wellness', 'Hotel Spa': 'Spa & Wellness', 'Resort': 'Spa & Wellness',
 };
 export const SAUNA_CATEGORIES = [
-  'Bathhouse', 'Modern Sauna', 'Traditional Sauna', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Gym Sauna',
+  'Modern Sauna', 'Traditional Bathhouse', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
 export const CATEGORY_DESCRIPTIONS = {
-  'Bathhouse': 'Communal bathing and spa circuits. Sauna and steam are part of the broader bathing experience.',
+  'Spa & Wellness': 'Spas and wellness destinations where sauna is part of a broader bathing, treatment or recovery experience.',
   'Korean Spa': 'Korean-style spas and jjimjilbangs with communal bathing and heated rooms. Facilities and access rules vary by venue.',
   'Modern Sauna': 'Contemporary sauna studios offering private, guided or social sauna sessions.',
-  'Traditional Sauna': 'Traditional sauna experiences, including Finnish and Nordic saunas and Russian banyas.',
+  'Traditional Bathhouse': 'Traditional bathing experiences, including Russian banyas, Turkish hammams, and Finnish and Nordic saunas.',
   'Infrared Sauna': 'Venues offering infrared sauna sessions, where infrared panels warm the body directly.',
   'Outdoor Sauna': 'Sauna experiences in outdoor settings, including floating saunas, beachside cabins and sauna gardens. An outdoor lounge alone does not qualify.',
 };
 export const normalizeCategories = types => [...new Set((types || []).map(normalizeCategory))];
 // Browsing groups describe the venue; traditions remain visible as style labels.
-export function venueCategories(types) {
-  const categories = normalizeCategories(types);
+// Reviewed venue classifications override conflicting legacy tags.
+const VENUE_CATEGORY_OVERRIDES = {
+  568: ['Outdoor Sauna'], // Wild Haus Floating Saunas
+  665: ['Modern Sauna'], // PORTAL Minneapolis
+  829: ['Traditional Bathhouse'], // South-Western Bathhouse
+};
+export function venueCategories(types, venueId) {
+  if (VENUE_CATEGORY_OVERRIDES[venueId]) return [...VENUE_CATEGORY_OVERRIDES[venueId]];
+  const resolvedTypes = types || [];
+  const allCategories = normalizeCategories(resolvedTypes);
+  const normalized = allCategories.includes('Outdoor Sauna')
+    ? allCategories.filter(type => type !== 'Traditional Bathhouse') : allCategories;
+  const categories = normalized.includes('Traditional Bathhouse')
+    ? normalized.filter(type => type !== 'Modern Sauna') : normalized;
   const infraredStudio = categories.includes('Infrared Sauna')
-    && !(types || []).some(type => ['Sauna', 'Modern Sauna', 'Modern Bathhouse', 'Traditional Sauna', 'Finnish Sauna', 'Nordic Spa'].includes(type));
-  return categories.includes('Bathhouse') || categories.includes('Korean Spa') || infraredStudio ? categories.filter(type => !['Modern Sauna', 'Traditional Sauna'].includes(type)) : categories;
+    && !resolvedTypes.some(type => ['Bathhouse', 'Sauna', 'Modern Sauna', 'Modern Bathhouse', 'Traditional Sauna', 'Traditional Bathhouse', 'Finnish Sauna', 'Nordic Spa'].includes(type));
+  return categories.includes('Korean Spa') || infraredStudio ? categories.filter(type => !['Modern Sauna', 'Traditional Bathhouse'].includes(type)) : categories;
 }
 export function bathingStyles(types = []) {
   const styles = [];

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import CityLocalIntro from './CityLocalIntro';
 import { getCityContent } from '../lib/cityContent';
 import { CITY_CONFIG, getCityFullName } from '../lib/cities';
 
@@ -31,7 +32,7 @@ function FAQItem({ q, a, defaultOpen }) {
   );
 }
 
-export default function CitySEOContent({ citySlug }) {
+export default function CitySEOContent({ citySlug, saunas }) {
   const content = getCityContent(citySlug);
   const cityFullName = getCityFullName(citySlug);
 
@@ -92,6 +93,8 @@ export default function CitySEOContent({ citySlug }) {
             <FAQItem key={i} q={faq.q} a={faq.a} defaultOpen={i === 0} />
           ))}
         </div>
+
+        <CityLocalIntro citySlug={citySlug} saunas={saunas} />
 
         {/* Related cities — descriptive anchor text builds the internal link
             graph that signals to crawlers these pages are worth indexing. */}

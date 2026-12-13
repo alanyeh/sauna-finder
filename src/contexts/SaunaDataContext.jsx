@@ -17,7 +17,7 @@ function transform(rows) {
     .filter(isDiscoverableSauna)
     .map(sauna => ({
       ...sauna,
-      types: venueCategories(sauna.types),
+      types: venueCategories(sauna.types, sauna.id),
       bathingStyles: bathingStyles(sauna.types),
       amenities: [...new Set([...(sauna.amenities || []), ...(sauna.types?.includes('Private Sauna Studio') ? ['private'] : [])])],
       ratingCount: sauna.rating_count,

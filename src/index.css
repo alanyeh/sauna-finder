@@ -350,3 +350,50 @@
 .gm-style-iw button.gm-ui-hover-effect {
   display: none !important;
 }
+
+/* One desktop scroll pane puts the native scrollbar at the far right.
+   The map occupies a sticky viewport while the full listing column scrolls. */
+@media (min-width: 768px) {
+  .city-results {
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+    scrollbar-color: #b8b8b8 #f5f5f5;
+    align-items: flex-start;
+  }
+  .city-results::-webkit-scrollbar { width: 12px; }
+  .city-results::-webkit-scrollbar-track { background: #f5f5f5; }
+  .city-results::-webkit-scrollbar-thumb {
+    background: #b8b8b8;
+    border: 3px solid #f5f5f5;
+    border-radius: 8px;
+  }
+  .city-results-list { min-height: 100%; }
+  .city-sidebar { height: auto; overflow: visible; }
+  .city-list-body, .city-list-scroll { overflow: visible; }
+  .city-results-map {
+    position: sticky;
+    top: 0;
+    height: var(--results-height, 100%);
+    min-width: 0;
+    overflow: hidden;
+  }
+  .city-list-scroll [data-sauna-id] { scroll-margin-top: 80px; }
+}
+
+.sauna-pagination { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 32px 16px; }
+.sauna-pagination button { width: 44px; height: 44px; border-radius: 50%; font-weight: 600; }
+.sauna-pagination button:hover:not(:disabled) { background: #f2f2f2; }
+.sauna-pagination button[aria-current="page"] { background: #222; color: white; }
+.sauna-pagination button:disabled { color: #ddd; cursor: default; }
+.sauna-pagination button:focus-visible { outline: 2px solid #00acff; outline-offset: 3px; }
+@media (min-width: 768px) {
+  .city-results-list { width: 50%; flex: 0 0 50%; min-width: 0; }
+  .city-sidebar { width: 100%; }
+  .sauna-results-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px 20px; padding: 24px; align-items: start; }
+  .sauna-results-grid [data-sauna-id] { min-width: 0; border-radius: 12px; border: 1px solid #e5e5e5; background: white; }
+  .sauna-results-grid .listing-content { padding: 16px; }
+  .sauna-grid-callout { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) {
+  .sauna-results-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
