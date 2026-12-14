@@ -109,62 +109,60 @@ export const CITY_CONTENT = {
     ],
   },
   nyc: {
+    examples: [1, 5, 8],
     intro: [
-      "New York City has one of the oldest and most diverse bathhouse scenes in North America. From century-old Russian and Turkish steam rooms in the East Village to Korean-style jjimjilbangs in Flushing and sleek social bathhouses in Williamsburg and Flatiron, you can find almost every bathing tradition within a single subway ride.",
-      "Most NYC saunas fall into three camps: traditional Russian and Turkish banyas with heavy platza oak-leaf treatments, Korean spas built around multiple themed rooms and contrast bathing, and newer wellness-focused bathhouses offering hot-cold circuits, breathwork, and ice baths. Expect day passes from around $40 at Korean spas up to $70–$90 at modern bathhouses.",
+      "Compare New York City saunas by neighborhood and visit format: a bathhouse day pass, a scheduled sauna and cold-plunge session, or a private infrared appointment. Manhattan options span Flatiron, Koreatown, the East Village and downtown; Brooklyn listings include Williamsburg, Greenpoint and southern Brooklyn.",
+      "This collection also includes Queens and nearby destinations outside NYC, including New Jersey and Westchester. Use the map and each venue’s address to plan the trip. A nearby map pin across the river may take longer to reach than a venue on your subway line.",
     ],
     faqs: [
-      {
-        q: "How much does a sauna session cost in New York City?",
-        a: "NYC sauna and bathhouse day passes typically range from $40 to $90. Korean-style jjimjilbangs are usually the most affordable at around $40–$50 for all-day access. Modern social bathhouses charge $60–$90 for a single session, and traditional Russian-Turkish banyas fall in the middle at around $50–$70.",
-      },
-      {
-        q: "What's the best sauna in NYC?",
-        a: "The best sauna depends on the experience you want. For traditional Russian-Turkish banya with platza treatments, the East Village has been the historic home of the scene since the late 1800s. For Korean-style jjimjilbangs with multiple themed rooms, head to Flushing. For modern contrast bathing and social wellness, Williamsburg and Flatiron have the newer concept bathhouses.",
-      },
-      {
-        q: "Do you need to bring a swimsuit to NYC bathhouses?",
-        a: "Most mixed-gender bathhouses in NYC require a swimsuit. Traditional Russian banyas and Korean spas typically have single-gender bathing areas where nudity is customary, plus coed common rooms that use loaner shorts and t-shirts. Check each venue's rules before going.",
-      },
-      {
-        q: "Are there coed saunas in NYC?",
-        a: "Yes. Most modern bathhouses in Williamsburg, Flatiron, and Brooklyn are fully coed and require swimsuits. Traditional Korean jjimjilbangs have single-gender bathing zones but a large coed common room where everyone wears provided shorts and t-shirts.",
-      },
-      {
-        q: "What should I bring to a sauna in NYC?",
-        a: "Bring a swimsuit, a water bottle, flip-flops for the wet areas, and a sauna hat to protect your hair and help regulate head temperature during longer sessions. Most venues provide towels, a robe, and basic toiletries, but some Russian banyas expect you to bring your own.",
-      },
+      { q: "How do I find a sauna near me in New York City?", a: "Start with your neighborhood on the map, then narrow the listings using Cold Plunge, Infrared or Private. Open Details for the street address and use Directions to compare the journey from your starting point. The NYC collection also includes nearby New Jersey and Westchester venues." },
+      { q: "How much does a sauna session cost in NYC?", a: "Compare the admission type as well as the price. Russian & Turkish Baths lists a single admission at $60 before sales tax and card fees, checked December 13, 2026. Bathhouse prices vary by day and arrival time; sauna studios may sell timed appointments. Memberships, introductory offers and treatments are different from a regular single visit." },
+      { q: "Where can I combine a sauna and cold plunge in NYC?", a: "Bathhouse Flatiron offers saunas and cold pools as part of its day pass. Othership Flatiron offers sauna and ice-bath sessions. Use the Cold Plunge filter or the NYC sauna and cold-plunge guide below to compare locations and visit formats." },
+      { q: "Can I visit without a gym membership?", a: "Yes. Bathhouse sells day passes, Othership offers single visits, and Russian & Turkish Baths sells individual admission. Private studios and other spas have their own appointment options. Review the access information for each listing rather than assuming every venue accepts walk-ins." },
+      { q: "What should I bring, and are sessions coed?", a: "Policies depend on the venue and session. Bathhouse asks guests to bring a swimsuit and provides towels, slippers and lockers. Russian & Turkish Baths publishes both coed and men-only hours. Check the specific session when planning a mixed group." },
+    ],
+    reviewed: '2026-12-13',
+    sources: [
+      ['Bathhouse: day-pass inclusions and what to bring', 'https://help.abathhouse.com/hc/en-us/articles/7385776991380-What-is-included-with-a-Day-Pass'],
+      ['Othership Flatiron: address, sauna, ice baths and single visits', 'https://www.othership.us/flatiron'],
+      ['Russian & Turkish Baths: admission and session schedule', 'https://www.russianturkishbaths.com/hours'],
     ],
   },
 
   sf: {
-    intro: [
-      "San Francisco's sauna scene reflects the city's cultural crosscurrents: Japanese-style onsen bathing in the Mission, century-old Japantown bathhouses, Russian banyas with riverfront cold plunges, and a growing number of Nordic-inspired contrast bathing studios. The Bay Area's temperate climate makes hot-cold therapy feel especially indulgent year-round.",
-      "Compared to NYC, SF leans heavier into Japanese and Nordic traditions and lighter on Korean spa culture. Many venues emphasize mineral hot springs, redwood cedar rooms, and quiet communal bathing over the social-lounge experience. Expect day passes between $45 and $95 depending on the venue.",
+    examples: [55, 54],
+    "intro": [
+        "Find San Francisco saunas and bathhouses, including Kabuki Springs & Spa in Japantown and Archimedes Banya on the southeastern waterfront. Compare communal bathing, traditional banya visits and private studio appointments by address and access format.",
+        "The collection also covers Bay Area destinations outside San Francisco. Check the map before choosing a venue across the bay or farther down the peninsula. Bathing schedules and clothing policies vary, so choose a session that fits your group."
     ],
-    faqs: [
-      {
-        q: "How much does a sauna session cost in San Francisco?",
-        a: "San Francisco sauna day passes generally run from $45 to $95. Japanese communal baths and hot spring spas sit on the lower end, while private-room Nordic bathhouses and mineral spas are pricier.",
-      },
-      {
-        q: "What's the best sauna in San Francisco?",
-        a: "It depends on the style. For Japanese onsen-style communal bathing, the Mission and Japantown have the most authentic options. For Russian banyas with outdoor cold plunges and platza, the eastern waterfront has long-running venues. For modern contrast bathing, several newer studios have opened across the city since 2022.",
-      },
-      {
-        q: "Are San Francisco bathhouses clothing-optional?",
-        a: "Japanese-style communal baths and some traditional banyas in SF have single-gender nude bathing sections. Mixed-gender areas and most modern bathhouses require swimsuits. Always check the venue's policy before arriving.",
-      },
-      {
-        q: "Where can I find a Finnish or Nordic-style sauna in SF?",
-        a: "San Francisco has several Nordic-inspired contrast bathing studios that opened in the last few years, most offering wood-fired or electric saunas paired with cold plunges. Traditional Finnish saunas are also available at some Japanese bathhouses and mineral spas around the Bay Area.",
-      },
-      {
-        q: "What should I bring to a sauna in San Francisco?",
-        a: "Bring a swimsuit for mixed-gender areas, flip-flops, a refillable water bottle, and a sauna hat to keep your head cooler during longer heat sessions. Most venues provide towels and a locker; nicer spas include robes and toiletries.",
-      },
+    "faqs": [
+        {
+            "q": "Where can I find a communal bathhouse in San Francisco?",
+            "a": "Kabuki Springs & Spa offers communal bathing in Japantown. Archimedes Banya is a Russian bathhouse on the San Francisco Bay waterfront. Compare their official facilities and admission information with the listings above."
+        },
+        {
+            "q": "Are San Francisco bathhouses coed?",
+            "a": "Bathing schedules differ. Kabuki publishes a communal-bath schedule with specific admission policies. Read the schedule for your planned date rather than assuming every session is mixed-gender."
+        },
+        {
+            "q": "Does this page include saunas outside San Francisco?",
+            "a": "Yes. The wider Bay Area collection includes destinations outside the city. Each listing has a street address and map location; use Directions to compare travel time rather than distance alone."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Kabuki Springs: communal-bath pricing and schedule",
+            "https://kabukisprings.com/springs-pricing-info/"
+        ],
+        [
+            "Archimedes Banya: bathhouse and visitor information",
+            "https://banyasf.com/"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "San Francisco Saunas & Bathhouses: Prices & Map",
+    "seoDescription": "Compare San Francisco and Bay Area saunas, banyas and communal baths. Explore locations, listed prices, admission details and booking links."
+},
 
   chicago: {
     intro: [
@@ -196,91 +194,109 @@ export const CITY_CONTENT = {
   },
 
   seattle: {
-    intro: [
-      "Seattle has one of the fastest-growing sauna scenes in North America, rooted in the Pacific Northwest's Nordic heritage and the region's embrace of cold-water therapy. You'll find traditional Finnish-style wood saunas, Russian banyas serving the large Russian-speaking community, Korean spas, and mobile wood-fired saunas that pop up along the waterfront.",
-      "The city's climate and proximity to cold water make contrast bathing feel natural here — many venues pair sauna sessions with plunges into Puget Sound or glacier-fed cold tubs. Expect day passes from $35 for public Nordic-style sessions up to $90 for full bathhouse experiences.",
+    examples: [602, 603, 604],
+    "intro": [
+        "Explore Seattle sauna visits, from outdoor sauna sessions to private infrared studios and spa facilities. The collection also includes Eastside locations, so distinguish Seattle addresses from Bellevue and other surrounding communities before planning a trip.",
+        "Facilities can differ between branches of the same brand. Float Seattle lists infrared sessions across its locations, but its current pricing page says Bellevue’s Fire & Ice contrast service returns in early 2027. Use branch-specific booking information when cold plunge is essential to your visit."
     ],
-    faqs: [
-      {
-        q: "How much does a sauna session cost in Seattle?",
-        a: "Seattle sauna prices range from around $35 for public waterfront Nordic saunas to $90 for full spa-style bathhouse experiences. Mobile wood-fired saunas are often the most affordable entry point, while Korean spas and modern bathhouses sit at the higher end.",
-      },
-      {
-        q: "Are there waterfront saunas in Seattle?",
-        a: "Yes — Seattle has a growing scene of mobile and floating wood-fired saunas along Puget Sound, Lake Washington, and Lake Union. These often offer plunges directly into the cold water, which is the core of the Nordic sauna tradition.",
-      },
-      {
-        q: "What's a Finnish-style sauna and where can I find one in Seattle?",
-        a: "A Finnish sauna is a wood-lined room heated by a stove (often wood-fired) where you pour water on hot stones to raise the humidity — called löyly. Seattle has several venues offering authentic Finnish-style sessions, often with cold plunges into natural water.",
-      },
-      {
-        q: "Are Seattle saunas coed?",
-        a: "Modern bathhouses and most mobile wood-fired saunas in Seattle are coed and require a swimsuit. Korean spas have single-gender bathing areas with coed common rooms. Traditional Russian banyas follow the same pattern with separate men's and women's zones.",
-      },
-      {
-        q: "What should I bring to a sauna in Seattle?",
-        a: "Bring a swimsuit, flip-flops, a towel (some mobile saunas don't provide them), a water bottle, and a sauna hat to protect your head during hotter sessions. For waterfront saunas with natural cold plunges, an extra towel and warm layers for after are a good idea.",
-      },
+    "faqs": [
+        {
+            "q": "Where can I book infrared sauna in Seattle?",
+            "a": "Float Seattle lists 30-minute infrared sauna sessions at $45 across its locations, checked December 13, 2026. City Sweats also operates multiple local studios. Compare the specific branch address and services before booking."
+        },
+        {
+            "q": "Does every Float Seattle location have cold plunge?",
+            "a": "No. The current pricing page lists Fire & Ice at Greenwood, Renton and Greenlake, with Bellevue returning in early 2027. Infrared sauna and float therapy are separate services; a float tank is not a cold plunge."
+        },
+        {
+            "q": "Does the Seattle sauna map include Bellevue?",
+            "a": "Yes. The wider collection includes Eastside venues. Check the address and Directions before booking, especially when comparing locations across Lake Washington."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Float Seattle: branch-specific services and current prices",
+            "https://www.floatseattle.com/pricing/"
+        ],
+        [
+            "City Sweats: studio locations",
+            "https://citysweats.com/locations"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "Seattle Saunas: Outdoor, Infrared & Cold Plunges",
+    "seoDescription": "Compare Seattle and Eastside saunas, outdoor sessions and private infrared studios. Explore cold plunges, prices, locations and booking links."
+},
 
   la: {
-    intro: [
-      "Los Angeles has one of the largest Korean spa scenes in North America, centered in Koreatown, where 24-hour jjimjilbangs offer themed rooms, communal bathing, scrub treatments, and overnight stays. Beyond Koreatown, the city also has mineral hot spring spas, infrared sauna studios, and a growing number of Nordic-inspired contrast bathing venues on the Westside.",
-      "LA's year-round warm climate makes sauna feel more like a recovery ritual than a winter necessity. Expect Korean spas around $30–$60 for all-day access, infrared studios at $40–$60 per session, and modern contrast bathhouses at $60–$90.",
+    examples: [648],
+    "intro": [
+        "Compare Los Angeles saunas across Korean spas, private infrared studios and other sauna-focused venues. Wi Spa offers a Korean spa visit with hot and cold baths and sauna rooms, while private studios use appointment-based sessions.",
+        "The LA collection includes destinations across the wider metro area. Start with the street address and route before comparing amenities: a venue on the opposite side of Los Angeles can mean a substantial journey. Admission, treatments and private-room bookings are separate options."
     ],
-    faqs: [
-      {
-        q: "How much does a Korean spa cost in Los Angeles?",
-        a: "Korean spa day passes in Los Angeles typically run from $30 to $60 for all-day access, with most Koreatown venues at the lower end. This usually includes hot and cold pools, dry and wet saunas, themed jjimjilbang rooms, and use of basic amenities. Scrub treatments and massages are priced separately.",
-      },
-      {
-        q: "What's the best Korean spa in LA?",
-        a: "LA has several long-running Korean spas in Koreatown, most open 24 hours. The best one depends on what you want — some focus on the full jjimjilbang experience with many themed rooms, while others emphasize larger pools or more extensive scrub and massage menus. Koreatown within about a one-mile radius has the highest concentration.",
-      },
-      {
-        q: "Are Korean spas in LA coed?",
-        a: "Korean spas are single-gender in the pool and sauna areas, where bathing is nude. They're coed in the jjimjilbang common room, where everyone wears provided shorts and a t-shirt. Families can meet up in the common room between bathing sessions.",
-      },
-      {
-        q: "Can you sleep at a Korean spa in LA?",
-        a: "Yes — most 24-hour Korean spas in Koreatown allow overnight stays for the price of a day pass. People sleep in the jjimjilbang common room on provided mats. It's a common budget-friendly option, though amenities and sleep quality vary by venue.",
-      },
-      {
-        q: "What should I bring to a Korean spa in LA?",
-        a: "Korean spas provide towels, jjimjilbang uniform shorts and t-shirt, soap, and shampoo. You'll want to bring a water bottle, flip-flops for the walk between bathing and common areas, and a sauna hat if you plan on longer sessions in the hotter themed rooms.",
-      },
+    "faqs": [
+        {
+            "q": "Can I visit a Los Angeles sauna without booking a treatment?",
+            "a": "Wi Spa offers day passes without a treatment reservation. Its FAQ says reservations are not needed for day passes, while treatments should be booked ahead. Other venues have their own booking policies."
+        },
+        {
+            "q": "How much does Wi Spa admission cost?",
+            "a": "Wi Spa’s FAQ lists regular daily admission at $40, checked December 13, 2026. It describes access to baths, saunas and steam facilities, with towels and lockers. Treatments and parking have separate conditions."
+        },
+        {
+            "q": "How do I find an infrared sauna near me in Los Angeles?",
+            "a": "Choose Infrared in the filters and compare the map locations. Add Private if you want a private setting, then open Details for the appointment format and official booking link."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Wi Spa: admission, reservations and inclusions",
+            "https://wispausa.com/faqs/"
+        ],
+        [
+            "Wi Spa: baths and sauna facilities",
+            "https://wispausa.com/"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "Los Angeles Saunas: Korean Spas & Infrared Studios",
+    "seoDescription": "Find Los Angeles Korean spas, bathhouses and infrared sauna studios. Compare locations, admission prices, private access and booking links."
+},
 
   minneapolis: {
-    intro: [
-      "Minneapolis-St. Paul has the strongest Nordic sauna heritage of any major US metro area, a legacy of Finnish, Swedish, and Norwegian immigration to the region. You'll find traditional wood-fired saunas, public lakeside sauna cooperatives, mobile tow-behind saunas, and a number of newer social bathhouses — plus Korean spas in the suburbs.",
-      "Sauna here isn't trendy — it's generational. Many Minnesotans grew up with a basement or cabin sauna, and the Twin Cities' recent wave of public venues is more of a return than a new arrival. Expect day passes from $25 for cooperative lakeside sessions up to $80 for full bathhouse experiences.",
+    examples: [664, 899],
+    "intro": [
+        "Explore Minneapolis and Twin Cities sauna visits, from communal indoor bathing to outdoor wood-fired sessions. Watershed offers a bathhouse experience with sauna, steam, hot soaking and a cold plunge; Sauna Camp offers a winter outdoor experience outside Minneapolis.",
+        "Compare an indoor bathing reservation with a seasonal outdoor session before choosing. Outdoor operators may use changing or seasonal locations, and a venue in the Minneapolis collection can be outside city limits. Follow the address on your booking confirmation."
     ],
-    faqs: [
-      {
-        q: "How much does a sauna session cost in Minneapolis?",
-        a: "Minneapolis sauna prices are some of the most accessible in the country, starting around $25 for public lakeside cooperative sessions and mobile wood-fired saunas. Modern bathhouses and Korean spas range from $50 to $80 for day passes.",
-      },
-      {
-        q: "Are there public saunas on Minneapolis lakes?",
-        a: "Yes — Minneapolis and the surrounding area have several mobile and fixed wood-fired saunas operating on or near the city's lakes, especially during the cold months when plunging through the ice is part of the tradition. These are often run as cooperatives or pop-up sessions.",
-      },
-      {
-        q: "What's a Finnish-style sauna and why is Minneapolis known for it?",
-        a: "A Finnish sauna is a wood-lined room heated by a stove where water is poured on hot stones to create löyly, a burst of humid heat. Minneapolis has deep Finnish and Scandinavian roots, and sauna culture has been continuous here for over a century, making it one of the most authentic Nordic sauna cities outside Finland.",
-      },
-      {
-        q: "Can you plunge through the ice after a sauna in Minnesota?",
-        a: "Yes — during winter, many lakeside and cooperative saunas cut a hole in the ice for cold plunges. This traditional Finnish avanto is the ultimate form of contrast therapy and a defining part of Minnesota sauna culture.",
-      },
-      {
-        q: "What should I bring to a sauna in Minneapolis?",
-        a: "Bring a swimsuit, flip-flops, a towel (some mobile saunas don't supply them), a water bottle, and a sauna hat to keep your head cooler during longer sessions. For winter ice plunges, bring warm layers and dry socks for after.",
-      },
+    "faqs": [
+        {
+            "q": "Where can I combine sauna and cold plunge in Minneapolis?",
+            "a": "Watershed’s bathing reservation includes a cedar sauna, steam room, hot soaking pool and cold plunge. Sauna Camp offers wood-fired saunas and a natural lake plunge during its winter experience. These are different settings, so compare the location and visit format."
+        },
+        {
+            "q": "How long is a Watershed bathing visit?",
+            "a": "Watershed describes its bathhouse reservation as two and a half hours. Bathing is booked separately from spa and wellness services; a treatment booking does not automatically mean the same reservation."
+        },
+        {
+            "q": "Are outdoor saunas in the Twin Cities open year-round?",
+            "a": "Schedules vary by operator. Sauna Camp advertises a winter community experience near Minneapolis. Use the operator’s current calendar for seasonal venues and confirm the meeting location."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Watershed: bathing reservations and facilities",
+            "https://www.watershedspa.com/faq"
+        ],
+        [
+            "Sauna Camp: winter sessions and location",
+            "https://www.saunacamps.com/"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "Minneapolis Saunas: Outdoor Sessions & Bathhouses",
+    "seoDescription": "Find Minneapolis and Twin Cities saunas, from indoor bathhouses to outdoor wood-fired sessions. Compare locations, prices and cold plunges."
+},
 
   portland: {
     intro: [
@@ -312,33 +328,35 @@ export const CITY_CONTENT = {
   },
 
   denver: {
-    intro: [
-      "Denver's sauna scene has grown quickly in the last few years, driven by the wellness and outdoor recovery communities that see contrast bathing as a complement to hiking, skiing, and altitude training. The city now has Nordic-style contrast studios, Russian banyas, Korean spas, and infrared studios, with more natural hot springs accessible within a short drive.",
-      "The high altitude and dry climate change how sauna feels in Denver — sessions often feel more intense, and hydration matters more than at sea level. Expect day passes from $40 to $90, and a wealth of natural hot springs options within 1–2 hours outside the city.",
+    examples: [688],
+    "intro": [
+        "Compare Denver sauna visits by admission type: a traditional bathhouse pass, an outdoor sauna booking or a private infrared appointment. Lake Steam Baths provides a traditional Russian bathing option in Denver, with separate scheduled days for men and women.",
+        "Use the map to distinguish Denver addresses from surrounding communities. Compare the price of admission with the length of the visit and any treatment charges. A sauna appointment, a gym membership and a spa treatment may include different facilities."
     ],
-    faqs: [
-      {
-        q: "How much does a sauna cost in Denver?",
-        a: "Denver sauna and bathhouse day passes typically run from $40 to $90. Infrared studios and basic Korean spas are cheaper, while modern contrast bathing studios and wellness bathhouses sit at the top of the range.",
-      },
-      {
-        q: "Are there hot springs near Denver?",
-        a: "Yes — several natural hot springs are within a 1–2 hour drive of Denver, including well-known resort and mineral hot springs scattered throughout the Rocky Mountain foothills. Many locals pair a day trip there with their in-city sauna routine.",
-      },
-      {
-        q: "Does altitude affect sauna sessions in Denver?",
-        a: "Yes. Denver's elevation (~5,280 ft) and dry climate can make sauna sessions feel more dehydrating than at sea level. Drink extra water before and after, and limit first sessions to shorter durations if you're not acclimated.",
-      },
-      {
-        q: "Are there Russian banyas in Denver?",
-        a: "Yes — Denver has a growing Russian-speaking community and a few traditional banya venues offering platza oak-leaf treatments, wood-fired steam rooms, and cold plunges.",
-      },
-      {
-        q: "What should I bring to a sauna in Denver?",
-        a: "Bring a swimsuit, flip-flops, a large water bottle (hydration matters more at altitude), and a sauna hat to regulate head temperature during longer sessions. Most venues provide towels and a locker.",
-      },
+    "faqs": [
+        {
+            "q": "Can I get a sauna day pass in Denver?",
+            "a": "Lake Steam Baths publishes a $32 day pass for sauna, steam, showers, hot tub and cold plunge, checked December 13, 2026. Spa services have a separate entry-fee policy. Other listings may offer timed sessions rather than day passes."
+        },
+        {
+            "q": "Is Lake Steam Baths coed?",
+            "a": "Lake Steam publishes separate ladies’ and men’s days. Check its schedule for your intended visit; it is not a mixed-gender group booking by default."
+        },
+        {
+            "q": "Where can I find private or infrared saunas in Denver?",
+            "a": "Use the Private and Infrared filters to narrow the Denver collection. Open Details to compare the room, booking format, address and listed price, then use the venue’s booking page for available appointments."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Lake Steam Baths: day-pass price, facilities and schedule",
+            "https://www.lakesteam.com/"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "Denver Saunas: Day Passes, Infrared & Cold Plunges",
+    "seoDescription": "Compare Denver sauna day passes, outdoor sessions and private infrared appointments. Explore prices, cold plunges, maps and official booking links."
+},
 
   'park-city': {
     intro: [
@@ -444,33 +462,39 @@ export const CITY_CONTENT = {
   },
 
   toronto: {
-    intro: [
-      "Toronto has one of the most dynamic sauna scenes in Canada, with modern contrast bathing studios, Russian banyas, Korean spas serving the large GTA Korean community, and Middle Eastern hammams all operating within the city. The recent wave of social bathhouses has made sauna a mainstream wellness ritual here.",
-      "Toronto's cold winters make sauna feel like a natural fit, and the contrast between hot sessions and outdoor cold is a central part of the experience at many venues. Expect day passes from CAD $40 at Korean spas to CAD $100 at modern bathhouses.",
+    examples: [821, 822],
+    "intro": [
+        "Compare Toronto saunas, bathhouses and infrared studios by location and booking format. Othership has separate Adelaide and Yorkville locations, so choose the branch as well as the session when planning your visit.",
+        "The Toronto collection includes venues across the wider metro area. Use the address and map to distinguish downtown options from a longer trip outside the city. Prices are shown in Canadian dollars; compare single visits separately from introductory packages and memberships."
     ],
-    faqs: [
-      {
-        q: "How much does a sauna cost in Toronto?",
-        a: "Toronto sauna and bathhouse day passes typically run from CAD $40 at Korean spas to CAD $100 at modern contrast bathing studios. Russian banyas and hammams sit in the middle at CAD $50–$80.",
-      },
-      {
-        q: "What's the best bathhouse in Toronto?",
-        a: "Toronto has several highly-rated bathhouses, including modern social bathhouses with full hot-cold circuits, long-running women-only wellness venues, traditional Russian banyas, and Middle Eastern hammams. The best one depends on whether you prioritize social atmosphere, treatments, or traditional bathing.",
-      },
-      {
-        q: "Are there hammams in Toronto?",
-        a: "Yes — Toronto has several Middle Eastern and North African hammams offering traditional steam rooms, scrub and soap treatments, and rest areas. These are distinct from Russian banyas or Finnish saunas, with their own ritual around humidity and exfoliation.",
-      },
-      {
-        q: "Are Toronto saunas coed?",
-        a: "Most modern bathhouses in Toronto are coed and require a swimsuit. Korean spas, Russian banyas, and some hammams have single-gender bathing areas, often with a coed common room in jjimjilbang-style attire.",
-      },
-      {
-        q: "What should I bring to a sauna in Toronto?",
-        a: "Bring a swimsuit, flip-flops, a water bottle, and a sauna hat to keep your head cooler during longer sessions. Most Toronto venues provide towels and robes.",
-      },
+    "faqs": [
+        {
+            "q": "Where can I book sauna and cold plunge in Toronto?",
+            "a": "Othership offers sauna and ice-bath experiences at its Adelaide and Yorkville locations. Use the Cold Plunge filter to compare other listed venues, then open Details for the address and official booking link."
+        },
+        {
+            "q": "Can I visit a Toronto sauna without a membership?",
+            "a": "Othership lists single visits alongside memberships and session packages. Access differs at other venues; compare a regular single session with any first-visit promotion before booking."
+        },
+        {
+            "q": "How do I compare Toronto sauna prices?",
+            "a": "Prices are displayed in Canadian dollars. Compare the session duration, shared or private access, and facilities included. A monthly membership or multi-session package is not the cost of one visit."
+        }
     ],
-  },
+    "sources": [
+        [
+            "Othership: Toronto locations and booking links",
+            "https://www.othership.us/locations"
+        ],
+        [
+            "Othership Adelaide: sauna, cold plunge and visit options",
+            "https://www.othership.us/adelaide"
+        ]
+    ],
+    "reviewed": "2026-12-13",
+    "seoTitle": "Toronto Saunas: Prices, Cold Plunges & Bathhouses",
+    "seoDescription": "Compare Toronto saunas and bathhouses by location, Canadian-dollar prices, cold plunge and private access. Find maps and official booking links."
+},
 
   all: {
     intro: [

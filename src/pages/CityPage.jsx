@@ -191,8 +191,9 @@ export default function CityPage() {
   };
 
   const cityFullName = getCityFullName(citySlug);
-  const cityTitle = `Saunas in ${cityFullName} — Prices & Maps`;
-  const cityDescription = `Find saunas and bathhouses in ${cityFullName}. Compare neighborhoods, listed prices, cold plunges and access requirements, with maps and official booking links.`;
+  const editorial = getCityContent(citySlug);
+  const cityTitle = editorial.seoTitle || (citySlug === 'nyc' ? 'Saunas in NYC: Prices, Cold Plunges & Bathhouses' : `Saunas in ${cityFullName} — Prices & Maps`);
+  const cityDescription = editorial.seoDescription || (citySlug === 'nyc' ? 'Compare NYC saunas and bathhouses by neighborhood, price, cold plunge and private access. Explore photos, maps, admission details and official booking links.' : `Find saunas and bathhouses in ${cityFullName}. Compare neighborhoods, listed prices, cold plunges and access requirements, with maps and official booking links.`);
 
   const cityJsonLd = useMemo(() => {
     const itemListItems = displayedSaunas.map((sauna, index) => ({
@@ -216,7 +217,8 @@ export default function CityPage() {
 
     const itemListNode = {
       '@type': 'ItemList',
-      name: `Best Saunas in ${cityFullName}`,
+      '@id': `https://sauna-finder.kommasauna.com/city/${citySlug}#venues`,
+      name: `Saunas in ${cityFullName}`,
       numberOfItems: displayedSaunas.length,
       itemListElement: itemListItems,
     };
@@ -233,9 +235,14 @@ export default function CityPage() {
 
     return {
       '@context': 'https://schema.org',
-      '@graph': [itemListNode, faqPageNode],
+      '@graph': [
+        { '@type': 'CollectionPage', '@id': `https://sauna-finder.kommasauna.com/city/${citySlug}#page`, url: `https://sauna-finder.kommasauna.com/city/${citySlug}`, name: cityTitle, description: cityDescription, mainEntity: { '@id': `https://sauna-finder.kommasauna.com/city/${citySlug}#venues` } },
+        { '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Sauna Finder', item: 'https://sauna-finder.kommasauna.com/' },
+          { '@type': 'ListItem', position: 2, name: cityFullName, item: `https://sauna-finder.kommasauna.com/city/${citySlug}` },
+        ] }, itemListNode, faqPageNode],
     };
-  }, [displayedSaunas, citySlug, cityFullName]);
+  }, [displayedSaunas, citySlug, cityFullName, cityTitle, cityDescription]);
 
   return (
     <>

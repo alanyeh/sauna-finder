@@ -1,3 +1,7 @@
+import { Link } from 'react-router-dom';
+import { saunaPath } from '../lib/saunaRoutes';
+import { isDiscoverableSauna } from '../lib/publicSaunas';
+import { formatCheckedDate } from '../lib/localSearch';
 import CityLocalIntro from './CityLocalIntro';
 import { getCityContent } from '../lib/cityContent';
 import { getCityFullName } from '../lib/cities';
@@ -34,6 +38,7 @@ function FAQItem({ q, a, defaultOpen }) {
 export default function CitySEOContent({ citySlug, saunas }) {
   const content = getCityContent(citySlug);
   const cityFullName = getCityFullName(citySlug);
+  const examples = (content.examples || []).map(id => saunas.find(row => row.id === id && isDiscoverableSauna(row))).filter(Boolean);
 
   return (
     <section className="bg-cream border-t border-light-border">
@@ -60,6 +65,11 @@ export default function CitySEOContent({ citySlug, saunas }) {
             </p>
           ))}
         </div>
+
+        {examples.length > 0 && <nav aria-label="Venues mentioned in this guide" className="mb-8">
+          <h3 className="font-medium mb-3">Explore the venues in this guide</h3>
+          <ul className="space-y-2">{examples.map(sauna => <li key={sauna.id}><Link className="underline text-sm" to={saunaPath(sauna)}>{sauna.name}</Link><span className="block text-sm text-warm-gray">{sauna.address}</span></li>)}</ul>
+        </nav>}
 
         {!isPilotCity(citySlug) && <div className="border border-light-border rounded-sm bg-white p-6 mb-8 md:mb-10">
           <p className="text-xs uppercase tracking-wider text-warm-gray mb-2">
@@ -93,6 +103,11 @@ export default function CitySEOContent({ citySlug, saunas }) {
           ))}
         </div>
 
+        {content.sources && <aside className="mt-8 text-sm" aria-label="Guide sources">
+          <h3 className="font-medium mb-2">Sources and editorial notes</h3>
+          <p className="text-warm-gray">By KOMMA Sauna Finder · Guide sources checked {formatCheckedDate(content.reviewed)}. This guide compares published information; it is not a ranking based on personal visits. Individual listing verification dates may differ.</p>
+          <ul className="mt-3 space-y-2">{content.sources.map(([label, url]) => <li key={url}><a className="underline" href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}</ul>
+        </aside>}
         <CityLocalIntro citySlug={citySlug} saunas={saunas} />
 
 

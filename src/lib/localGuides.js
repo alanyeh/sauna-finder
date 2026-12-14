@@ -4,6 +4,22 @@ import { applyVenueAccess } from './venueAccess.js';
 
 export const LOCAL_GUIDES = [
   {
+    slug: 'manhattan-saunas', city: 'nyc', title: 'Saunas in Manhattan',
+    description: 'Compare Manhattan saunas and bathhouses by neighborhood, admission price, cold plunge and private access. Find addresses and official booking links.',
+    intro: 'Find a sauna in Manhattan without crossing the river. Compare Flatiron bathhouses and studios with East Village banyas, Koreatown spas and downtown options, using the listed address and admission format to plan your visit.',
+    advice: [
+      'In Flatiron, Bathhouse combines saunas and thermal pools in a day-pass visit, while Othership offers scheduled sauna and ice-bath sessions. Choose a flexible bathing visit or a session format before comparing prices.',
+      'Russian & Turkish Baths in the East Village lists individual admission and publishes coed and men-only hours. Session schedules matter when visiting as a group.',
+      'This comparison selects Manhattan addresses from the wider NYC collection. Brooklyn, Queens, New Jersey and Westchester venues remain on the main city map.'
+    ],
+    sources: [
+      ['Bathhouse Flatiron: day passes and amenities', 'https://bathhouse.com/flatiron'],
+      ['Othership Flatiron: sessions and location', 'https://www.othership.us/flatiron'],
+      ['Russian & Turkish Baths: admission and hours', 'https://www.russianturkishbaths.com/hours'],
+    ],
+    reviewed: '2026-12-13',
+  },
+  {
     slug: 'brooklyn-saunas', city: 'nyc', title: 'Saunas in Brooklyn',
     description: 'Compare Brooklyn saunas and bathhouses by neighborhood, listed session prices, cold plunges and access rules. Find addresses and official booking links.',
     intro: 'Brooklyn sauna visits range from large bathhouses to guided sauna sessions and private infrared studios. Start with the neighborhood and the kind of visit you want: a flexible bathing pass, a scheduled group session, or a private appointment.',
@@ -37,6 +53,7 @@ export const LOCAL_GUIDES = [
 export function guidePath(guide) { return `/guides/${guide.slug}`; }
 export function guideMatches(guide, sauna) {
   if (canonicalCitySlug(sauna.city_slug) !== guide.city) return false;
+  if (guide.slug === 'manhattan-saunas') return /,\s*(?:New York|Manhattan|NoHo|Chelsea)\s*,\s*NY\s+10\d{3}\b/i.test(sauna.address || '') && !/Governors Island/i.test(sauna.address || '');
   if (guide.slug === 'brooklyn-saunas') return /\bBrooklyn\s*,\s*(?:NY|New York)\b/i.test(sauna.address || '');
   return (sauna.amenities || []).includes('cold_plunge');
 }
