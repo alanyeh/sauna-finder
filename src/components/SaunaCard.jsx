@@ -47,13 +47,13 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       <div className="listing-content">
         <div className="sauna-card-summary space-y-2.5">
-        <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
-        <div className="min-w-0 flex-1 basis-[180px] space-y-1">
+        <div className="sauna-card-heading flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
+        <div className="sauna-card-name min-w-0 flex-1 basis-[180px] space-y-1">
         <div className="flex items-start justify-between gap-3">
         <h2 className="listing-title">
           <Link to={saunaPath(sauna)} onClick={event => event.stopPropagation()}>{sauna.name}</Link>
         </h2>
-        <div className="flex items-center gap-1 flex-shrink-0 ml-2">
+        {(isAdmin || user) && <div className="flex items-center gap-1 flex-shrink-0 ml-2">
           {isAdmin && (
             <button
               onClick={(e) => {
@@ -81,7 +81,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
               {isFavorite ? '♥' : '♡'}
             </button>
           )}
-        </div>
+        </div>}
       </div>
 
       {/* Type */}
@@ -92,7 +92,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       </div>
 
       {/* Rating and price align with the name and category. */}
-      <div className="ml-auto flex shrink-0 flex-col items-end gap-1 text-right">
+      <div className="sauna-card-meta ml-auto flex shrink-0 flex-col items-end gap-1 text-right">
         {sauna.rating != null && (
           <div className="flex items-center gap-1 text-sm leading-6 whitespace-nowrap">
             <span className="text-accent-blue">★</span>

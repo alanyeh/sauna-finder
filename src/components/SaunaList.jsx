@@ -13,8 +13,8 @@ export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onS
   const pageStart = Math.max(1, Math.min(currentPage - 2, pageCount - 4));
   const pageNumbers = Array.from({ length: Math.min(5, pageCount) }, (_, index) => pageStart + index);
   const scrollContainerRef = useRef(null);
-  const getScrollContainer = useCallback(() => window.innerWidth >= 768 && desktopScrollRef?.current
-    ? desktopScrollRef.current : scrollContainerRef.current, [desktopScrollRef]);
+  const getScrollContainer = useCallback(() => window.innerWidth < 768
+    ? window : desktopScrollRef?.current || scrollContainerRef.current, [desktopScrollRef]);
   const scrollSelectionRef = useRef(null);
   const ignoreScrollUntilRef = useRef(0);
   const scrollTimerRef = useRef(null);

@@ -4,7 +4,7 @@ import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
 import { cityCamera, selectionForCity } from '../lib/mapCamera';
-import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
+import { Component, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
 
@@ -149,7 +149,28 @@ function CityMarker({ citySlug, center, count, label, onClick }) {
   );
 }
 
-export default function SaunaMap({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
+class MapErrorBoundary extends Component {
+  state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  render() {
+    if (this.state.failed) {
+      return <div className="w-full h-full flex items-center justify-center bg-cream p-6 text-center" role="status">
+        <p>The map couldn’t load. You can still browse saunas in list view.</p>
+      </div>;
+    }
+    return this.props.children;
+  }
+}
+
+export default function SaunaMap(props) {
+  return <MapErrorBoundary key={props.citySlug}><SaunaMapContent {...props} /></MapErrorBoundary>;
+}
+
+function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
   const selectedSauna = selectionForCity(requestedSelection, citySlug);
   const dialogRef = useRef(null);
   const [expanded, setExpanded] = useState(false);

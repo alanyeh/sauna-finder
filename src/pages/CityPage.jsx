@@ -63,6 +63,9 @@ export default function CityPage() {
   const [showMapPreview, setShowMapPreview] = useState(false);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   const [mobileView, setMobileView] = useState(() => location.state?.mobileView === 'map' ? 'map' : 'list');
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [mobileView]);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [editingSauna, setEditingSauna] = useState(null);
@@ -255,12 +258,12 @@ export default function CityPage() {
       />
       <h1 className="sr-only">Saunas and Bathhouses in {cityFullName}</h1>
 
-      {/* App panel: full-viewport map/list experience. The document never
-          scrolls — SEO content and footer live inside the list's scroll pane. */}
-      <div className="flex flex-col overflow-hidden" style={{ height: '100dvh' }}>
+      {/* Mobile lists scroll with the document so the header can leave the viewport.
+          Map view and desktop retain their full-viewport panels. */}
+      <div className={`city-page city-page--${mobileView} flex flex-col overflow-hidden`}>
         <Header citySlug={citySlug} setCitySlug={handleCityChange} />
 
-        <div className="relative z-30 shrink-0 flex items-center gap-4 px-4 md:px-6 py-3 border-b border-light-border bg-cream">
+        <div className="city-filter-bar relative z-30 shrink-0 flex items-center gap-4 px-4 md:px-6 py-3 border-b border-light-border bg-cream">
           <div className="shrink-0">
             <CitySelector value={citySlug} onChange={handleCityChange} />
           </div>
@@ -322,6 +325,7 @@ export default function CityPage() {
           </div>
 
           <div className="city-results-map hidden md:flex flex-1">
+            {isDesktop && (
             <ClientOnly>
               <Suspense fallback={<p role="status">Loading map…</p>}>
               <Map
@@ -334,6 +338,7 @@ export default function CityPage() {
               />
               </Suspense>
             </ClientOnly>
+            )}
           </div>
           </div>
           {isDesktop && <div className="city-wide-footer"><BrowseCities /><KommaFooter /></div>}

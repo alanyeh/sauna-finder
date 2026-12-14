@@ -351,6 +351,34 @@
   display: none !important;
 }
 
+.city-page { height: 100dvh; }
+
+/* Adapt to each card's width, including narrow cards beside the desktop map. */
+.listing-content { container-type: inline-size; }
+@container (max-width: 360px) {
+  .sauna-card-heading { flex-direction: column; align-items: stretch; }
+  .sauna-card-name { flex-basis: auto; }
+  .sauna-card-meta {
+    margin-left: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+  }
+}
+
+/* Let mobile list gestures scroll the header and results together. */
+@media (max-width: 767px) {
+  .city-page--list { height: auto; min-height: 100dvh; overflow: visible; }
+  .city-page--list .city-filter-bar { position: sticky; top: 0; }
+  .city-page--list .city-results-list,
+  .city-page--list .city-sidebar { height: auto; }
+  .city-page--list .city-sidebar,
+  .city-page--list .city-list-body,
+  .city-page--list .city-list-scroll { overflow: visible; }
+}
+
 /* One desktop scroll pane puts the native scrollbar at the far right.
    The map occupies a sticky viewport while the full listing column scrolls. */
 @media (min-width: 768px) {
