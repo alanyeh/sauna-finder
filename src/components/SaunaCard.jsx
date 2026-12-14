@@ -111,7 +111,6 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
 
       </div>
 
-      {sauna.neighborhood && <p className="text-xs leading-5 text-warm-gray">{sauna.neighborhood}</p>}
       <AccessDetails sauna={sauna} compact />
 
       {/* Pricing */}
