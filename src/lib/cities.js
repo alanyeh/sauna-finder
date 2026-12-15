@@ -21,6 +21,7 @@ export const CITY_CONFIG = {
   nyc: { slug: 'nyc', label: 'NYC', fullName: 'New York City', country: 'US', center: { lat: 40.68, lng: -73.97 } },
   sf: { slug: 'sf', label: 'SF', fullName: 'San Francisco', country: 'US', center: { lat: 37.77, lng: -122.42 } },
   chicago: { slug: 'chicago', label: 'CHI', fullName: 'Chicago', country: 'US', center: { lat: 41.88, lng: -87.63 } },
+  baltimore: { slug: 'baltimore', label: 'Baltimore', fullName: 'Baltimore', country: 'US', currency: 'USD', center: { lat: 39.283, lng: -76.593 } },
   seattle: { slug: 'seattle', label: 'SEA', fullName: 'Seattle', country: 'US', center: { lat: 47.61, lng: -122.33 } },
   la: { slug: 'la', label: 'LA', fullName: 'Los Angeles', country: 'US', center: { lat: 34.052, lng: -118.291 } },
   'san-diego': { slug: 'san-diego', label: 'SD', fullName: 'San Diego', country: 'US', center: { lat: 32.83, lng: -117.15 } },
