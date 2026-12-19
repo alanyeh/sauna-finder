@@ -1,4 +1,5 @@
 import { formatPriceRange } from '../lib/pricing';
+import { sharingPhoto } from '../lib/saunaImages';
 import { amenityDescriptions } from '../lib/amenities';
 import BrowseCities from '../components/BrowseCities';
 import KommaFooter from '../components/KommaFooter';
@@ -213,7 +214,7 @@ export default function CityPage() {
           geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng },
         }),
         ...(sauna.price && { priceRange: formatPriceRange(sauna.price, sauna.city_slug) }),
-        ...(sauna.photos?.length > 0 && { image: sauna.photos[0] }),
+        ...(sauna.photos?.length > 0 && { image: sharingPhoto(sauna.photos[0]) }),
         ...(sauna.website_url && { sameAs: sauna.website_url }),
       },
     }));
@@ -254,7 +255,7 @@ export default function CityPage() {
         description={cityDescription}
         path={`/city/${citySlug}`}
         jsonLd={cityJsonLd}
-        image={displayedSaunas.find(sauna => sauna.photos?.length)?.photos[0]}
+        image={sharingPhoto(displayedSaunas.find(sauna => sauna.photos?.length)?.photos[0])}
       />
       <h1 className="sr-only">Saunas and Bathhouses in {cityFullName}</h1>
 

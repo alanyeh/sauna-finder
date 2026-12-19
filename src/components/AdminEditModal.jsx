@@ -1,4 +1,5 @@
 import { SAUNA_CATEGORIES, normalizeCategories, publicationIssue, ACCESS_LABELS } from '../lib/saunaQuality';
+import SaunaImage from './SaunaImage';
 import { useState } from 'react';
 import { supabase } from '../supabase';
 import { amenityLabels } from '../lib/amenities';
@@ -627,7 +628,7 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                           : ''
                       }`}
                     >
-                      <img
+                      <SaunaImage sizes="128px"
                         src={url}
                         alt=""
                         className="w-full h-20 object-cover rounded pointer-events-none"

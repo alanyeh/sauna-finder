@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import { CITY_CONFIG } from '../src/lib/cities.js';
 import { saunaPath, saunaRoutes } from '../src/lib/saunaRoutes.js';
 import { isDiscoverableSauna } from '../src/lib/publicSaunas.js';
+import { sharingPhoto } from '../src/lib/saunaImages.js';
 const site = 'https://sauna-finder.kommasauna.com';
 const origin = process.argv[2] || site;
 const local = origin === '--local';
@@ -57,7 +58,7 @@ await Promise.all(Array.from({ length: 8 }, async () => {
         check(business?.name === row.name && business?.url === site + path, 'wrong business schema');
         check(nodes.some(n => n['@type'] === 'BreadcrumbList'), 'missing breadcrumbs');
         check(!business?.aggregateRating, 'third-party ratings in review schema');
-        if (row.photos?.length) check(attr(meta('og:image') || '', 'content') === row.photos[0], 'missing venue sharing image');
+        if (row.photos?.length) check(attr(meta('og:image') || '', 'content') === sharingPhoto(row.photos[0]), 'missing venue sharing image');
       } else if (path.startsWith('/guides/')) {
         const guide = LOCAL_GUIDES.find(item => guidePath(item) === path);
         const expected = guideVenues(guide, rows);

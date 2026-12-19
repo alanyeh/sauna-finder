@@ -23,6 +23,11 @@
       "permanent": true
     },
     {
+      "source": "/photos/:id([a-f0-9]{32})/:width([0-9]+).webp",
+      "destination": "https://sauna-photos.kommasauna.com/:id/:width.webp",
+      "permanent": true
+    },
+    {
       "source": "/city/slc",
       "destination": "/city/park-city",
       "permanent": true

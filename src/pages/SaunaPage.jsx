@@ -1,4 +1,5 @@
 import SaunaImage from '../components/SaunaImage';
+import { sharingPhoto } from '../lib/saunaImages';
 import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import KommaNav from '../components/KommaNav';
@@ -69,7 +70,7 @@ export default function SaunaPage() {
     '@context': 'https://schema.org', '@graph': [
       { '@type': 'LocalBusiness', '@id': `${SITE}${path}#business`, name: sauna.name, url: `${SITE}${path}`, description,
         ...(sauna.address ? { address: sauna.address } : {}),
-        ...(photos.length ? { image: photos } : {}),
+        ...(photos.length ? { image: photos.map(sharingPhoto) } : {}),
         ...(website ? { sameAs: website } : {}),
         geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng } },
       { '@type': 'BreadcrumbList', itemListElement: [
@@ -87,7 +88,7 @@ export default function SaunaPage() {
   }
 
   return <div className="min-h-screen bg-cream">
-    <SEO title={`${sauna.name} — Sauna in ${cityName}`} description={description.slice(0, 160)} path={path} image={photos[0]} jsonLd={jsonLd} />
+    <SEO title={`${sauna.name} — Sauna in ${cityName}`} description={description.slice(0, 160)} path={path} image={sharingPhoto(photos[0])} jsonLd={jsonLd} />
     <div className="sticky top-0 z-30"><KommaNav /></div>
     <main className="site-content-gutter max-w-6xl mx-auto py-8 md:py-10" data-sauna-detail={sauna.id}>
       <nav aria-label="Breadcrumb" className="text-sm leading-6 text-warm-gray flex flex-wrap gap-2 mb-6 md:mb-8">
