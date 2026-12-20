@@ -15,6 +15,7 @@ import CarouselArrowButton from '../components/CarouselArrowButton';
 import SEO from '../components/SEO';
 import { availableCategories, CATEGORY_DESCRIPTIONS } from '../lib/saunaQuality';
 import { orderHomeCities } from '../lib/homeCityOrder';
+import { recentlyAdded } from '../lib/recentlyAdded';
 
 function CategoryGrid({ lat, lng, saunas }) {
   const navigate = useNavigate();
@@ -63,7 +64,7 @@ function CategoryGrid({ lat, lng, saunas }) {
   );
 }
 
-function CityCarousel({ saunas, citySlug }) {
+function SaunaCarousel({ saunas, recent = false }) {
   const dragScroll = useDragScroll();
   const scrollRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -78,18 +79,20 @@ function CityCarousel({ saunas, citySlug }) {
 
   useEffect(() => {
     updateArrows();
+    const observer = new ResizeObserver(updateArrows);
+    observer.observe(scrollRef.current);
+    return () => observer.disconnect();
   }, [saunas, updateArrows]);
 
   const scroll = (direction) => {
     const el = scrollRef.current;
-    if (!el) return;
-    const cardWidth = 296; // 280px card + 16px gap
-    el.scrollBy({ left: direction * cardWidth * 2, behavior: 'smooth' });
+    if (!el || el.children.length < 2) return;
+    const step = el.children[1].offsetLeft - el.children[0].offsetLeft;
+    if (step) el.scrollBy({ left: direction * step * (el.clientWidth >= step * 2 ? 2 : 1), behavior: 'smooth' });
   };
 
   return (
     <div className="relative group/carousel">
-      {/* Arrows — hidden on touch devices via hidden md:flex */}
       {canScrollLeft && (
         <CarouselArrowButton direction="left" onClick={() => scroll(-1)} className="absolute left-2 top-[30%] -translate-y-1/2" aria-label="Scroll left" />
       )}
@@ -101,7 +104,7 @@ function CityCarousel({ saunas, citySlug }) {
         className="drag-scroll flex gap-4 overflow-x-auto pb-2 snap-x snap-proximity scrollbar-hide"
       >
         {saunas.map(sauna => (
-          <HomeSaunaCard key={sauna.id} sauna={sauna} citySlug={citySlug} />
+          <HomeSaunaCard key={sauna.id} sauna={sauna} recent={recent} />
         ))}
       </div>
 
@@ -116,6 +119,7 @@ export default function HomePage() {
   const { saunas, loading } = useSaunaData();
   const location = useGeolocation();
   const { lat, lng } = location;
+  const recentSaunas = useMemo(() => recentlyAdded(saunas), [saunas]);
   const citySections = useMemo(() => {
     const grouped = {};
     saunas.forEach(s => {
@@ -165,6 +169,15 @@ export default function HomePage() {
       {/* Category grid */}
       <CategoryGrid lat={lat} lng={lng} saunas={saunas} />
 
+      {recentSaunas.length > 0 && (
+        <section className="site-content-gutter page-section" aria-labelledby="recently-added-heading">
+          <div className="section-heading-row">
+            <h2 id="recently-added-heading" className="section-heading">Recently added</h2>
+          </div>
+          <SaunaCarousel saunas={recentSaunas} recent />
+        </section>
+      )}
+
       {/* City sections */}
       {citySections.map(city => (
         <section key={city.slug} className="site-content-gutter page-section">
@@ -185,7 +198,7 @@ export default function HomePage() {
             </span>
           </div>
 
-          <CityCarousel saunas={city.saunas} citySlug={city.slug} />
+          <SaunaCarousel saunas={city.saunas} />
         </section>
       ))}
 

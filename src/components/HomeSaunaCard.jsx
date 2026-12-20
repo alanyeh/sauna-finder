@@ -1,18 +1,22 @@
 import SaunaImage from './SaunaImage';
 import { Link } from 'react-router-dom';
 import { venueEvent } from '../lib/finderAnalytics';
+import { getCityFullName } from '../lib/cities';
+import { saunaPath } from '../lib/saunaRoutes';
 
-export default function HomeSaunaCard({ sauna }) {
+export default function HomeSaunaCard({ sauna, recent = false }) {
   const photos = sauna.photos || [];
   const primaryPhoto = photos[0];
   const reviewCount = sauna.rating_count ?? sauna.ratingCount;
+  const subtitle = [recent && getCityFullName(sauna.city_slug), sauna.types?.[0]].filter(Boolean).join(' · ');
+  const trackSelection = () => venueEvent('finder_venue_select', sauna, recent ? 'recently_added' : 'homepage_card');
 
   return (
     <Link
-      to={`/city/${sauna.city_slug}`}
-      state={{ selectedSaunaId: sauna.id }}
-      onClick={() => venueEvent('finder_venue_select', sauna, 'homepage_card')}
-      onAuxClick={event => { if (event.button === 1) venueEvent('finder_venue_select', sauna, 'homepage_card'); }}
+      to={recent ? saunaPath(sauna) : `/city/${sauna.city_slug}`}
+      state={recent ? undefined : { selectedSaunaId: sauna.id }}
+      onClick={trackSelection}
+      onAuxClick={event => { if (event.button === 1) trackSelection(); }}
       className="flex-shrink-0 w-[64vw] sm:w-[40vw] md:w-[280px] lg:w-[280px] snap-start group hover:no-underline"
     >
       <div className="relative w-full aspect-[8/5] md:aspect-[3/2] rounded-none overflow-hidden bg-light-border mb-3 md:mb-4">
@@ -50,9 +54,9 @@ export default function HomeSaunaCard({ sauna }) {
           )}
         </div>
 
-        {sauna.types?.length > 0 && (
+        {subtitle && (
           <p className="text-sm leading-6 text-warm-gray truncate">
-            {sauna.types[0]}
+            {subtitle}
           </p>
         )}
 
