@@ -134,3 +134,23 @@ test('outdoor saunas exclude traditional categories and aliases', () => {
   }
   assert.deepEqual(venueCategories(['Outdoor Sauna', 'Traditional Sauna', 'Gym Sauna']), ['Outdoor Sauna', 'Gym Sauna']);
 });
+
+test('only documented mobile rentals may appear without a map pin', () => {
+  const rental = { ...venue, ...checked, types: ['Mobile Sauna'], lat: null, lng: null,
+    address: 'Denver and suburbs', city_slug: 'denver', website_url: 'https://venue.test/' };
+  assert.equal(publicationIssue(rental), null);
+  assert.equal(isPublicSauna(rental), true);
+  for (const patch of [{ address: '' }, { lat: 39.7 }, { website_url: '' }, { access_policy: 'unknown' },
+    { types: ['Outdoor Sauna'] }, { city_slug: 'all' }, { sauna_source_url: '' }]) {
+    assert.equal(isPublicSauna({ ...rental, ...patch }), false);
+  }
+});
+
+test('the 2027 Sauna Village disappears after its final Minneapolis date', t => {
+  const event = { ...venue, id: 1180 };
+  t.mock.method(Date, 'now', () => Date.parse('2027-02-01T05:59:59Z'));
+  assert.equal(isPublicSauna(event), true);
+  Date.now.mock.mockImplementation(() => Date.parse('2027-02-01T06:00:00Z'));
+  assert.equal(isPublicSauna(event), false);
+  assert.equal(isPublicSauna(venue), true);
+});

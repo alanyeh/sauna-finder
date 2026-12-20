@@ -24,7 +24,7 @@ export const CATEGORY_ALIASES = {
   'Modern Wellness Club': 'Spa & Wellness', 'Hotel Spa': 'Spa & Wellness', 'Resort': 'Spa & Wellness',
 };
 export const SAUNA_CATEGORIES = [
-  'Modern Sauna', 'Traditional Bathhouse', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Spa & Wellness', 'Gym Sauna',
+  'Modern Sauna', 'Traditional Bathhouse', 'Korean Spa', 'Infrared Sauna', 'Japanese Sauna', 'Outdoor Sauna', 'Mobile Sauna', 'Spa & Wellness', 'Gym Sauna',
 ];
 export const normalizeCategory = type => CATEGORY_ALIASES[type] || type;
 export const CATEGORY_DESCRIPTIONS = {
@@ -33,6 +33,7 @@ export const CATEGORY_DESCRIPTIONS = {
   'Modern Sauna': 'Contemporary sauna studios offering private, guided or social sauna sessions.',
   'Traditional Bathhouse': 'Traditional bathing experiences, including Russian banyas, Turkish hammams, and Finnish and Nordic saunas.',
   'Infrared Sauna': 'Venues offering infrared sauna sessions, where infrared panels warm the body directly.',
+  'Mobile Sauna': 'Saunas delivered to a location you arrange with the operator.',
   'Outdoor Sauna': 'Sauna experiences in outdoor settings, including floating saunas, beachside cabins and sauna gardens. An outdoor lounge alone does not qualify.',
 };
 export const normalizeCategories = types => [...new Set((types || []).map(normalizeCategory))];
@@ -89,9 +90,17 @@ export function distanceKm(a, b) {
   const x = Math.sin(rad(a.lat-b.lat)/2)**2 + Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(rad(a.lng-b.lng)/2)**2;
   return 6371 * 2 * Math.asin(Math.sqrt(Math.min(1,x)));
 }
+export function isMobileSauna(sauna) {
+  return sauna.types?.includes('Mobile Sauna') === true;
+}
 export function locationIssue(sauna, maxKm = 150) {
   const city = CITY_CONFIG[canonicalCitySlug(sauna.city_slug)];
   if (!city || sauna.city_slug === 'all') return 'Unsupported city';
+  if (isMobileSauna(sauna)) {
+    if (sauna.lat != null || sauna.lng != null) return 'Mobile rentals need a service area without a map pin';
+    return sauna.address?.trim() && validSource(sauna.website_url) && hasConfirmedPublicAccess(sauna)
+      ? null : 'Mobile rentals need a service area, booking website and confirmed public access';
+  }
   const distance = distanceKm(sauna, city.center);
   if (!Number.isFinite(distance)) return 'Missing or invalid coordinates';
   if (city.bounds) {
@@ -110,7 +119,12 @@ export function publicationIssue(sauna) {
   if (isHotelSauna(sauna) && !hasConfirmedPublicAccess(sauna)) return 'Hotels need confirmed non-guest sauna access, with a source URL and checked date';
   return null;
 }
+// One-off events expire at local midnight after their final session.
+// https://thegreatnorthernfestival.com/sauna-village/
+const EVENT_ENDS = { 1180: Date.parse('2027-02-01T00:00:00-06:00') };
+
 export function isPublicSauna(sauna) {
+  if (Date.now() >= EVENT_ENDS[sauna.id]) return false;
   if ((sauna.listing_status || 'active') !== 'active' || sauna.duplicate_of) return false;
   if (locationIssue(sauna)) return false;
   return !isHotelSauna(sauna) || hasConfirmedPublicAccess(sauna);

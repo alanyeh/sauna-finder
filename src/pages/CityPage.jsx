@@ -1,3 +1,4 @@
+import { isMobileSauna } from '../lib/saunaQuality';
 import { formatPriceRange } from '../lib/pricing';
 import { sharingPhoto } from '../lib/saunaImages';
 import { amenityDescriptions } from '../lib/amenities';
@@ -111,6 +112,10 @@ export default function CityPage() {
     const selectedSaunaId = location.state?.selectedSaunaId;
     if (selectedSaunaId && saunas.length > 0) {
       const sauna = saunas.find(s => s.id === selectedSaunaId);
+      if (sauna && isMobileSauna(sauna)) {
+        navigate(saunaPath(sauna), { replace: true });
+        return;
+      }
       if (sauna) {
         setSelectedSauna(sauna);
         setShowMapPreview(true);
@@ -209,7 +214,9 @@ export default function CityPage() {
         url: `https://sauna-finder.kommasauna.com${saunaPath(sauna)}`,
         name: sauna.name,
         description: sauna.description || `${sauna.types?.[0] || 'Sauna'} in ${cityFullName}`,
-        address: { '@type': 'PostalAddress', streetAddress: sauna.address },
+        ...(isMobileSauna(sauna) ? { areaServed: sauna.address } : {
+          address: { '@type': 'PostalAddress', streetAddress: sauna.address },
+        }),
         ...(sauna.lat && sauna.lng && {
           geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng },
         }),

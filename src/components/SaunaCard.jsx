@@ -1,3 +1,4 @@
+import { isMobileSauna } from '../lib/saunaQuality';
 import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange, previewPrice } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
@@ -170,7 +171,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             </svg>
           </a>
         )}
-        {sauna.address && (
+        {sauna.address && !isMobileSauna(sauna) && (
           <a
             {...venueActionProps('directions', sauna, 'list_card')} href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
             target="_blank"

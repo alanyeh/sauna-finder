@@ -22,7 +22,7 @@ import { writeFile, mkdir } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { config as loadDotenv } from 'dotenv'
-import { isPublicSauna } from '../src/lib/saunaQuality.js'
+import { isMobileSauna, isPublicSauna } from '../src/lib/saunaQuality.js'
 import { createClient } from '@supabase/supabase-js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -70,7 +70,7 @@ const seenPlaceIds = new Map()
 for (const s of saunas) {
   if (!s.name) errors.push(`row id=${s.id} has no name`)
   if (!s.city_slug) warnings.push(`"${s.name}" (id=${s.id}) has no city_slug — it will not appear on any city page`)
-  if (s.lat == null || s.lng == null) warnings.push(`"${s.name}" (id=${s.id}) is missing lat/lng — it will not appear on the map`)
+  if (!isMobileSauna(s) && (s.lat == null || s.lng == null)) warnings.push(`"${s.name}" (id=${s.id}) is missing lat/lng — it will not appear on the map`)
   if (s.place_id) {
     const prior = seenPlaceIds.get(s.place_id)
     if (prior) errors.push(`duplicate place_id ${s.place_id}: "${prior.name}" (id=${prior.id}) and "${s.name}" (id=${s.id})`)

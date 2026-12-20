@@ -9,7 +9,7 @@ import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { useSaunaData } from '../contexts/SaunaDataContext';
 import { getCityFullName } from '../lib/cities';
 import { saunaIdFromSlug, saunaPath } from '../lib/saunaRoutes';
-import { validSource } from '../lib/saunaQuality';
+import { isMobileSauna, validSource } from '../lib/saunaQuality';
 import { amenityLabels } from '../lib/amenities';
 import AccessDetails from '../components/AccessDetails';
 import SEO from '../components/SEO';
@@ -62,6 +62,7 @@ export default function SaunaPage() {
   const reviewCount = Number(sauna.rating_count ?? sauna.ratingCount);
   const rating = Number(sauna.rating);
   const hasRating = rating > 0 && rating <= 5 && reviewCount > 0;
+  const mobileRental = isMobileSauna(sauna);
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${sauna.name} ${sauna.address || ''}`)}${sauna.place_id ? `&query_place_id=${encodeURIComponent(sauna.place_id)}` : ''}`;
   const hours = (sauna.hours || '').split(/,\s*(?=(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday):)|\n/).filter(Boolean);
   const checked = sauna.sauna_checked_at && Number.isFinite(Date.parse(sauna.sauna_checked_at))
@@ -69,10 +70,13 @@ export default function SaunaPage() {
   const jsonLd = {
     '@context': 'https://schema.org', '@graph': [
       { '@type': 'LocalBusiness', '@id': `${SITE}${path}#business`, name: sauna.name, url: `${SITE}${path}`, description,
-        ...(sauna.address ? { address: sauna.address } : {}),
+        ...(mobileRental ? { areaServed: sauna.address } : {
+          address: sauna.address,
+          geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng },
+        }),
         ...(photos.length ? { image: photos.map(sharingPhoto) } : {}),
         ...(website ? { sameAs: website } : {}),
-        geo: { '@type': 'GeoCoordinates', latitude: sauna.lat, longitude: sauna.lng } },
+      },
       { '@type': 'BreadcrumbList', itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Sauna Finder', item: SITE },
         { '@type': 'ListItem', position: 2, name: cityName, item: `${SITE}/city/${citySlug}` },
@@ -117,17 +121,19 @@ export default function SaunaPage() {
             {sauna.pricing_options?.length ? <ul className="divide-y divide-light-border">{sauna.pricing_options.map((option, i) => <li key={i} className="py-3 text-base flex justify-between gap-4">
               <span>{option.duration || 'Admission'}{option.description && <span className="block text-sm text-warm-gray mt-1">{option.description}</span>}</span>
               <span className="shrink-0">{formatPrice(option.price, citySlug, option.currency)}</span>
-            </li>)}</ul> : <p className="text-base text-warm-gray">Admission prices are not listed yet.</p>}
-            <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included with the venue before visiting.</p>
+            </li>)}</ul> : <p className="text-base text-warm-gray">{mobileRental ? 'Contact the operator for a rental quote.' : 'Admission prices are not listed yet.'}</p>}
+            <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included before booking.</p>
           </section>
           {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} target="_blank" rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
         </div>
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
-          <section><h2 className="content-heading">Plan your visit</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
+          <section><h2 className="content-heading">{mobileRental ? 'Service area' : 'Plan your visit'}</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
             {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} target="_blank" rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
-            <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
-            <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
+            {!mobileRental && <>
+              <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
+              <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
+            </>}
           </div>
           <section><h2 className="content-heading">Hours</h2>{hours.length ? <ul className="text-sm text-warm-gray leading-6 space-y-1">{hours.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="body-copy text-warm-gray">Check the official website for hours.</p>}</section>
         </aside>
