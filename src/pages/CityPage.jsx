@@ -62,6 +62,7 @@ export default function CityPage() {
 
   const [showFilters, setShowFilters] = useState(false);
   const [selectedSauna, setSelectedSauna] = useState(null);
+  const [hoveredId, setHoveredId] = useState(null);
   const [showMapPreview, setShowMapPreview] = useState(false);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
   const [mobileView, setMobileView] = useState(() => location.state?.mobileView === 'map' ? 'map' : 'list');
@@ -129,7 +130,7 @@ export default function CityPage() {
     if (selectedSaunaId) {
       window.history.replaceState({}, '');
     }
-  }, [location.state?.selectedSaunaId, saunas]);
+  }, [location.state?.selectedSaunaId, saunas, navigate]);
 
   const {
     neighborhood,
@@ -157,6 +158,12 @@ export default function CityPage() {
     return filteredSaunas.filter((s) => favorites.includes(s.id));
   }, [filteredSaunas, showFavoritesOnly, favorites]);
 
+  const hoveredSauna = hoveredId && displayedSaunas.find(sauna => String(sauna.id) === hoveredId);
+  const clearHover = () => setHoveredId(null);
+  const highlightCard = event => {
+    setHoveredId(event.target.closest('[data-sauna-id]')?.dataset.saunaId ?? null);
+  };
+
   const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
   const quickFilters = [
     ['cold_plunge', 'Cold Plunge'], ['dry_sauna', 'Dry Sauna'],
@@ -183,16 +190,18 @@ export default function CityPage() {
     setShowAddSaunaModal(true);
   };
 
-  const handleSaunaSelect = (sauna, { source = 'click' } = {}) => {
+  const handleSaunaSelect = sauna => {
+    clearHover();
     setSelectedSauna(sauna);
-    setShowMapPreview(Boolean(sauna) && source === 'click');
+    setShowMapPreview(Boolean(sauna));
     // On mobile list view, switch to map view when a sauna is tapped
-    if (source === 'click' && sauna && mobileView === 'list' && window.innerWidth < 768) {
+    if (sauna && mobileView === 'list' && window.innerWidth < 768) {
       setMobileView('map');
     }
   };
 
   const handleCityChange = (newSlug) => {
+    clearHover();
     setSelectedSauna(null);
     setShowMapPreview(false);
     trackFinderEvent('finder_city_select', { city: newSlug, placement: 'city_page' });
@@ -287,9 +296,20 @@ export default function CityPage() {
           </div>
           </div>
         </div>
-        <div ref={resultsScrollRef} className="city-results flex flex-col flex-1 min-h-0">
+        <div ref={resultsScrollRef} className="city-results flex flex-col flex-1 min-h-0" onScroll={clearHover}>
           <div className="city-results-browse flex flex-col md:flex-row flex-1 min-h-0">
-          <div className="city-results-list flex flex-col flex-1 h-full md:h-auto">
+          <div
+            className="city-results-list flex flex-col flex-1 h-full md:h-auto"
+            onPointerMove={event => {
+              // Scrolling beneath a stationary cursor can fire pointerenter on another card.
+              if (isDesktop && event.pointerType === 'mouse' && !event.buttons) highlightCard(event);
+            }}
+            onPointerLeave={clearHover}
+            onFocus={event => {
+              if (isDesktop && event.target.matches(':focus-visible')) highlightCard(event);
+            }}
+            onBlur={clearHover}
+          >
             <Sidebar
               desktopScrollRef={resultsScrollRef}
               showFilters={showFilters}
@@ -338,6 +358,7 @@ export default function CityPage() {
               <Suspense fallback={<p role="status">Loading map…</p>}>
               <Map
                 saunas={displayedSaunas}
+                hoveredSauna={hoveredSauna}
                 selectedSauna={selectedSauna}
                 showPreview={showMapPreview}
                 onSaunaSelect={handleSaunaSelect}

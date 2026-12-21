@@ -3,7 +3,7 @@ import SaunaCard from './SaunaCard';
 import WhatToBring from './WhatToBring';
 import { isPilotCity } from '../lib/finderShop';
 
-export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onSaunaSelect, user, toggleFavorite, isFavorite, onScroll, isAdmin, onEditSauna, citySlug, children, intro }) {
+export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onSaunaSelect, user, toggleFavorite, isFavorite, isAdmin, onEditSauna, citySlug, children, intro }) {
   const pageSize = 12;
   const resultsKey = `${citySlug}:${saunas.map(sauna => sauna.id).join(',')}`;
   const [pagination, setPagination] = useState({ key: resultsKey, page: 1 });
@@ -15,29 +15,14 @@ export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onS
   const scrollContainerRef = useRef(null);
   const getScrollContainer = useCallback(() => window.innerWidth < 768
     ? window : desktopScrollRef?.current || scrollContainerRef.current, [desktopScrollRef]);
-  const scrollSelectionRef = useRef(null);
-  const ignoreScrollUntilRef = useRef(0);
-  const scrollTimerRef = useRef(null);
-
-  useEffect(() => () => clearTimeout(scrollTimerRef.current), [saunas]);
-
   // Jump back to the top of the list when switching cities — cross-city links
   // at the end of the SEO content would otherwise land mid-list.
   useEffect(() => {
-    clearTimeout(scrollTimerRef.current);
-    scrollSelectionRef.current = null;
-    ignoreScrollUntilRef.current = performance.now() + 1000;
     getScrollContainer()?.scrollTo(0, 0);
   }, [resultsKey, getScrollContainer]);
 
   useEffect(() => {
-    if (selectedSauna?.id === scrollSelectionRef.current) {
-      scrollSelectionRef.current = null;
-      return;
-    }
     if (!selectedSauna || !scrollContainerRef.current) return;
-    clearTimeout(scrollTimerRef.current);
-    ignoreScrollUntilRef.current = performance.now() + 1000;
     const selectedIndex = saunas.findIndex(sauna => sauna.id === selectedSauna.id);
     if (selectedIndex >= 0 && Math.floor(selectedIndex / pageSize) + 1 !== currentPage) {
       setPagination({ key: resultsKey, page: Math.floor(selectedIndex / pageSize) + 1 });
@@ -47,66 +32,16 @@ export default function SaunaList({ desktopScrollRef, saunas, selectedSauna, onS
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }, [selectedSauna, currentPage, resultsKey, saunas]);
 
-  const handleScroll = (e) => {
-    if (onScroll) {
-      onScroll(e.target.scrollTop);
-    }
-    clearTimeout(scrollTimerRef.current);
-    if (!onSaunaSelect || window.innerWidth < 768 || performance.now() < ignoreScrollUntilRef.current) return;
-    scrollTimerRef.current = setTimeout(() => {
-      const container = getScrollContainer();
-      if (!container) return;
-      const bounds = container.getBoundingClientRect();
-      const focusY = bounds.top + Math.min(180, bounds.height / 3);
-      let closest = null;
-      let closestDistance = Infinity;
-      for (const card of container.querySelectorAll('[data-sauna-id]')) {
-        const rect = card.getBoundingClientRect();
-        if (rect.bottom <= bounds.top || rect.top >= bounds.bottom) continue;
-        const sauna = saunas.find(item => String(item.id) === card.dataset.saunaId);
-        if (!sauna || sauna.lat == null || sauna.lng == null) continue;
-        const distance = Math.abs((rect.top + rect.bottom) / 2 - focusY);
-        if (distance < closestDistance) {
-          closest = sauna;
-          closestDistance = distance;
-        }
-      }
-      if (closest && closest.id !== selectedSauna?.id) {
-        scrollSelectionRef.current = closest.id;
-        onSaunaSelect(closest, { source: 'scroll' });
-      }
-    }, 120);
-  };
-
   const changePage = page => {
-    clearTimeout(scrollTimerRef.current);
-    ignoreScrollUntilRef.current = performance.now() + 1000;
     onSaunaSelect?.(null);
     setPagination({ key: resultsKey, page });
     getScrollContainer()?.scrollTo({ top: 0, behavior: 'instant' });
     scrollContainerRef.current?.focus({ preventScroll: true });
   };
 
-  const resumeScrollSelection = () => { ignoreScrollUntilRef.current = 0; };
-
-  useEffect(() => {
-    const panel = desktopScrollRef?.current;
-    if (!panel) return;
-    panel.addEventListener('scroll', handleScroll);
-    panel.addEventListener('wheel', resumeScrollSelection, { passive: true });
-    panel.addEventListener('pointerdown', resumeScrollSelection);
-    panel.addEventListener('keydown', resumeScrollSelection);
-    return () => {
-      panel.removeEventListener('scroll', handleScroll);
-      panel.removeEventListener('wheel', resumeScrollSelection);
-      panel.removeEventListener('pointerdown', resumeScrollSelection);
-      panel.removeEventListener('keydown', resumeScrollSelection);
-    };
-  });
-
   return (
     <div className="city-list-body flex flex-col flex-1 bg-cream overflow-hidden">
-      <div className="city-list-scroll flex-1 overflow-y-auto scrollbar-hide" ref={scrollContainerRef} tabIndex={-1} aria-label="Sauna results" onScroll={handleScroll} onWheel={resumeScrollSelection} onTouchStart={resumeScrollSelection} onPointerDown={resumeScrollSelection} onKeyDown={resumeScrollSelection}>
+      <div className="city-list-scroll flex-1 overflow-y-auto scrollbar-hide" ref={scrollContainerRef} tabIndex={-1} aria-label="Sauna results">
         {intro}
         {saunas.length === 0 ? (
           <div className="px-7 py-10 text-center text-warm-gray">

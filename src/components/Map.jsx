@@ -14,7 +14,7 @@ const MAP_ID = 'sauna_finder_map';
 // APIs in the Google Cloud Console. Set in .env.local (and Vercel env vars).
 const GOOGLE_MAPS_API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 
-function MapController({ selectedSauna, cityCenter, citySlug }) {
+function MapController({ selectedSauna, hoverPosition, cityCenter, citySlug }) {
   const map = useMap();
 
   useEffect(() => {
@@ -44,6 +44,19 @@ function MapController({ selectedSauna, cityCenter, citySlug }) {
     }
   }, [selectedSauna, map, citySlug, cityCenter]);
 
+  useEffect(() => {
+    if (!map || !hoverPosition) return;
+    const { lat, lng } = hoverPosition;
+    // Highlight immediately, but only pan for a sustained hover outside the usable map area.
+    const timer = setTimeout(() => {
+      map.panToBounds(
+        { north: lat, south: lat, east: lng, west: lng },
+        { top: 72, right: 88, bottom: 56, left: 48 },
+      );
+    }, 180);
+    return () => clearTimeout(timer);
+  }, [map, hoverPosition]);
+
   return null;
 }
 
@@ -65,7 +78,7 @@ function MapControls({ expanded, onToggleExpand }) {
   </div>;
 }
 
-function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow, showPreview }) {
+function SaunaMarker({ sauna, isSelected, highlighted, onClick, disableInfoWindow, showPreview }) {
   const handleClick = useCallback(() => {
     onClick(sauna);
   }, [onClick, sauna]);
@@ -78,11 +91,11 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow, showPrevie
     <>
       <AdvancedMarker
         title={sauna.name}
-        zIndex={isSelected ? 1000 : 1}
+        zIndex={highlighted ? 1000 : 1}
         position={{ lat: sauna.lat, lng: sauna.lng }}
         onClick={handleClick}
       >
-        <div className={`sauna-map-dot ${isSelected ? 'is-highlighted' : ''}`} />
+        <div className={`sauna-map-dot ${highlighted ? 'is-highlighted' : ''}`} />
       </AdvancedMarker>
 
       {isSelected && showPreview && !disableInfoWindow && (
@@ -131,14 +144,15 @@ function SaunaMarker({ sauna, isSelected, onClick, disableInfoWindow, showPrevie
 const CITY_CENTERS = Object.fromEntries(Object.entries(CITY_CONFIG).map(([slug, city]) => [slug, city.center]));
 const CITY_LABELS = Object.fromEntries(Object.entries(CITY_CONFIG).map(([slug, city]) => [slug, city.fullName]));
 
-function CityMarker({ citySlug, center, count, label, onClick }) {
+function CityMarker({ citySlug, center, count, label, highlighted, onClick }) {
   return (
     <AdvancedMarker
       position={center}
+      zIndex={highlighted ? 1000 : 1}
       onClick={() => onClick(citySlug)}
     >
       <div className="flex flex-col items-center cursor-pointer group">
-        <div className="w-10 h-10 rounded-full bg-accent-blue text-white flex items-center justify-center text-sm font-bold border-2 border-white shadow-lg group-hover:scale-110 transition-transform">
+        <div className={`w-10 h-10 rounded-full text-white flex items-center justify-center text-sm font-bold border-2 border-white shadow-lg transition-transform ${highlighted ? 'scale-125 bg-[#007bb8] ring-4 ring-accent-blue/25' : 'bg-accent-blue group-hover:scale-110'}`}>
           {count}
         </div>
         <span className="mt-1 text-xs font-medium text-charcoal bg-white/90 px-2 py-0.5 rounded shadow-sm">
@@ -170,8 +184,12 @@ export default function SaunaMap(props) {
   return <MapErrorBoundary key={props.citySlug}><SaunaMapContent {...props} /></MapErrorBoundary>;
 }
 
-function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
+function SaunaMapContent({ saunas, selectedSauna: requestedSelection, hoveredSauna, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
   const selectedSauna = selectionForCity(requestedSelection, citySlug);
+  const showCities = citySlug === 'all' && !selectedSauna;
+  const hoveredPin = hoveredSauna?.lat != null && hoveredSauna.lng != null ? hoveredSauna : null;
+  const hoverPosition = showCities ? CITY_CENTERS[hoveredSauna?.city_slug] : hoveredPin;
+  const highlightedId = hoveredPin?.id ?? selectedSauna?.id;
   const dialogRef = useRef(null);
   const [expanded, setExpanded] = useState(false);
   const toggleExpand = () => {
@@ -245,8 +263,8 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSel
         gestureHandling="greedy"
         onClick={() => onSaunaSelect(null)}
       >
-        <MapController selectedSauna={selectedSauna} cityCenter={center} citySlug={citySlug} />
-        {citySlug === 'all' && cityCounts && !selectedSauna ? (
+        <MapController selectedSauna={selectedSauna} hoverPosition={hoverPosition} cityCenter={center} citySlug={citySlug} />
+        {showCities ? (
           Object.entries(cityCounts).map(([slug, count]) => (
             CITY_CENTERS[slug] && (
               <CityMarker
@@ -255,6 +273,7 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSel
                 center={CITY_CENTERS[slug]}
                 count={count}
                 label={CITY_LABELS[slug] || slug}
+                highlighted={hoveredSauna?.city_slug === slug}
                 onClick={onCityClick || (() => {})}
               />
             )
@@ -265,6 +284,7 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSel
               key={sauna.id}
               sauna={sauna}
               isSelected={selectedSauna?.id === sauna.id}
+              highlighted={highlightedId === sauna.id}
               onClick={sauna => {
                 if (sauna) venueEvent('finder_venue_select', sauna, 'map_pin');
                 onSaunaSelect(sauna);
