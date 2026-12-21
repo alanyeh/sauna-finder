@@ -137,6 +137,7 @@ function SaunaMarker({ sauna, isSelected, highlighted, onClick, disableInfoWindo
                 {sauna.rating != null && <span className="shrink-0 text-[13px] whitespace-nowrap"><span className="text-accent-blue">★</span> {sauna.rating}{reviewCount != null && <span className="text-charcoal"> ({reviewCount.toLocaleString()})</span>}</span>}
               </div>
               {sauna.types?.length > 0 && <p className="text-sm text-charcoal mb-2">{sauna.types.join(', ')}</p>}
+              {sauna.opening_notice && <p className="text-sm font-medium mb-2">{sauna.opening_notice}</p>}
               {sauna.access_policy && sauna.access_policy !== 'unknown' && sauna.access_policy !== 'public' && <p className="text-xs text-charcoal mb-2">{ACCESS_LABELS[sauna.access_policy]}</p>}
               {sauna.address && <p className="font-sans text-xs leading-5 text-charcoal mt-2">{sauna.address}</p>}
             </div>

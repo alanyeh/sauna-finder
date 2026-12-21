@@ -9,6 +9,8 @@ export function normalizeSaunaCity(sauna) {
 }
 
 export const CITY_CONFIG = {
+  'portland-ct': { slug: 'portland-ct', label: 'Portland, CT', fullName: 'Portland, Connecticut', country: 'US', currency: 'USD', center: { lat: 41.579, lng: -72.642 }, zoom: 13 },
+  scotrun: { slug: 'scotrun', label: 'Scotrun, PA', fullName: 'Scotrun, Pennsylvania', country: 'US', currency: 'USD', center: { lat: 41.081, lng: -75.340 }, zoom: 13 },
   alaska: { slug: 'alaska', label: 'Alaska', fullName: 'Alaska', country: 'US', currency: 'USD', center: { lat: 62.2, lng: -149.3 }, zoom: 6, bounds: { south: 51, north: 72, west: 172, east: -129 } },
 
   'santa-fe': { slug: 'santa-fe', label: 'Santa Fe', fullName: 'Santa Fe', country: 'US', currency: 'USD', center: { lat: 35.718, lng: -105.89 } },

@@ -101,6 +101,7 @@ export default function SaunaPage() {
       <div className="flex flex-wrap justify-between gap-4 mb-6 md:mb-8">
         <div className="space-y-3"><p className="text-sm uppercase tracking-widest text-warm-gray">{sauna.neighborhood || cityName}</p>
           <h1 className="font-serif text-[32px] sm:text-[44px] leading-tight">{sauna.name}</h1>
+          {sauna.opening_notice && <p className="text-base font-medium">{sauna.opening_notice}</p>}
           <p className="text-base text-warm-gray">{(sauna.types || []).join(' · ')}</p>
           {sauna.bathingStyles?.length > 0 && <p className="text-sm text-warm-gray">{sauna.bathingStyles.join(' · ')}</p>}
           {hasRating && <p className="text-base"><span className="text-accent-blue">★</span> {rating} <span className="text-warm-gray">({reviewCount.toLocaleString('en-US')} Google reviews)</span></p>}

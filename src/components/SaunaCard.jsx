@@ -113,6 +113,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       </div>
 
       <AccessDetails sauna={sauna} compact />
+      {sauna.opening_notice && <p className="text-sm font-medium">{sauna.opening_notice}</p>}
 
       {/* Pricing */}
       {priceSummary && (

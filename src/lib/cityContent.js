@@ -11,6 +11,14 @@
 // specific venues whose details may go stale.
 
 export const CITY_CONTENT = {
+  'portland-ct': {
+    intro: ['Portland sits on the Connecticut River across from Middletown. At Brownstone Quarry, Yora Nordic Spa brings together saunas, steam rooms and pools overlooking the old quarry cliffs.'],
+    faqs: [{ q: 'Where is the Nordic spa in Portland?', a: 'Yora Nordic Spa Brownstone is at 311 Brownstone Avenue in Portland, Connecticut. Its published hydrotherapy passes start at $125 per person.' }],
+  },
+  scotrun: {
+    intro: ['Scotrun is in the Pocono Mountains of northeastern Pennsylvania. Elysian Nordic Spa plans to offer adults-only thermal bathing on 32 wooded acres.'],
+    faqs: [{ q: 'When does Elysian Nordic Spa plan to open?', a: 'The operator has announced spring 2027 for its Scotrun opening. Its official site carries opening updates.' }],
+  },
   london: {
     intro: [
       'Explore London sauna experiences, from outdoor and rooftop saunas to traditional banyas and social sauna studios. Find venues across Hackney, Shoreditch, Peckham, Brixton, Canary Wharf, Walthamstow and beyond. Check each venue’s address and booking page before travelling.',
@@ -109,6 +117,7 @@ export const CITY_CONTENT = {
     ],
   },
   nyc: {
+    dayTrips: [1262, 1263],
     examples: [1, 5, 8],
     intro: [
       "Compare New York City saunas by neighborhood and visit format: a bathhouse day pass, a scheduled sauna and cold-plunge session, or a private infrared appointment. Manhattan options span Flatiron, Koreatown, the East Village and downtown; Brooklyn listings include Williamsburg, Greenpoint and southern Brooklyn.",

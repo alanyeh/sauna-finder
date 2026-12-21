@@ -59,6 +59,7 @@ export default function HomeSaunaCard({ sauna, recent = false }) {
             {subtitle}
           </p>
         )}
+        {sauna.opening_notice && <p className="text-sm text-charcoal">{sauna.opening_notice}</p>}
 
       </div>
     </Link>

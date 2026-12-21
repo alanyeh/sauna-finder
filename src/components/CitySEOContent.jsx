@@ -38,6 +38,7 @@ function FAQItem({ q, a, defaultOpen }) {
 export default function CitySEOContent({ citySlug, saunas }) {
   const content = getCityContent(citySlug);
   const cityFullName = getCityFullName(citySlug);
+  const dayTrips = (content.dayTrips || []).map(id => saunas.find(row => row.id === id && isDiscoverableSauna(row))).filter(Boolean);
   const examples = (content.examples || []).map(id => saunas.find(row => row.id === id && isDiscoverableSauna(row))).filter(Boolean);
 
   return (
@@ -52,6 +53,13 @@ export default function CitySEOContent({ citySlug, saunas }) {
         </aside>
       )}
       <div className="sidebar-gutter py-8 md:py-10">
+        {dayTrips.length > 0 && <nav aria-label="Nordic spa day trips" className="mb-8">
+          <h2 className="content-heading">Nordic spa day trips from {cityFullName}</h2>
+          <ul className="space-y-3">{dayTrips.map(sauna => <li key={sauna.id}>
+            <Link className="underline" to={saunaPath(sauna)}>{sauna.name}</Link>
+            <p className="text-sm text-warm-gray">{getCityFullName(sauna.city_slug)} · {sauna.opening_notice}</p>
+          </li>)}</ul>
+        </nav>}
         <h2 className="content-heading">
           About the Sauna Scene in {cityFullName}
         </h2>
