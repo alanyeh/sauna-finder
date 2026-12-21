@@ -1,4 +1,4 @@
-import { ACCESS_LABELS } from '../lib/saunaQuality';
+import { ACCESS_LABELS, isMobileSauna } from '../lib/saunaQuality';
 import { saunaPath } from '../lib/saunaRoutes';
 import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
@@ -198,6 +198,18 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, onSaunaSel
     });
     return counts;
   }, [saunas, citySlug]);
+
+  if (citySlug !== 'all' && saunas.length > 0 && saunas.every(isMobileSauna)) {
+    return (
+      <section className="flex h-full w-full items-center justify-center bg-cream p-6 text-center">
+        <div className="max-w-sm">
+          <h2 className="section-heading">Mobile saunas in {CITY_LABELS[citySlug]}</h2>
+          <p className="my-3 text-sm text-warm-gray">Locations vary by booking or event. Check with the operator for the address.</p>
+          {saunas.map(sauna => <Link className="block py-2 underline" key={sauna.id} to={saunaPath(sauna)}>{sauna.name}</Link>)}
+        </div>
+      </section>
+    );
+  }
 
   if (!GOOGLE_MAPS_API_KEY) {
     return (
