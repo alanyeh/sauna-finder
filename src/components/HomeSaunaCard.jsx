@@ -1,4 +1,4 @@
-import SaunaImage from './SaunaImage';
+import SaunaImage, { PhotoCredit } from './SaunaImage';
 import { Link } from 'react-router-dom';
 import { venueEvent } from '../lib/finderAnalytics';
 import { getCityFullName } from '../lib/cities';
@@ -34,6 +34,7 @@ export default function HomeSaunaCard({ sauna, recent = false }) {
             No photo
           </div>
         )}
+        <PhotoCredit src={primaryPhoto} overlay />
       </div>
 
       <div className="space-y-0.5">

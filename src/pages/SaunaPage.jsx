@@ -1,4 +1,4 @@
-import SaunaImage from '../components/SaunaImage';
+import SaunaImage, { PhotoCredit } from '../components/SaunaImage';
 import { sharingPhoto } from '../lib/saunaImages';
 import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
@@ -21,6 +21,7 @@ function Gallery({ photos, name }) {
   if (!photos.length) return null;
   return <section aria-label={`Photos of ${name}`} className="mb-8 md:mb-10">
     <SaunaImage widths={[640, 960, 1280]} sizes="(max-width: 1023px) 100vw, 1152px" src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full aspect-[3/2] sm:aspect-video max-h-[560px] object-cover rounded-none bg-light-border" fetchPriority="high" />
+    <PhotoCredit src={photos[index]} />
     {photos.length > 1 && <div className="flex gap-3 overflow-x-auto pt-4 pb-1">
       {photos.map((photo, i) => <button key={`${photo}-${i}`} onClick={() => setIndex(i)} aria-label={`Show photo ${i + 1}`} aria-pressed={index === i}
         className={`shrink-0 border-2 p-1 ${index === i ? 'border-charcoal' : 'border-transparent'}`}>

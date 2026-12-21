@@ -1,4 +1,4 @@
-import SaunaImage from './SaunaImage';
+import SaunaImage, { PhotoCredit } from './SaunaImage';
 import { useState, useRef } from 'react';
 import CarouselArrowButton from './CarouselArrowButton';
 
@@ -85,6 +85,7 @@ export default function PhotoCarousel({ photos, alt = 'Sauna', sizes = '(max-wid
         decoding="async"
         draggable={false}
       />
+      <PhotoCredit src={photos[currentIndex]} overlay />
 
       {photos.length > 1 && (
         <>
