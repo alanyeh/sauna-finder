@@ -1,6 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { recentlyAdded } from '../../src/lib/recentlyAdded.js';
+import { newNycSaunas, recentlyAdded } from '../../src/lib/recentlyAdded.js';
+
+test('NYC row takes the newest city listings after excluding nearby suburbs', () => {
+  const venues = [
+    'New York, NY 10011', 'Brooklyn, NY 11217', 'Flushing, NY 11354, USA',
+    'Hastings-on-Hudson, NY 10706', 'Fort Lee, NJ 07024',
+  ].map((address, id) => ({ id, city_slug: 'nyc', address, created_at: `2026-12-0${id + 1}` }));
+  assert.deepEqual(newNycSaunas(venues, 2).map(v => v.id), [2, 1]);
+});
 
 test('latest listings span cities, ignoring edits and preserving the source order', () => {
   const venues = [

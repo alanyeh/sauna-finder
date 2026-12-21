@@ -15,7 +15,7 @@ import CarouselArrowButton from '../components/CarouselArrowButton';
 import SEO from '../components/SEO';
 import { availableCategories, CATEGORY_DESCRIPTIONS } from '../lib/saunaQuality';
 import { orderHomeCities } from '../lib/homeCityOrder';
-import { recentlyAdded } from '../lib/recentlyAdded';
+import { newNycSaunas, recentlyAdded } from '../lib/recentlyAdded';
 
 function CategoryGrid({ lat, lng, saunas }) {
   const navigate = useNavigate();
@@ -138,9 +138,11 @@ export default function HomePage() {
       .filter(([, items]) => items.length >= 3)
       .map(([slug, items]) => ({
         slug,
-        fullName: getCityFullName(slug),
+        heading: slug === 'nyc' ? 'New Saunas in NYC' : `Popular Saunas in ${getCityFullName(slug)}`,
         // The city page has the full list; keep homepage DOM/image work bounded.
-        saunas: items.sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, CARDS_PER_CITY),
+        saunas: slug === 'nyc'
+          ? newNycSaunas(items, CARDS_PER_CITY)
+          : items.sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, CARDS_PER_CITY),
         totalCount: items.length,
       })), { lat, lng });
   }, [saunas, lat, lng]);
@@ -190,8 +192,8 @@ export default function HomePage() {
               to={`/city/${city.slug}`}
               className="min-w-0"
             >
-              <h2 id={`city-${city.slug}-heading`} className="section-heading">
-                Popular Saunas in {city.fullName}
+              <h2 id={`city-${city.slug}-heading`} className="section-heading text-balance">
+                {city.heading}
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="ml-1 inline-block size-5 -translate-y-0.5 md:size-6">
                   <path d="m9 5 7 7-7 7" />
                 </svg>
