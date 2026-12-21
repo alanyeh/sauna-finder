@@ -47,15 +47,14 @@ function MapController({ selectedSauna, hoverPosition, cityCenter, citySlug }) {
   useEffect(() => {
     if (!map || !hoverPosition) return;
     const { lat, lng } = hoverPosition;
-    // Highlight immediately, but only pan for a sustained hover outside the usable map area.
+    // Let the highlight appear immediately without zooming past cards as the pointer moves.
     const timer = setTimeout(() => {
-      map.panToBounds(
-        { north: lat, south: lat, east: lng, west: lng },
-        { top: 72, right: 88, bottom: 56, left: 48 },
-      );
-    }, 180);
+      const targetZoom = citySlug === 'all' && !selectedSauna ? 8 : 15;
+      map.panTo({ lat, lng });
+      if (map.getZoom() < targetZoom) map.setZoom(targetZoom);
+    }, 250);
     return () => clearTimeout(timer);
-  }, [map, hoverPosition]);
+  }, [map, hoverPosition, citySlug, selectedSauna]);
 
   return null;
 }
