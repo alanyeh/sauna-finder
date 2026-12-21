@@ -64,7 +64,10 @@ function CategoryGrid({ lat, lng, saunas }) {
   );
 }
 
-function SaunaCarousel({ saunas, recent = false }) {
+const CITIES_PER_PAGE = 4;
+const CARDS_PER_CITY = 8;
+
+function SaunaCarousel({ saunas, recent = false, children }) {
   const dragScroll = useDragScroll();
   const scrollRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -73,7 +76,7 @@ function SaunaCarousel({ saunas, recent = false }) {
   const updateArrows = useCallback(() => {
     const el = scrollRef.current;
     if (!el) return;
-    setCanScrollLeft(el.scrollLeft > 0);
+    setCanScrollLeft(el.scrollLeft > 1);
     setCanScrollRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 1);
   }, []);
 
@@ -92,26 +95,27 @@ function SaunaCarousel({ saunas, recent = false }) {
   };
 
   return (
-    <div className="relative group/carousel">
-      {canScrollLeft && (
-        <CarouselArrowButton direction="left" onClick={() => scroll(-1)} className="absolute left-2 top-[30%] -translate-y-1/2" aria-label="Scroll left" />
-      )}
-
+    <>
+      <div className="site-content-gutter section-heading-row flex-nowrap">
+        {children}
+        {(canScrollLeft || canScrollRight) && (
+          <div className="flex shrink-0 gap-1">
+            <CarouselArrowButton direction="left" variant="header" disabled={!canScrollLeft} onClick={() => scroll(-1)} aria-label="Scroll left" />
+            <CarouselArrowButton direction="right" variant="header" disabled={!canScrollRight} onClick={() => scroll(1)} aria-label="Scroll right" />
+          </div>
+        )}
+      </div>
       <div
         ref={scrollRef}
         {...dragScroll}
         onScroll={updateArrows}
-        className="drag-scroll flex gap-4 overflow-x-auto pb-2 snap-x snap-proximity scrollbar-hide"
+        className="site-content-gutter drag-scroll flex gap-4 overflow-x-auto pb-2 snap-x snap-proximity scroll-ps-[max(2.5rem,var(--site-gutter))] scrollbar-hide"
       >
         {saunas.map(sauna => (
           <HomeSaunaCard key={sauna.id} sauna={sauna} recent={recent} />
         ))}
       </div>
-
-      {canScrollRight && (
-        <CarouselArrowButton direction="right" onClick={() => scroll(1)} className="absolute right-2 top-[30%] -translate-y-1/2" aria-label="Scroll right" />
-      )}
-    </div>
+    </>
   );
 }
 
@@ -119,6 +123,7 @@ export default function HomePage() {
   const { saunas, loading } = useSaunaData();
   const location = useGeolocation();
   const { lat, lng } = location;
+  const [visibleCities, setVisibleCities] = useState(CITIES_PER_PAGE);
   const recentSaunas = useMemo(() => recentlyAdded(saunas), [saunas]);
   const citySections = useMemo(() => {
     const grouped = {};
@@ -135,7 +140,7 @@ export default function HomePage() {
         slug,
         fullName: getCityFullName(slug),
         // The city page has the full list; keep homepage DOM/image work bounded.
-        saunas: items.sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, 12),
+        saunas: items.sort((a, b) => (b.rating || 0) - (a.rating || 0)).slice(0, CARDS_PER_CITY),
         totalCount: items.length,
       })), { lat, lng });
   }, [saunas, lat, lng]);
@@ -170,37 +175,46 @@ export default function HomePage() {
       <CategoryGrid lat={lat} lng={lng} saunas={saunas} />
 
       {recentSaunas.length > 0 && (
-        <section className="site-content-gutter page-section" aria-labelledby="recently-added-heading">
-          <div className="section-heading-row">
+        <section className="page-section" aria-labelledby="recently-added-heading">
+          <SaunaCarousel saunas={recentSaunas} recent>
             <h2 id="recently-added-heading" className="section-heading">Recently added</h2>
-          </div>
-          <SaunaCarousel saunas={recentSaunas} recent />
+          </SaunaCarousel>
         </section>
       )}
 
       {/* City sections */}
-      {citySections.map(city => (
-        <section key={city.slug} className="site-content-gutter page-section">
-          <div className="section-heading-row">
+      {citySections.slice(0, visibleCities).map(city => (
+        <section key={city.slug} className="page-section" aria-labelledby={`city-${city.slug}-heading`}>
+          <SaunaCarousel saunas={city.saunas}>
             <Link
               to={`/city/${city.slug}`}
-              className="group flex items-center gap-2 min-w-0"
+              className="min-w-0"
             >
-              <h2 className="section-heading">
+              <h2 id={`city-${city.slug}-heading`} className="section-heading">
                 Popular Saunas in {city.fullName}
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="ml-1 inline-block size-5 -translate-y-0.5 md:size-6">
+                  <path d="m9 5 7 7-7 7" />
+                </svg>
               </h2>
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="h-5 w-5 md:h-6 md:w-6 shrink-0 -translate-y-[2px] text-charcoal">
-                <path d="m9 5 7 7-7 7" />
-              </svg>
             </Link>
-            <span className="text-sm text-warm-gray hidden sm:block flex-shrink-0">
+            <span className="ml-auto text-sm text-warm-gray hidden sm:block flex-shrink-0">
               {city.totalCount} Sauna{city.totalCount !== 1 ? 's' : ''}
             </span>
-          </div>
-
-          <SaunaCarousel saunas={city.saunas} />
+          </SaunaCarousel>
         </section>
       ))}
+
+      {visibleCities < citySections.length && (
+        <div className="flex justify-center pt-2 pb-8">
+          <button
+            type="button"
+            className="ui-button"
+            onClick={() => setVisibleCities(count => count + CITIES_PER_PAGE)}
+          >
+            Show more cities
+          </button>
+        </div>
+      )}
 
       <BrowseCities />
 
