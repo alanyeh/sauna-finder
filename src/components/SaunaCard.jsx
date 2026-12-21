@@ -1,4 +1,4 @@
-import { isMobileSauna } from '../lib/saunaQuality';
+import { isMobileSauna, validSource } from '../lib/saunaQuality';
 import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPrice, formatPriceRange, previewPrice } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
@@ -157,13 +157,12 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             <path d="M5 12h14m-5-5 5 5-5 5" />
           </svg>
         </Link>
-        {sauna.website_url && (
+        {validSource(sauna.website_url) && (
           <a
             {...venueActionProps('website', sauna, 'list_card')} href={sauna.website_url}
-            target="_blank"
             rel="noopener noreferrer"
             className="sauna-card-action"
-            aria-label={`Visit ${sauna.name}'s website (opens in a new tab)`}
+            aria-label={`Visit ${sauna.name}'s website`}
           >
             Website
             <svg aria-hidden="true" className="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
@@ -174,10 +173,9 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
         {sauna.address && !isMobileSauna(sauna) && (
           <a
             {...venueActionProps('directions', sauna, 'list_card')} href={`https://maps.google.com/?q=${encodeURIComponent(sauna.name + ', ' + sauna.address)}`}
-            target="_blank"
             rel="noopener noreferrer"
             className="sauna-card-action"
-            aria-label={`Directions to ${sauna.name} on Google Maps (opens in a new tab)`}
+            aria-label={`Directions to ${sauna.name} on Google Maps`}
           >
             Directions
           </a>

@@ -1,3 +1,4 @@
+import { validSource } from '../lib/saunaQuality';
 import { venueActionProps } from '../lib/finderAnalytics';
 import { formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
@@ -173,10 +174,9 @@ export default function BottomSheet({
 
           {/* CTA buttons */}
           <div className="flex gap-2 mt-3">
-            {sauna.website_url && (
+            {validSource(sauna.website_url) && (
               <a
                 {...venueActionProps('website', sauna, 'map_sheet')} href={sauna.website_url}
-                target="_blank"
                 rel="noopener noreferrer"
                 className="ui-button flex-1"
               >
@@ -185,7 +185,6 @@ export default function BottomSheet({
             )}
             <a
               {...venueActionProps('directions', sauna, 'map_sheet')} href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(sauna.name + ' ' + sauna.address)}`}
-              target="_blank"
               rel="noopener noreferrer"
               className="ui-button ui-button-primary flex-1"
             >

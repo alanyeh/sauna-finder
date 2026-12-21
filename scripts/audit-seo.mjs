@@ -5,6 +5,7 @@ import { CITY_CONFIG } from '../src/lib/cities.js';
 import { saunaPath, saunaRoutes } from '../src/lib/saunaRoutes.js';
 import { isDiscoverableSauna } from '../src/lib/publicSaunas.js';
 import { sharingPhoto } from '../src/lib/saunaImages.js';
+import { validSource } from '../src/lib/saunaQuality.js';
 const site = 'https://sauna-finder.kommasauna.com';
 const origin = process.argv[2] || site;
 const local = origin === '--local';
@@ -56,6 +57,15 @@ await Promise.all(Array.from({ length: 8 }, async () => {
       if (row) {
         const business = nodes.find(n => n['@type'] === 'LocalBusiness');
         check(business?.name === row.name && business?.url === site + path, 'wrong business schema');
+        // In-app browsers may ignore links that request a new window.
+        const actions = [...html.matchAll(/<a\b([^>]*)>(Visit official website|Access details|View source|Get directions) ↗<\/a>/g)];
+        for (const [, attributes, label] of actions) {
+          check(validSource(attr(attributes, 'href')), `missing destination for ${label}`);
+          check((attr(attributes, 'target') || '_self') === '_self', `${label} requires a new window`);
+        }
+        if (validSource(row.website_url)) {
+          check(actions.some(([, , label]) => label === 'Visit official website'), 'missing official website link');
+        }
         check(nodes.some(n => n['@type'] === 'BreadcrumbList'), 'missing breadcrumbs');
         check(!business?.aggregateRating, 'third-party ratings in review schema');
         if (row.photos?.length) check(attr(meta('og:image') || '', 'content') === sharingPhoto(row.photos[0]), 'missing venue sharing image');

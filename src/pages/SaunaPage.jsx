@@ -124,14 +124,14 @@ export default function SaunaPage() {
             </li>)}</ul> : <p className="text-base text-warm-gray">{mobileRental ? 'Contact the operator for a rental quote.' : 'Admission prices are not listed yet.'}</p>}
             <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included before booking.</p>
           </section>
-          {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} target="_blank" rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
+          {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
         </div>
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
           <section><h2 className="content-heading">{mobileRental ? 'Service area' : 'Plan your visit'}</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
-            {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} target="_blank" rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
+            {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
             {!mobileRental && <>
-              <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} target="_blank" rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
+              <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
               <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>
             </>}
           </div>
