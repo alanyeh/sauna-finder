@@ -2,17 +2,11 @@
 
 December 20, 2026 · [Publication report and live links](listings.md) · [Original shortlist](candidates.csv)
 
-We added 44 candidates to the directory database. [Kindled](https://www.kindledcommunitysauna.com/find-us) has two park locations, giving us 45 records. Of those, 43 are public and two await confirmation of opening. The publication report takes precedence over the initial research notes below.
+We added 44 candidates to the directory database. [Kindled](https://www.kindledcommunitysauna.com/find-us) has two park locations, giving us 45 records. After the photo review, 39 are public, four are hidden and two await confirmation of opening. The publication report takes precedence over the initial research notes below.
 
-## Next search
+## Five-state follow-up
 
-Prioritize modern social saunas, bathhouses and traditional heat. Start with these leads, which are separate from this release.
-
-1. California — [California Sauna Club](https://www.californiasauna.club/) in San Luis Obispo and Morro Bay
-2. New York — [KOS Floating Sauna](https://www.kossauna.com/) on Saratoga Lake
-3. Minnesota — [SweetDrip Sauna Haus](https://www.sweetdripsauna.com/bookings) in Rochester
-4. Florida — [The Studio Sauna](https://www.thestudiosauna.com/st-petersburg) in St. Petersburg
-5. Utah — [Utah Lake Sauna](https://www.utahlakesauna.com/) near Provo
+The [follow-up search](five-state-search.csv) covers 40 leads, including 27 shortlisted for their equipment, access details and photo samples. The [release report](five-state-release.md) links the 27 published listings and 16 repaired galleries. The 13 leads flagged for follow-up remain unpublished. We checked names, operator domains and available street addresses against 685 directory records. The PLUNJ matches were other branches. For pending leads, confirm the current booking calendar, host and image permissions before publication.
 
 ## Initial research
 

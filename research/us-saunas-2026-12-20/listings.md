@@ -2,14 +2,18 @@
 
 December 20, 2026 · [Directory](https://sauna-finder.kommasauna.com/) · [Research](README.md)
 
-The release added 43 listings and 28 destinations, bringing the directory to 437 public listings across 60 destinations. We checked the live listing pages, all 29 affected city pages, the homepage and the sitemap. Every new public listing has at least one photo. Some multi-location operators use shared galleries, so a photo may show another branch.
+The original release added 43 listings. After editorial review, four were hidden, leaving 39 from this batch and 433 across 60 destinations. We checked the updated homepage, the three affected city pages, the public data file, the sitemap and the four retired links. Some multi-location operators use shared galleries, so a photo may show another branch.
+
+## Hidden after photo review
+
+Both Kindled Community Sauna locations (Tenney Park and Grand Crossing Park), Jalu Bathhouse and Russian Banya DFW are off the public directory. Their records remain available for review of location-specific photos and equipment.
 
 ## Awaiting opening confirmation
 
 - [Montana Sauna Co.](https://www.montanasauna.co/) — Permanent site opening date is unconfirmed. Pop-up booking currently redirects to the vendor homepage. Recheck before publication.
 - [Atlanta Sauna Club](https://atlantasaunaclub.com/progress) — Waitlist only. Recheck opening and street address in spring 2027.
 
-## Locations with map pins (39)
+## Locations with map pins (35)
 
 | Listing | Address | Photos | Access |
 |---|---|---:|---|
@@ -27,7 +31,6 @@ The release added 43 listings and 28 destinations, bringing the directory to 437
 | [Sauna Cleveland at Murray Hill](https://sauna-finder.kommasauna.com/city/cleveland/sauna/sauna-cleveland-at-murray-hill-1211) | 2026 Murray Hill Rd, Cleveland, OH 44106 | 1 | Choose a one-hour slot at Murray Hill. No session on December 21, 2026. [Source](https://saunacleveland.com/murray-hill) |
 | [LÖ-LU Sauna](https://sauna-finder.kommasauna.com/city/columbus/sauna/lo-lu-sauna-1210) | 1408 S 4th St, Columbus, OH 43207 | 3 | Book a two-hour community session or contact the operator for a private party. [Source](https://lo-lu.com/book/) |
 | [Evolve Social Wellness Dallas](https://sauna-finder.kommasauna.com/city/dallas/sauna/evolve-social-wellness-dallas-1202) | 5400 E Mockingbird Ln #113, Dallas, TX 75206 | 1 | Walk in for an all-access day pass. [Source](https://evolvesowell.com/dallas/) |
-| [Russian Banya DFW](https://sauna-finder.kommasauna.com/city/dallas/sauna/russian-banya-dfw-1229) | 2515 E Rosemeade Pkwy, Suite 401, Carrollton, TX 75007 | 1 | Check the current admission and bathing policies before visiting. [Source](https://voyagedallas.com/interview/community-highlights-meet-michael-uspenski-of-russian-banya-of-dallas/) |
 | [Immersion Sauna + Cold Plunge — North Fargo](https://sauna-finder.kommasauna.com/city/fargo/sauna/immersion-sauna-cold-plunge-north-fargo-1198) | 1445 1st Ave N, Fargo, ND 58102 | 2 | Reserve the North Fargo studio on 1st Avenue. Single sessions are available. [Source](https://www.immersionsauna.com/memberships) |
 | [Immersion Sauna + Cold Plunge — South Fargo](https://sauna-finder.kommasauna.com/city/fargo/sauna/immersion-sauna-cold-plunge-south-fargo-1199) | 6172 51st Ave S, Fargo, ND 58104 | 2 | Choose the South Fargo location on 51st Avenue when booking. [Source](https://www.immersionsauna.com/memberships) |
 | [South Woods](https://sauna-finder.kommasauna.com/city/fayetteville/sauna/south-woods-1218) | 17097 Lake Sequoyah Dr, Fayetteville, AR 72701 | 3 | Individual sauna passes are available independently of overnight stays. Follow the booking instructions for the entrance. [Source](https://southwoodsnwa.com/sauna/) |
@@ -36,10 +39,7 @@ The release added 43 listings and 28 destinations, bringing the directory to 437
 | [Sauna Social at Gather 22](https://sauna-finder.kommasauna.com/city/indianapolis/sauna/sauna-social-at-gather-22-1212) | 22 E 22nd St, Indianapolis, IN 46202 | 3 | Social and private sessions are available on scheduled dates. Confirm the host location before arrival. [Source](https://www.gather22.com/service-page/social-hour-1) |
 | [PLUNJ Las Vegas](https://sauna-finder.kommasauna.com/city/las-vegas/sauna/plunj-las-vegas-1220) | 7210 W Lake Mead Blvd Ste 7&8, Las Vegas, NV 89128 | 2 | Book a drop-in session or choose a membership. [Source](https://www.plunj.co/locations/lasvegas) |
 | [Buck Creek Outdoor Sauna](https://sauna-finder.kommasauna.com/city/lawrence/sauna/buck-creek-outdoor-sauna-1201) | 1978 Buck Creek Rd, Perry, KS 66073 | 3 | Reserve the sauna for your group through the booking calendar. [Source](https://buckcreekoutdoors.com/about.html) |
-| [Jalu Bathhouse](https://sauna-finder.kommasauna.com/city/lawrence/sauna/jalu-bathhouse-1230) | 2095 E 1550 Rd, Lawrence, KS 66044 | 3 | Book the entire bathhouse by appointment for yourself, a couple or a small group. [Source](https://www.jalubathhouse.com/bookings) |
 | [Lost in Float](https://sauna-finder.kommasauna.com/city/lincoln/sauna/lost-in-float-1200) | 8244 Northern Lights Drive Ste 112, Lincoln, NE 68505 | 1 | A single sauna visit is available without a membership. [Source](https://lostinfloat.com/sauna/) |
-| [Kindled Community Sauna at Grand Crossing Park](https://sauna-finder.kommasauna.com/city/madison/sauna/kindled-community-sauna-at-grand-crossing-park-1234) | 6320 Inland Wy, Monona, WI 53713 | 2 | Reserve a shared seat in Monona or contact Kindled for a private group. [Source](https://www.kindledcommunitysauna.com/find-us) |
-| [Kindled Community Sauna at Tenney Park](https://sauna-finder.kommasauna.com/city/madison/sauna/kindled-community-sauna-at-tenney-park-1232) | 402 N Thornton Ave, Madison, WI 53703 | 2 | Check winter dates and select Tenney Park on the reservation page. [Source](https://www.kindledcommunitysauna.com/find-us) |
 | [Madison Saunas at Wingra Boats](https://sauna-finder.kommasauna.com/city/madison/sauna/madison-saunas-at-wingra-boats-1209) | 824 Knickerbocker St, Madison, WI 53711 | 3 | Choose a community seat or a private session during the 2026–27 winter season. [Source](https://madisonsaunas.com/) |
 | [Framework Wedgewood-Houston](https://sauna-finder.kommasauna.com/city/nashville/sauna/framework-wedgewood-houston-1213) | 1411 4th Ave S, Nashville, TN 37210 | 3 | Single sessions include locker room access and towels. Private rooms have separate rates. [Source](https://www.joinframework.com/wedgewoodhouston-flagship) |
 | [Lolu East Nashville](https://sauna-finder.kommasauna.com/city/nashville/sauna/lolu-east-nashville-1214) | 807B Main St, Nashville, TN 37206 | 3 | Book a single session or a separate private suite. [Source](https://www.lolulife.com/faq) |
