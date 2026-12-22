@@ -2,7 +2,9 @@
 
 Launch: November 30, 2026. Pilot routes: `/city/toronto`, `/city/seattle`, `/city/sf`.
 
-The reusable WhatToBring note appears after venue four only when at least five filtered venues remain. Pilot guides suppress their bottom promotion. Other guides retain the bottom promotion with the current Komma collection destination. Header Shop and footer Shop Komma carry placement-specific tags on pilot guides only.
+The reusable WhatToBring note appears after venue four only when at least five filtered venues remain. Pilot guides suppress their bottom promotion. Other guides retain the bottom promotion linking to the Komma homepage. Header Shop and footer Shop Komma carry placement-specific tags on pilot guides only.
+
+Since December 22, finder shop links open the Komma homepage. Pilot city and placement tags continue to identify referrals.
 
 ## Tracking
 
@@ -33,3 +35,30 @@ Order attribution remains unverified: the connected store was confirmed, but an 
 ## Verification
 
 Browser checks cover all three cities at 1440px and 390px: exactly one note after four venue cards, fifth card next, tagged header/inline/footer destinations, suppression on short filtered results, restoration after clearing filters, and ordinary CTA navigation. A nonpilot guide retains its bottom promotion and has no inline note. GA4 collect requests were intercepted during automated tests to avoid adding test events; one inline click generated exactly one shop event with city and placement.
+
+## Toronto single-visit release
+
+For the Toronto release on December 22, use the first 28 complete days (December 23, 2026 through January 19, 2027). Measure the percentage of Toronto guide sessions with a subsequent Toronto operator website or booking click. Report completed sessions and the reporting timezone. Directions, shop visits and booking completions are separate outcomes.
+
+For a GA4 event export, use the query below with the property's export dataset substituted for `PROJECT.DATASET`. The day of the first qualifying guide view determines inclusion. Read the following day's events to cover visits spanning midnight. Without an event export, use GA4 session segments scoped to the Toronto guide and outbound actions, and disclose if event order cannot be enforced.
+
+```sql
+WITH events AS (
+  SELECT user_pseudo_id,
+    (SELECT value.int_value FROM UNNEST(event_params) WHERE key = 'ga_session_id') AS session_id,
+    event_date, event_timestamp, event_name
+  FROM `PROJECT.DATASET.events_*`
+  WHERE _TABLE_SUFFIX BETWEEN '20261223' AND '20270120'
+    AND event_name IN ('finder_guide_view', 'finder_website_click', 'finder_booking_click')
+    AND (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'city') = 'toronto'
+    AND user_pseudo_id IS NOT NULL
+), sessions AS (
+  SELECT user_pseudo_id, session_id,
+    MIN(IF(event_name = 'finder_guide_view' AND event_date <= '20270119', event_timestamp, NULL)) AS guide_time,
+    MAX(IF(event_name IN ('finder_website_click', 'finder_booking_click'), event_timestamp, NULL)) AS outbound_time
+  FROM events WHERE session_id IS NOT NULL GROUP BY user_pseudo_id, session_id
+)
+SELECT COUNT(*) AS guide_sessions, COUNTIF(outbound_time >= guide_time) AS outbound_sessions,
+  100 * SAFE_DIVIDE(COUNTIF(outbound_time >= guide_time), COUNT(*)) AS outbound_percent
+FROM sessions WHERE guide_time IS NOT NULL;
+```

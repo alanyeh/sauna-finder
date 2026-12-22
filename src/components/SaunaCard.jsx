@@ -9,7 +9,8 @@ import PhotoCarousel from './PhotoCarousel';
 
 export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggleFavorite, isAdmin, onEdit }) {
   const navigate = useNavigate();
-  const priceSummary = previewPrice(sauna.pricing_options);
+  const priceSummary = sauna.single_visit || previewPrice(sauna.pricing_options);
+  const hasBooking = validSource(sauna.booking_url);
   const path = saunaPath(sauna);
   const openDetails = event => {
     if (event.defaultPrevented || event.target.closest('a, button, input, select, textarea') || window.getSelection()?.toString()) return;
@@ -105,7 +106,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             )}
           </div>
         )}
-        {sauna.price && <div className="text-sm leading-5 font-medium text-charcoal">
+        {sauna.price && !sauna.single_visit && <div className="text-sm leading-5 font-medium text-charcoal">
           {formatPriceRange(sauna.price, sauna.city_slug)}
         </div>}
       </div>
@@ -119,6 +120,7 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
       {priceSummary && (
         <p className="sauna-card-pricing text-sm leading-5 text-warm-gray">
           {priceSummary.from && 'From '}{formatPrice(priceSummary.price, sauna.city_slug, priceSummary.currency)}
+          {priceSummary.basis && ` ${priceSummary.basis}`}
           {priceSummary.duration && ` · ${priceSummary.duration}`}
         </p>
       )}
@@ -158,14 +160,14 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             <path d="M5 12h14m-5-5 5 5-5 5" />
           </svg>
         </Link>
-        {validSource(sauna.website_url) && (
+        {(hasBooking || validSource(sauna.website_url)) && (
           <a
-            {...venueActionProps('website', sauna, 'list_card')} href={sauna.website_url}
+            {...venueActionProps(hasBooking ? 'booking' : 'website', sauna, 'list_card')} href={hasBooking ? sauna.booking_url : sauna.website_url}
             rel="noopener noreferrer"
             className="sauna-card-action"
-            aria-label={`Visit ${sauna.name}'s website`}
+            aria-label={hasBooking ? `View sessions at ${sauna.name}` : `Visit ${sauna.name}'s website`}
           >
-            Website
+            {hasBooking ? 'View sessions' : 'Website'}
             <svg aria-hidden="true" className="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7 17 17 7M7 7h10v10" />
             </svg>

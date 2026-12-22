@@ -1,6 +1,7 @@
 import SaunaImage, { PhotoCredit } from '../components/SaunaImage';
 import { sharingPhoto } from '../lib/saunaImages';
 import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
+import { formatCheckedDate } from '../lib/localSearch';
 import { formatPrice, formatPriceRange } from '../lib/pricing';
 import KommaNav from '../components/KommaNav';
 import KommaFooter from '../components/KommaFooter';
@@ -121,9 +122,12 @@ export default function SaunaPage() {
             {(!sauna.access_policy || sauna.access_policy === 'unknown') && <p className="text-base text-warm-gray mb-3">Check with the venue for booking and access requirements.</p>}
             {sauna.gender_policy && <p className="text-base mb-3">{sauna.gender_policy}</p>}
             {sauna.pricing_options?.length ? <ul className="divide-y divide-light-border">{sauna.pricing_options.map((option, i) => <li key={i} className="py-3 text-base flex justify-between gap-4">
-              <span>{option.duration || 'Admission'}{option.description && <span className="block text-sm text-warm-gray mt-1">{option.description}</span>}</span>
-              <span className="shrink-0">{formatPrice(option.price, citySlug, option.currency)}</span>
+              <span>{option.duration || 'Admission'}{option.description && <span className="block text-sm text-warm-gray mt-1">{option.description}</span>}{validSource(option.booking_url) && <a {...venueActionProps('booking', sauna, 'admission_option')} href={option.booking_url} className="block text-sm underline">View sessions ↗</a>}</span>
+              <span className="text-right">{formatPrice(option.price, citySlug, option.currency)}{option.basis && <span className="block text-sm text-warm-gray">{option.basis}</span>}</span>
             </li>)}</ul> : <p className="text-base text-warm-gray">{mobileRental ? 'Contact the operator for a rental quote.' : 'Admission prices are not listed yet.'}</p>}
+            {sauna.single_visit && <p className="text-sm text-warm-gray mt-3">
+              Price checked {formatCheckedDate(sauna.single_visit.checked_at)} · <a className="underline" {...venueActionProps('website', sauna, 'price_source')} href={sauna.single_visit.source_url}>Operator pricing ↗</a>
+            </p>}
             <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included before booking.</p>
           </section>
           {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
@@ -131,7 +135,8 @@ export default function SaunaPage() {
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
           <section><h2 className="content-heading">{mobileRental ? 'Service area' : 'Plan your visit'}</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
           <div className="flex flex-col gap-3">
-            {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} rel="noopener noreferrer" className="ui-button ui-button-primary text-center">Visit official website ↗</a>}
+            {validSource(sauna.booking_url) && <a {...venueActionProps('booking', sauna, 'detail_page')} href={sauna.booking_url} rel="noopener noreferrer" className="ui-button ui-button-primary text-center">View sessions ↗</a>}
+            {website && <a {...venueActionProps('website', sauna, 'detail_page')} href={website} rel="noopener noreferrer" className={`ui-button text-center ${sauna.booking_url ? '' : 'ui-button-primary'}`}>Visit official website ↗</a>}
             {!mobileRental && <>
               <a {...venueActionProps('directions', sauna, 'detail_page')} href={mapsUrl} rel="noopener noreferrer" className="ui-button text-center">Get directions ↗</a>
               <Link to={`/city/${citySlug}`} state={{ selectedSaunaId: sauna.id }} className="text-sm underline text-center">Show on city map</Link>

@@ -14,6 +14,9 @@ const amenities = [
 ];
 
 export default function Filters({
+  toronto,
+  singleVisitOnly,
+  setSingleVisitOnly,
   neighborhoods,
   neighborhood,
   setNeighborhood,
@@ -47,6 +50,7 @@ export default function Filters({
 
   // Temporary state for pending changes
   const [tempNeighborhood, setTempNeighborhood] = useState(neighborhood);
+  const [tempSingleVisit, setTempSingleVisit] = useState(singleVisitOnly);
   const [tempPrice, setTempPrice] = useState(price);
   const [tempAmenities, setTempAmenities] = useState(selectedAmenities);
   const [tempTypes, setTempTypes] = useState(selectedTypes);
@@ -57,11 +61,12 @@ export default function Filters({
   useEffect(() => {
     setTempNeighborhood(neighborhood);
     setTempPrice(price);
+    setTempSingleVisit(singleVisitOnly);
     setTempAmenities(selectedAmenities);
     setTempTypes(selectedTypes);
     setTempShowFavorites(showFavoritesOnly);
     setTempSortBy(sortBy);
-  }, [neighborhood, price, selectedAmenities, selectedTypes, showFavoritesOnly, sortBy]);
+  }, [neighborhood, singleVisitOnly, price, selectedAmenities, selectedTypes, showFavoritesOnly, sortBy]);
 
   const handleToggleTempAmenity = (amenity) => {
     setTempAmenities(prev =>
@@ -82,6 +87,7 @@ export default function Filters({
   const handleApply = () => {
     setNeighborhood(tempNeighborhood);
     setPrice(tempPrice);
+    setSingleVisitOnly(tempSingleVisit);
     setShowFavoritesOnly(tempShowFavorites);
     setSortBy(tempSortBy);
 
@@ -116,6 +122,7 @@ export default function Filters({
     // Reset temp state to current filters
     setTempNeighborhood(neighborhood);
     setTempPrice(price);
+    setTempSingleVisit(singleVisitOnly);
     setTempAmenities(selectedAmenities);
     setTempTypes(selectedTypes);
     setTempShowFavorites(showFavoritesOnly);
@@ -155,9 +162,13 @@ export default function Filters({
             <option value="rating">Top Rated</option>
             <option value="reviews">Most Reviewed</option>
             <option value="name">Name (A–Z)</option>
-            <option value="price_asc">Price (Low to High)</option>
-            <option value="price_desc">Price (High to Low)</option>
+            <option value="price_asc">{toronto ? 'Single visit (Low to High)' : 'Price (Low to High)'}</option>
+            <option value="price_desc">{toronto ? 'Single visit (High to Low)' : 'Price (High to Low)'}</option>
           </select>
+          {toronto && <label className="mt-4 flex items-center gap-2 text-sm">
+            <input type="checkbox" checked={tempSingleVisit} onChange={event => setTempSingleVisit(event.target.checked)} />
+            Single visit with a verified price
+          </label>}
         </div>
 
         {/* Neighborhood & Price */}

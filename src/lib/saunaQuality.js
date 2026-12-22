@@ -123,7 +123,16 @@ export function publicationIssue(sauna) {
 // https://thegreatnorthernfestival.com/sauna-village/
 const EVENT_ENDS = { 1180: Date.parse('2027-02-01T00:00:00-06:00') };
 
+// These operators advertise on-site sexual play as a core offering, outside the wellness guide's scope.
+// Match reviewed records by ID so unrelated bathhouses and single-gender sessions stay discoverable.
+const excludedClubIds = new Set([
+  575, // Seattle: https://www.swbaths.com/
+  643, // Chicago: https://www.steamworksbaths.com/chicago-rules
+  819, // Toronto: https://www.swbaths.ca/club-features
+]);
+
 export function isPublicSauna(sauna) {
+  if (excludedClubIds.has(Number(sauna.id))) return false;
   if (Date.now() >= EVENT_ENDS[sauna.id]) return false;
   if ((sauna.listing_status || 'active') !== 'active' || sauna.duplicate_of) return false;
   if (locationIssue(sauna)) return false;

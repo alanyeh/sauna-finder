@@ -9,7 +9,7 @@ export default function WhatToBring({ citySlug }) {
       onClick={() => trackFinderShopClick(citySlug, 'inline')}
       onAuxClick={event => { if (event.button === 1) trackFinderShopClick(citySlug, 'inline'); }}
       className="inline-block mt-2 underline underline-offset-4 text-charcoal hover:text-accent-blue">
-      Explore cotton sauna hats
+      Shop Komma
     </a>
   </aside>;
 }

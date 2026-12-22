@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 
-const PRICE_ORDER = { '$': 1, '$$': 2, '$$$': 3 };
+import { compareVisitPrices } from '../lib/pricing';
 
 // Shared category names are also used by cards, admin forms and scrapers.
 export { normalizeCategory as getCategory } from '../lib/saunaQuality';
@@ -11,6 +11,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
   const [price, setPrice] = useState('');
   const [selectedAmenities, setSelectedAmenities] = useState([]);
   const [selectedTypes, setSelectedTypes] = useState(() => normalizeCategories(initialTypes));
+  const [singleVisitOnly, setSingleVisitOnly] = useState(false);
   const [sortBy, setSortBy] = useState('default');
 
   // Track previous city to only reset when city actually changes (not on StrictMode double-invoke)
@@ -27,6 +28,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
       setPrice('');
       setSelectedAmenities([]);
       setSelectedTypes([]);
+      setSingleVisitOnly(false);
       setSortBy('default');
     }
   }, [citySlug]);
@@ -46,6 +48,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
 
   const filteredSaunas = useMemo(() => {
     const filtered = citySaunas.filter(sauna => {
+      if (singleVisitOnly && !sauna.single_visit) return false;
       if (neighborhood && sauna.neighborhood !== neighborhood) return false;
       if (price && sauna.price !== price) return false;
       if (selectedTypes.length > 0 &&
@@ -59,8 +62,11 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
       return true;
     });
 
-    // filter() already produces a new array; sorting it cannot mutate the source.
-    const sorted = filtered;
+    // A separate ticket may be needed for a selected amenity, such as a cold plunge.
+    const sorted = selectedAmenities.length ? filtered.map(sauna => {
+      const option = sauna.single_visit && sauna.pricing_options.find(item => selectedAmenities.includes(item.amenity));
+      return option ? { ...sauna, single_visit: option, booking_url: option.booking_url || sauna.booking_url } : sauna;
+    }) : filtered;
     switch (sortBy) {
       case 'rating':
         sorted.sort((a, b) => (b.rating || 0) - (a.rating || 0));
@@ -72,16 +78,14 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
         sorted.sort((a, b) => a.name.localeCompare(b.name));
         break;
       case 'price_asc':
-        sorted.sort((a, b) => (PRICE_ORDER[a.price] || 0) - (PRICE_ORDER[b.price] || 0));
-        break;
       case 'price_desc':
-        sorted.sort((a, b) => (PRICE_ORDER[b.price] || 0) - (PRICE_ORDER[a.price] || 0));
+        sorted.sort((a, b) => compareVisitPrices(a, b, citySlug, sortBy === 'price_desc'));
         break;
       default:
         break;
     }
     return sorted;
-  }, [citySaunas, neighborhood, price, selectedTypes, selectedAmenities, sortBy]);
+  }, [citySaunas, neighborhood, price, selectedTypes, selectedAmenities, singleVisitOnly, citySlug, sortBy]);
 
   const toggleAmenity = (amenity) => {
     setSelectedAmenities(prev => 
@@ -100,6 +104,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
   };
 
   const clearFilters = () => {
+    setSingleVisitOnly(false);
     setNeighborhood('');
     setPrice('');
     setSelectedAmenities([]);
@@ -117,6 +122,8 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
     toggleType,
     saunaTypes,
     neighborhoods,
+    singleVisitOnly,
+    setSingleVisitOnly,
     filteredSaunas,
     clearFilters,
     sortBy,

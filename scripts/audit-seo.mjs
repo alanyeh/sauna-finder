@@ -1,3 +1,4 @@
+import { applyTorontoVisit } from '../src/lib/torontoVisits.js';
 import { guideRoutes, LOCAL_GUIDES, guideVenues, guidePath } from '../src/lib/localGuides.js';
 // Check the HTML served to crawlers, without executing client JavaScript.
 import fs from 'node:fs/promises';
@@ -15,7 +16,7 @@ async function readPage(path) {
   const body = await fs.readFile(new URL(`../dist/${file}`, import.meta.url), 'utf8');
   return { status: 200, text: async () => body };
 }
-const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).filter(isDiscoverableSauna);
+const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).map(applyTorontoVisit).filter(isDiscoverableSauna);
 const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows), ...guideRoutes(rows)];
 const sitemapResponse = await readPage('/sitemap.xml');
 const sitemap = await sitemapResponse.text();

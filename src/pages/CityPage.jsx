@@ -143,6 +143,8 @@ export default function CityPage() {
     toggleType,
     saunaTypes,
     neighborhoods,
+    singleVisitOnly,
+    setSingleVisitOnly,
     filteredSaunas,
     sortBy,
     setSortBy,
@@ -164,13 +166,13 @@ export default function CityPage() {
     setHoveredId(event.target.closest('[data-sauna-id]')?.dataset.saunaId ?? null);
   };
 
-  const activeFilterCount = Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
+  const activeFilterCount = Number(singleVisitOnly) + Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
   const quickFilters = [
     ['cold_plunge', 'Cold Plunge'], ['dry_sauna', 'Dry Sauna'],
     ['infrared_sauna', 'Infrared'], ['steam_room', 'Steam Room'], ['private', 'Private'], ['pool', 'Pool'],
   ];
   const clearFilters = () => {
-    setNeighborhood(''); setPrice('');
+    setNeighborhood(''); setPrice(''); setSingleVisitOnly(false);
     selectedAmenities.forEach(toggleAmenity); selectedTypes.forEach(toggleType);
     setShowFavoritesOnly(false);
   };
@@ -291,6 +293,7 @@ export default function CityPage() {
             More filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}
           </button>
           <span aria-hidden="true" className="h-6 border-l border-light-border mx-1" />
+          {citySlug === 'toronto' && <button aria-pressed={singleVisitOnly} onClick={() => setSingleVisitOnly(value => !value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${singleVisitOnly ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>Single visit</button>}
           {quickFilters.map(([value, label]) => <button key={value} title={amenityDescriptions[value]} aria-pressed={selectedAmenities.includes(value)} onClick={() => toggleAmenity(value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${selectedAmenities.includes(value) ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>{label}</button>)}
           {activeFilterCount > 0 && <button onClick={clearFilters} className="shrink-0 text-sm underline px-2 min-h-10">Clear all</button>}
           </div>
@@ -317,6 +320,8 @@ export default function CityPage() {
               neighborhoods={neighborhoods}
               neighborhood={neighborhood}
               setNeighborhood={setNeighborhood}
+              singleVisitOnly={singleVisitOnly}
+              setSingleVisitOnly={setSingleVisitOnly}
               price={price}
               setPrice={setPrice}
               selectedAmenities={selectedAmenities}

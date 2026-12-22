@@ -13,6 +13,8 @@ export default function Sidebar({
   setNeighborhood,
   price,
   setPrice,
+  singleVisitOnly,
+  setSingleVisitOnly,
   selectedAmenities,
   toggleAmenity,
   saunaTypes,
@@ -137,6 +139,9 @@ export default function Sidebar({
 
       {/* Filters Panel */}
       <Filters
+        toronto={citySlug === 'toronto'}
+        singleVisitOnly={singleVisitOnly}
+        setSingleVisitOnly={setSingleVisitOnly}
         neighborhoods={neighborhoods}
         neighborhood={neighborhood}
         setNeighborhood={setNeighborhood}

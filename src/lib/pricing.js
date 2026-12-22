@@ -33,3 +33,15 @@ export function previewPrice(options = []) {
   const option = general || candidates.reduce((lowest, item) => !lowest || Number(item.price) < Number(lowest.price) ? item : lowest, null);
   return option ? { ...option, from: candidates.length > 1 } : null;
 }
+
+const priceTiers = { '$': 1, '$$': 2, '$$$': 3 };
+
+export function compareVisitPrices(a, b, citySlug, descending) {
+  // Toronto compares ordinary CAD admission. Other guides retain their price tiers,
+  // including the all-cities view where raw prices span several currencies.
+  const value = sauna => citySlug === 'toronto' ? sauna.single_visit?.price : priceTiers[sauna.price];
+  const left = value(a);
+  const right = value(b);
+  if (left == null || right == null) return Number(left == null) - Number(right == null);
+  return descending ? right - left : left - right;
+}

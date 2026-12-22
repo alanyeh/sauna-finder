@@ -1,4 +1,4 @@
-export const KOMMA_HATS_URL = 'https://kommasauna.com/collections/cotton-sauna-hats';
+export const KOMMA_SHOP_URL = 'https://kommasauna.com/';
 export const PILOT_OPENING_LINES = {
   toronto: 'Check whether your bathhouse provides a towel and whether you’ll need a swimsuit.',
   seattle: 'Heading to a waterfront sauna? Pack a dry towel and a warm layer for afterward.',
@@ -10,8 +10,8 @@ export function isPilotCity(city) {
 }
 
 export function finderShopUrl(city, placement) {
-  if (!isPilotCity(city)) return KOMMA_HATS_URL;
-  const url = new URL(KOMMA_HATS_URL);
+  if (!isPilotCity(city)) return KOMMA_SHOP_URL;
+  const url = new URL(KOMMA_SHOP_URL);
   url.search = new URLSearchParams({
     utm_source: 'sauna_finder',
     utm_medium: 'referral',

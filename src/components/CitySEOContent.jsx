@@ -6,7 +6,7 @@ import CityLocalIntro from './CityLocalIntro';
 import { getCityContent } from '../lib/cityContent';
 import { getCityFullName } from '../lib/cities';
 
-import { KOMMA_HATS_URL, isPilotCity } from '../lib/finderShop';
+import { KOMMA_SHOP_URL, isPilotCity } from '../lib/finderShop';
 
 // Use native <details>/<summary> so every FAQ answer is always present in the
 // rendered HTML. Crawlers index the collapsed content; the FAQPage JSON-LD
@@ -93,7 +93,7 @@ export default function CitySEOContent({ citySlug, saunas }) {
             hat designed for real bathhouse use.
           </p>
           <a
-            href={KOMMA_HATS_URL}
+            href={KOMMA_SHOP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-accent-blue hover:text-charcoal transition-colors"

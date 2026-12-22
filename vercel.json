@@ -28,6 +28,21 @@
       "permanent": true
     },
     {
+      "source": "/city/seattle/sauna/steamworks-baths-seattle-575",
+      "destination": "/city/seattle",
+      "permanent": true
+    },
+    {
+      "source": "/city/chicago/sauna/steamworks-chicago-643",
+      "destination": "/city/chicago",
+      "permanent": true
+    },
+    {
+      "source": "/city/toronto/sauna/steamworks-baths-819",
+      "destination": "/city/toronto",
+      "permanent": true
+    },
+    {
       "source": "/city/slc",
       "destination": "/city/park-city",
       "permanent": true

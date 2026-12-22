@@ -1,6 +1,6 @@
 import { validSource } from '../lib/saunaQuality';
 import { venueActionProps } from '../lib/finderAnalytics';
-import { formatPriceRange } from '../lib/pricing';
+import { formatPrice, formatPriceRange } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { useRef, useState, useMemo, useCallback } from 'react';
 import PhotoCarousel from './PhotoCarousel';
@@ -82,6 +82,7 @@ export default function BottomSheet({
   if (!selectedSauna) return null;
 
   const sauna = selectedSauna;
+  const hasBooking = validSource(sauna.booking_url);
   const photos = sauna.photos || (sauna.photo_url ? [sauna.photo_url] : []);
 
   return (
@@ -151,9 +152,9 @@ export default function BottomSheet({
                 )}
               </div>
             )}
-            {sauna.price && (
+            {(sauna.single_visit || sauna.price) && (
               <span className="text-sm font-medium text-charcoal">
-                {formatPriceRange(sauna.price, sauna.city_slug)}
+                {sauna.single_visit ? `${formatPrice(sauna.single_visit.price, sauna.city_slug)} ${sauna.single_visit.basis} · ${sauna.single_visit.duration}` : formatPriceRange(sauna.price, sauna.city_slug)}
               </span>
             )}
           </div>
@@ -174,13 +175,13 @@ export default function BottomSheet({
 
           {/* CTA buttons */}
           <div className="flex gap-2 mt-3">
-            {validSource(sauna.website_url) && (
+            {(hasBooking || validSource(sauna.website_url)) && (
               <a
-                {...venueActionProps('website', sauna, 'map_sheet')} href={sauna.website_url}
+                {...venueActionProps(hasBooking ? 'booking' : 'website', sauna, 'map_sheet')} href={hasBooking ? sauna.booking_url : sauna.website_url}
                 rel="noopener noreferrer"
                 className="ui-button flex-1"
               >
-                Visit Website
+                {hasBooking ? 'View sessions' : 'Visit Website'}
               </a>
             )}
             <a
