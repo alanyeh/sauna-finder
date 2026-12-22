@@ -4,8 +4,9 @@ import { venueEvent } from '../lib/finderAnalytics';
 import { Link } from 'react-router-dom';
 import { CITY_CONFIG } from '../lib/cities';
 import { cityCamera, selectionForCity } from '../lib/mapCamera';
+import { createPortal } from 'react-dom';
 import { Component, useState, useEffect, useCallback, useMemo, useRef } from 'react';
-import { APIProvider, Map, AdvancedMarker, InfoWindow, useMap } from '@vis.gl/react-google-maps';
+import { APIProvider, Map, AdvancedMarker, useMap, useMapsLibrary } from '@vis.gl/react-google-maps';
 import PhotoCarousel from './PhotoCarousel';
 
 const MAP_ID = 'sauna_finder_map';
@@ -82,69 +83,80 @@ function MapControls({ expanded, onToggleExpand }) {
   </div>;
 }
 
-function SaunaMarker({ sauna, isSelected, highlighted, onClick, disableInfoWindow, showPreview }) {
-  const handleClick = useCallback(() => {
-    onClick(sauna);
-  }, [onClick, sauna]);
-
+function SaunaMarker({ sauna, highlighted, onClick }) {
   if (sauna.lat == null || sauna.lng == null) return null;
+  return (
+    <AdvancedMarker
+      title={sauna.name}
+      anchorLeft="-50%"
+      anchorTop="-50%"
+      zIndex={highlighted ? 1000 : 1}
+      position={{ lat: sauna.lat, lng: sauna.lng }}
+      onClick={() => onClick(sauna)}
+    >
+      <div className={`sauna-map-dot ${highlighted ? 'is-highlighted' : ''}`} />
+    </AdvancedMarker>
+  );
+}
+
+function SaunaPreview({ sauna, onClose }) {
+  const map = useMap();
+  const maps = useMapsLibrary('maps');
+  const [container] = useState(() => document.createElement('div'));
+  const { lat, lng } = sauna;
+
+  // Only an explicit selection or dismissal should open or close the native popup.
+  useEffect(() => {
+    if (!map || !maps) return;
+    const popup = new maps.InfoWindow({
+      position: { lat, lng },
+      content: container,
+      maxWidth: 340,
+      pixelOffset: new window.google.maps.Size(0, -36),
+      headerDisabled: true,
+    });
+    const listener = popup.addListener('close', onClose);
+    popup.open({ map });
+    return () => {
+      listener.remove();
+      popup.close();
+    };
+  }, [map, maps, lat, lng, container, onClose]);
+
   const photos = sauna.photos?.length ? sauna.photos : sauna.photo_url ? [sauna.photo_url] : [];
   const reviewCount = sauna.rating_count ?? sauna.ratingCount;
-
-  return (
-    <>
-      <AdvancedMarker
-        title={sauna.name}
-        anchorLeft="-50%"
-        anchorTop="-50%"
-        zIndex={highlighted ? 1000 : 1}
-        position={{ lat: sauna.lat, lng: sauna.lng }}
-        onClick={handleClick}
-      >
-        <div className={`sauna-map-dot ${highlighted ? 'is-highlighted' : ''}`} />
-      </AdvancedMarker>
-
-      {isSelected && showPreview && !disableInfoWindow && (
-        <InfoWindow
-          position={{ lat: sauna.lat, lng: sauna.lng }}
-          onCloseClick={() => onClick(null)}
-          maxWidth={340}
-          pixelOffset={[0, -36]}
-          headerDisabled
-        >
-          <div className="sauna-map-popup w-[320px] max-w-[calc(100vw-64px)] overflow-hidden font-sans text-charcoal">
-            {photos.length > 0 && (
-              <div className="relative">
-                <PhotoCarousel
-                  photos={photos}
-                  alt={sauna.name}
-                  sizes="(max-width: 383px) calc(100vw - 64px), 320px"
-                  loading="eager"
-                />
-                <button
-                  onClick={() => onClick(null)}
-                  className="absolute top-2 right-2 z-10 w-7 h-7 flex items-center justify-center rounded-full bg-black/40 text-white text-sm hover:bg-black/60 transition-colors"
-                  aria-label="Close"
-                >
-                  ✕
-                </button>
-              </div>
-            )}
-            {!sauna.photos?.length && !sauna.photo_url && <button onClick={() => onClick(null)} aria-label="Close" className="float-right m-2 w-7 h-7">✕</button>}
-            <div className="p-3 font-sans">
-              <div className="flex items-start justify-between gap-3 mb-1">
-                <Link to={saunaPath(sauna)} className="min-w-0 text-base font-medium text-charcoal leading-snug hover:underline">{sauna.name}</Link>
-                {sauna.rating != null && <span className="shrink-0 text-[13px] whitespace-nowrap"><span className="text-accent-blue">★</span> {sauna.rating}{reviewCount != null && <span className="text-charcoal"> ({reviewCount.toLocaleString()})</span>}</span>}
-              </div>
-              {sauna.types?.length > 0 && <p className="text-sm text-charcoal mb-2">{sauna.types.join(', ')}</p>}
-              {sauna.opening_notice && <p className="text-sm font-medium mb-2">{sauna.opening_notice}</p>}
-              {sauna.access_policy && sauna.access_policy !== 'unknown' && sauna.access_policy !== 'public' && <p className="text-xs text-charcoal mb-2">{ACCESS_LABELS[sauna.access_policy]}</p>}
-              {sauna.address && <p className="font-sans text-xs leading-5 text-charcoal mt-2">{sauna.address}</p>}
-            </div>
-          </div>
-        </InfoWindow>
+  return createPortal(
+    <div className="sauna-map-popup w-[320px] max-w-[calc(100vw-64px)] overflow-hidden font-sans text-charcoal">
+      {photos.length > 0 && (
+        <div className="relative">
+          <PhotoCarousel
+            photos={photos}
+            alt={sauna.name}
+            sizes="(max-width: 383px) calc(100vw - 64px), 320px"
+            loading="eager"
+          />
+          <button
+            onClick={onClose}
+            className="absolute top-2 right-2 z-10 w-7 h-7 flex items-center justify-center rounded-full bg-black/40 text-white text-sm hover:bg-black/60 transition-colors"
+            aria-label="Close"
+          >
+            ✕
+          </button>
+        </div>
       )}
-    </>
+      {!sauna.photos?.length && !sauna.photo_url && <button onClick={onClose} aria-label="Close" className="float-right m-2 w-7 h-7">✕</button>}
+      <div className="p-3 font-sans">
+        <div className="flex items-start justify-between gap-3 mb-1">
+          <Link to={saunaPath(sauna)} className="min-w-0 text-base font-medium text-charcoal leading-snug hover:underline">{sauna.name}</Link>
+          {sauna.rating != null && <span className="shrink-0 text-[13px] whitespace-nowrap"><span className="text-accent-blue">★</span> {sauna.rating}{reviewCount != null && <span className="text-charcoal"> ({reviewCount.toLocaleString()})</span>}</span>}
+        </div>
+        {sauna.types?.length > 0 && <p className="text-sm text-charcoal mb-2">{sauna.types.join(', ')}</p>}
+        {sauna.opening_notice && <p className="text-sm font-medium mb-2">{sauna.opening_notice}</p>}
+        {sauna.access_policy && sauna.access_policy !== 'unknown' && sauna.access_policy !== 'public' && <p className="text-xs text-charcoal mb-2">{ACCESS_LABELS[sauna.access_policy]}</p>}
+        {sauna.address && <p className="font-sans text-xs leading-5 text-charcoal mt-2">{sauna.address}</p>}
+      </div>
+    </div>,
+    container
   );
 }
 
@@ -192,6 +204,7 @@ export default function SaunaMap(props) {
 }
 
 function SaunaMapContent({ saunas, selectedSauna: requestedSelection, hoveredSauna, onSaunaSelect, citySlug, disableInfoWindow = false, showPreview = true, onCityClick }) {
+  const closePreview = useCallback(() => onSaunaSelect(null), [onSaunaSelect]);
   const selectedSauna = selectionForCity(requestedSelection, citySlug);
   const [showVenueDots, setShowVenueDots] = useState(false);
   const showCities = citySlug === 'all' && !selectedSauna && !showVenueDots;
@@ -271,7 +284,7 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, hoveredSau
         onZoomChanged={citySlug === 'all' ? event => setShowVenueDots(event.detail.zoom >= 10) : undefined}
         onClick={() => onSaunaSelect(null)}
       >
-        <MapController selectedSauna={selectedSauna} hoverPosition={hoveredPin} cityCenter={center} citySlug={citySlug} />
+        <MapController selectedSauna={selectedSauna} hoverPosition={selectedSauna ? null : hoveredPin} cityCenter={center} citySlug={citySlug} />
         {showCities ? (
           Object.entries(cityCounts).map(([slug, count]) => (
             CITY_CENTERS[slug] && (
@@ -291,16 +304,16 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, hoveredSau
             <SaunaMarker
               key={sauna.id}
               sauna={sauna}
-              isSelected={selectedSauna?.id === sauna.id}
               highlighted={highlightedId === sauna.id}
               onClick={sauna => {
                 if (sauna) venueEvent('finder_venue_select', sauna, 'map_pin');
                 onSaunaSelect(sauna);
               }}
-              disableInfoWindow={disableInfoWindow}
-              showPreview={showPreview}
             />
           ))
+        )}
+        {selectedSauna?.lat != null && selectedSauna.lng != null && showPreview && !disableInfoWindow && (
+          <SaunaPreview key={selectedSauna.id} sauna={selectedSauna} onClose={closePreview} />
         )}
       </Map>
       <MapControls expanded={expanded} onToggleExpand={toggleExpand} />

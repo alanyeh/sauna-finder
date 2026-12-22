@@ -1,6 +1,6 @@
 // The first rate is the ordinary one-visit price shown on cards and used for sorting.
 // Keep special offers and multi-visit packs out of this list.
-const checkedAt = '2026-12-22';
+export const torontoCheckedAt = '2026-12-22';
 
 function rate(price, duration, basis, description) {
   return { price, currency: 'CAD', duration, basis, description };
@@ -27,9 +27,10 @@ function alter(branch, description) {
   };
 }
 
-const visits = {
+export const torontoVisits = {
   818: {
     name: 'Saunoa Toronto',
+    routeName: 'Löyly Floating Sauna',
     website: 'https://saunoa.ca/toronto',
     source: 'https://saunoa.ca/book/toronto',
     booking: 'https://saunoa.ca/book/toronto/community',
@@ -84,26 +85,3 @@ const visits = {
   961: alter('college-west', 'At 860 College Street, one credit covers a guided class or self-led sauna and ice-bath visit. Check the end time when choosing a self-led session.'),
   962: alter('leslieville', 'At 988 Queen Street East, choose a guided class or move between the sauna and ice bath at your own pace during a self-led session.'),
 };
-
-export function applyTorontoVisit(sauna) {
-  const visit = sauna.city_slug === 'toronto' && visits[sauna.id];
-  if (!visit) return sauna;
-  const options = visit.rates.map(option => ({
-    ...option, source_url: visit.source, checked_at: checkedAt, verification_status: 'verified',
-  }));
-  return {
-    ...sauna,
-    name: visit.name || sauna.name,
-    // The established listing URL stays valid across the waterfront operator's rebrand.
-    route_name: visit.name ? 'Löyly Floating Sauna' : sauna.route_name,
-    website_url: visit.website || sauna.website_url,
-    description: visit.description,
-    pricing_options: options,
-    single_visit: options[0],
-    booking_url: visit.booking,
-    access_policy: 'public',
-    access_source_url: visit.source,
-    access_checked_at: checkedAt,
-    ...(visit.name && { sauna_source_url: visit.website, sauna_checked_at: checkedAt }),
-  };
-}

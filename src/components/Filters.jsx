@@ -14,7 +14,7 @@ const amenities = [
 ];
 
 export default function Filters({
-  toronto,
+  hasVisitPrices,
   singleVisitOnly,
   setSingleVisitOnly,
   neighborhoods,
@@ -162,10 +162,10 @@ export default function Filters({
             <option value="rating">Top Rated</option>
             <option value="reviews">Most Reviewed</option>
             <option value="name">Name (A–Z)</option>
-            <option value="price_asc">{toronto ? 'Single visit (Low to High)' : 'Price (Low to High)'}</option>
-            <option value="price_desc">{toronto ? 'Single visit (High to Low)' : 'Price (High to Low)'}</option>
+            <option value="price_asc">{hasVisitPrices ? 'Single visit (Low to High)' : 'Price (Low to High)'}</option>
+            <option value="price_desc">{hasVisitPrices ? 'Single visit (High to Low)' : 'Price (High to Low)'}</option>
           </select>
-          {toronto && <label className="mt-4 flex items-center gap-2 text-sm">
+          {hasVisitPrices && <label className="mt-4 flex items-center gap-2 text-sm">
             <input type="checkbox" checked={tempSingleVisit} onChange={event => setTempSingleVisit(event.target.checked)} />
             Single visit with a verified price
           </label>}

@@ -1,3 +1,4 @@
+import { hasSingleVisitPrices } from './singleVisits.js';
 import { CITY_CONFIG } from './cities.js';
 
 export function cityCurrency(citySlug) {
@@ -37,9 +38,9 @@ export function previewPrice(options = []) {
 const priceTiers = { '$': 1, '$$': 2, '$$$': 3 };
 
 export function compareVisitPrices(a, b, citySlug, descending) {
-  // Toronto compares ordinary CAD admission. Other guides retain their price tiers,
+  // Guides with verified visits compare local admission prices. Others use price tiers,
   // including the all-cities view where raw prices span several currencies.
-  const value = sauna => citySlug === 'toronto' ? sauna.single_visit?.price : priceTiers[sauna.price];
+  const value = sauna => hasSingleVisitPrices(citySlug) ? sauna.single_visit?.price : priceTiers[sauna.price];
   const left = value(a);
   const right = value(b);
   if (left == null || right == null) return Number(left == null) - Number(right == null);

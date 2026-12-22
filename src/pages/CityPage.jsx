@@ -1,10 +1,11 @@
+import { hasSingleVisitPrices } from '../lib/singleVisits.js';
 import { isMobileSauna } from '../lib/saunaQuality';
 import { formatPriceRange } from '../lib/pricing';
 import { sharingPhoto } from '../lib/saunaImages';
 import { amenityDescriptions } from '../lib/amenities';
 import BrowseCities from '../components/BrowseCities';
 import KommaFooter from '../components/KommaFooter';
-import { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react';
+import { useState, useEffect, useMemo, useRef, useCallback, lazy, Suspense } from 'react';
 import { useParams, useNavigate, useLocation } from 'react-router-dom';
 import Header from '../components/Header';
 import Sidebar from '../components/Sidebar';
@@ -192,15 +193,15 @@ export default function CityPage() {
     setShowAddSaunaModal(true);
   };
 
-  const handleSaunaSelect = sauna => {
-    clearHover();
+  const handleSaunaSelect = useCallback(sauna => {
+    setHoveredId(null);
     setSelectedSauna(sauna);
     setShowMapPreview(Boolean(sauna));
     // On mobile list view, switch to map view when a sauna is tapped
     if (sauna && mobileView === 'list' && window.innerWidth < 768) {
       setMobileView('map');
     }
-  };
+  }, [mobileView]);
 
   const handleCityChange = (newSlug) => {
     clearHover();
@@ -293,7 +294,7 @@ export default function CityPage() {
             More filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}
           </button>
           <span aria-hidden="true" className="h-6 border-l border-light-border mx-1" />
-          {citySlug === 'toronto' && <button aria-pressed={singleVisitOnly} onClick={() => setSingleVisitOnly(value => !value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${singleVisitOnly ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>Single visit</button>}
+          {hasSingleVisitPrices(citySlug) && <button aria-pressed={singleVisitOnly} onClick={() => setSingleVisitOnly(value => !value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${singleVisitOnly ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>Single visit</button>}
           {quickFilters.map(([value, label]) => <button key={value} title={amenityDescriptions[value]} aria-pressed={selectedAmenities.includes(value)} onClick={() => toggleAmenity(value)} className={`shrink-0 border px-4 py-2 min-h-10 text-sm rounded-sm ${selectedAmenities.includes(value) ? 'bg-warm-gray text-white border-warm-gray' : 'bg-white text-charcoal border-light-border hover:border-charcoal'}`}>{label}</button>)}
           {activeFilterCount > 0 && <button onClick={clearFilters} className="shrink-0 text-sm underline px-2 min-h-10">Clear all</button>}
           </div>

@@ -1,4 +1,4 @@
-import { applyTorontoVisit } from './torontoVisits.js';
+import { applySingleVisit } from './singleVisits.js';
 
 // Source-checked access corrections. Keep these separate from venue categories.
 // Reviewed 2026-12-06: https://www.akarisauna.com/faq
@@ -8,8 +8,7 @@ const AKARI_PLACE_IDS = new Set([
 ]);
 
 export function applyVenueAccess(sauna) {
-  if (sauna.city_slug === 'toronto') return applyTorontoVisit(sauna);
-  if (!AKARI_PLACE_IDS.has(sauna.place_id)) return sauna;
+  if (!AKARI_PLACE_IDS.has(sauna.place_id)) return applySingleVisit(sauna);
   return {
     ...sauna,
     access_policy: 'members_only',

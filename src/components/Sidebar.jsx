@@ -1,3 +1,4 @@
+import { hasSingleVisitPrices } from '../lib/singleVisits.js';
 import { ACCOUNT_FEATURES_ENABLED } from '../lib/features';
 import { useState, useEffect, lazy, Suspense } from 'react';
 import Filters from './Filters';
@@ -139,7 +140,7 @@ export default function Sidebar({
 
       {/* Filters Panel */}
       <Filters
-        toronto={citySlug === 'toronto'}
+        hasVisitPrices={hasSingleVisitPrices(citySlug)}
         singleVisitOnly={singleVisitOnly}
         setSingleVisitOnly={setSingleVisitOnly}
         neighborhoods={neighborhoods}
