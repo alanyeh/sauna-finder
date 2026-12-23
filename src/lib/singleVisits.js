@@ -1,7 +1,10 @@
 import { torontoVisits, torontoCheckedAt } from './torontoVisits.js';
 import { sfVisits, sfCheckedAt } from './sfVisits.js';
 
+import { laVisits, laCheckedAt } from './laVisits.js';
+
 const guides = {
+  la: { visits: laVisits, checkedAt: laCheckedAt },
   toronto: { visits: torontoVisits, checkedAt: torontoCheckedAt },
   sf: { visits: sfVisits, checkedAt: sfCheckedAt },
 };

@@ -2,7 +2,19 @@ import { canonicalCitySlug, normalizeSaunaCity } from './cities.js';
 import { isDiscoverableSauna } from './publicSaunas.js';
 import { applyVenueAccess } from './venueAccess.js';
 
+import { laVisits, laCheckedAt } from './laVisits.js';
+
 export const LOCAL_GUIDES = [
+  {
+    slug: 'los-angeles-korean-spa-prices', city: 'la', title: 'Los Angeles Korean Spa Day Passes',
+    description: 'Compare admission prices, hours and booking rules at five Korean spas in Los Angeles County, from Koreatown to Torrance and City of Industry.',
+    intro: 'If you’re coming from Hollywood, start with the three Los Angeles addresses below. Torrance and City of Industry are separate trips. All five spas sell admission without a scrub or massage.',
+    advice: [
+      'For a late visit, Wi Spa lists 24-hour opening. For an afternoon near Larchmont, Beverly Wellness sells a timed pass. At Olympic Spa, reserve the women-only Spa Day online before heading over.',
+    ],
+    visits: laVisits,
+    reviewed: laCheckedAt,
+  },
   {
     slug: 'manhattan-saunas', city: 'nyc', title: 'Saunas in Manhattan',
     description: 'Compare Manhattan saunas and bathhouses by neighborhood, admission price, cold plunge and private access. Find addresses and official booking links.',
@@ -53,13 +65,21 @@ export const LOCAL_GUIDES = [
 export function guidePath(guide) { return `/guides/${guide.slug}`; }
 export function guideMatches(guide, sauna) {
   if (canonicalCitySlug(sauna.city_slug) !== guide.city) return false;
+  if (guide.visits) return Object.hasOwn(guide.visits, sauna.id);
   if (guide.slug === 'manhattan-saunas') return /,\s*(?:New York|Manhattan|NoHo|Chelsea)\s*,\s*NY\s+10\d{3}\b/i.test(sauna.address || '') && !/Governors Island/i.test(sauna.address || '');
   if (guide.slug === 'brooklyn-saunas') return /\bBrooklyn\s*,\s*(?:NY|New York)\b/i.test(sauna.address || '');
   return (sauna.amenities || []).includes('cold_plunge');
 }
 export function guideVenues(guide, rows) {
-  return rows.map(normalizeSaunaCity).map(applyVenueAccess).filter(isDiscoverableSauna)
-    .filter(row => guideMatches(guide, row)).sort((a, b) => a.name.localeCompare(b.name));
+  const matches = rows.map(normalizeSaunaCity).map(applyVenueAccess).filter(isDiscoverableSauna)
+    .filter(row => guideMatches(guide, row));
+  return matches.sort((a, b) => {
+    if (guide.visits) {
+      const difference = guide.visits[a.id].rates[0].price - guide.visits[b.id].rates[0].price;
+      if (difference) return difference;
+    }
+    return a.name.localeCompare(b.name);
+  });
 }
 export function guideRoutes(rows) {
   return LOCAL_GUIDES.filter(guide => guideVenues(guide, rows).length >= 3).map(guidePath);
