@@ -4,6 +4,7 @@ import { supabase } from '../supabase';
 import { useAuth } from './AuthContext';
 import { isAdmin } from '../lib/admin';
 import { venueCategories, bathingStyles } from '../lib/saunaQuality';
+import { withKoveLocations } from '../lib/koveLocations';
 import { applyVenueAccess } from '../lib/venueAccess';
 
 import { isDiscoverableSauna } from '../lib/publicSaunas';
@@ -53,7 +54,7 @@ export function SaunaDataProvider({ children, initialSaunas }) {
         if (data.length < PAGE_SIZE) break;
       }
 
-      if (version === requestVersion.current) setRows(rows);
+      if (version === requestVersion.current) setRows(withKoveLocations(rows));
     } catch (error) {
       console.error('Error fetching saunas:', error);
     } finally {
