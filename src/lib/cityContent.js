@@ -471,7 +471,7 @@ export const CITY_CONTENT = {
   },
 
   toronto: {
-    examples: [821, 822],
+    examples: [818, 821, 822, 828],
     "intro": [
         "Compare Toronto saunas, bathhouses and infrared studios by location and booking format. Othership has separate Adelaide and Yorkville locations, so choose the branch as well as the session when planning your visit.",
         "The Toronto collection includes venues across the wider metro area. Use the address and map to distinguish downtown options from a longer trip outside the city. Prices are shown in Canadian dollars; compare single visits separately from introductory packages and memberships."
@@ -486,8 +486,8 @@ export const CITY_CONTENT = {
             "a": "Othership lists single visits alongside memberships and session packages. Access differs at other venues; compare a regular single session with any first-visit promotion before booking."
         },
         {
-            "q": "How do I compare Toronto sauna prices?",
-            "a": "Prices are displayed in Canadian dollars. Compare the session duration, shared or private access, and facilities included. A monthly membership or multi-session package is not the cost of one visit."
+            "q": "How much does a single sauna visit cost in Toronto?",
+            "a": "At Saunoa on the Toronto waterfront, CA$45 per person buys 90 minutes in the shared floating sauna with a cold plunge, before taxes and fees. Farther north, Banya No. 2 in Richmond Hill lists adult admission at CA$65. Select Single visit above to compare verified prices and session lengths."
         }
     ],
     "sources": [
@@ -496,13 +496,17 @@ export const CITY_CONTENT = {
             "https://www.othership.us/locations"
         ],
         [
-            "Othership Adelaide: sauna, cold plunge and visit options",
-            "https://www.othership.us/adelaide"
+            "Saunoa Toronto community sessions and prices",
+            "https://saunoa.ca/book/toronto"
+        ],
+        [
+            "Banya No. 2 admission and hours",
+            "https://banyarichmondhill.ca/hours-location/"
         ]
     ],
-    "reviewed": "2026-12-13",
-    "seoTitle": "Toronto Saunas: Prices, Cold Plunges & Bathhouses",
-    "seoDescription": "Compare Toronto saunas and bathhouses by location, Canadian-dollar prices, cold plunge and private access. Find maps and official booking links."
+    "reviewed": "2026-12-23",
+    "seoTitle": "Toronto Saunas & Bathhouses: Day Passes and Drop-In Prices",
+    "seoDescription": "Compare single-visit prices, session lengths and cold plunges at Toronto saunas and bathhouses, from the waterfront to Richmond Hill. See maps and booking links."
 },
 
   all: {

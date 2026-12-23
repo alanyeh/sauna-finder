@@ -1,10 +1,9 @@
 import { CITY_CONFIG } from './cities.js';
 import { distanceKm } from './saunaQuality.js';
 
-// Keep the initial/permission-denied order stable as city inventories change.
-const cityOrder = Object.keys(CITY_CONFIG).map(slug =>
-  slug === 'alaska' ? 'nyc' : slug === 'nyc' ? 'alaska' : slug
-);
+// Default homepage shelves reflect Nov–Dec 2026 city landings and search demand.
+const featured = ['toronto', 'la', 'sf', 'nyc'];
+const cityOrder = [...featured, ...Object.keys(CITY_CONFIG).filter(slug => !featured.includes(slug))];
 
 export function orderHomeCities(cities, location) {
   return [...cities].sort((a, b) => {

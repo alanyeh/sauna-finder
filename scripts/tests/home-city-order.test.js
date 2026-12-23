@@ -12,7 +12,8 @@ test('homepage puts the nearest city first regardless of listing count', () => {
 });
 
 test('missing or invalid location uses stable city order rather than inventory size', () => {
+  const listings = [...cities, { slug: 'sf' }, { slug: 'toronto' }];
   for (const location of [undefined, { lat: null, lng: null }, { lat: NaN, lng: 0 }, { lat: 100, lng: 0 }]) {
-    assert.deepEqual(orderHomeCities(cities, location).map(c => c.slug), ['nyc', 'la', 'san-diego']);
+    assert.deepEqual(orderHomeCities(listings, location).map(c => c.slug), ['toronto', 'la', 'sf', 'nyc', 'san-diego']);
   }
 });

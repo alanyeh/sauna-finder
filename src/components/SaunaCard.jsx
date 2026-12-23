@@ -10,7 +10,6 @@ import PhotoCarousel from './PhotoCarousel';
 export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggleFavorite, isAdmin, onEdit }) {
   const navigate = useNavigate();
   const priceSummary = sauna.single_visit || previewPrice(sauna.pricing_options);
-  const hasBooking = validSource(sauna.booking_url);
   const path = saunaPath(sauna);
   const openDetails = event => {
     if (event.defaultPrevented || event.target.closest('a, button, input, select, textarea') || window.getSelection()?.toString()) return;
@@ -160,14 +159,14 @@ export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggl
             <path d="M5 12h14m-5-5 5 5-5 5" />
           </svg>
         </Link>
-        {(hasBooking || validSource(sauna.website_url)) && (
+        {validSource(sauna.website_url) && (
           <a
-            {...venueActionProps(hasBooking ? 'booking' : 'website', sauna, 'list_card')} href={hasBooking ? sauna.booking_url : sauna.website_url}
+            {...venueActionProps('website', sauna, 'list_card')} href={sauna.website_url}
             rel="noopener noreferrer"
             className="sauna-card-action"
-            aria-label={hasBooking ? `View sessions at ${sauna.name}` : `Visit ${sauna.name}'s website`}
+            aria-label={`Visit ${sauna.name}'s website`}
           >
-            {hasBooking ? 'View sessions' : 'Website'}
+            Website
             <svg aria-hidden="true" className="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
               <path d="M7 17 17 7M7 7h10v10" />
             </svg>
