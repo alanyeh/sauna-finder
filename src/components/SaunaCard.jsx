@@ -1,6 +1,6 @@
 import { isMobileSauna, validSource } from '../lib/saunaQuality';
 import { venueActionProps } from '../lib/finderAnalytics';
-import { formatPrice, formatPriceRange, previewPrice } from '../lib/pricing';
+import { formatPrice, formatPriceRange, listingPrice } from '../lib/pricing';
 import AccessDetails from './AccessDetails';
 import { Link, useNavigate } from 'react-router-dom';
 import { saunaPath } from '../lib/saunaRoutes';
@@ -9,7 +9,7 @@ import PhotoCarousel from './PhotoCarousel';
 
 export default function SaunaCard({ sauna, isSelected, user, isFavorite, onToggleFavorite, isAdmin, onEdit }) {
   const navigate = useNavigate();
-  const priceSummary = sauna.single_visit || previewPrice(sauna.pricing_options);
+  const priceSummary = listingPrice(sauna);
   const path = saunaPath(sauna);
   const openDetails = event => {
     if (event.defaultPrevented || event.target.closest('a, button, input, select, textarea') || window.getSelection()?.toString()) return;

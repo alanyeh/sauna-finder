@@ -140,6 +140,7 @@ export default function Sidebar({
 
       {/* Filters Panel */}
       <Filters
+        sortByTier={citySlug === 'all'}
         hasVisitPrices={hasSingleVisitPrices(citySlug)}
         singleVisitOnly={singleVisitOnly}
         setSingleVisitOnly={setSingleVisitOnly}

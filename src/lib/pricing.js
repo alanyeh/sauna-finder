@@ -1,4 +1,3 @@
-import { hasSingleVisitPrices } from './singleVisits.js';
 import { CITY_CONFIG } from './cities.js';
 
 export function cityCurrency(citySlug) {
@@ -37,12 +36,20 @@ export function previewPrice(options = []) {
 
 const priceTiers = { '$': 1, '$$': 2, '$$$': 3 };
 
+export function listingPrice(sauna) {
+  return sauna.single_visit || previewPrice(sauna.pricing_options);
+}
+
 export function compareVisitPrices(a, b, citySlug, descending) {
-  // Guides with verified visits compare local admission prices. Others use price tiers,
-  // including the all-cities view where raw prices span several currencies.
-  const value = sauna => hasSingleVisitPrices(citySlug) ? sauna.single_visit?.price : priceTiers[sauna.price];
-  const left = value(a);
-  const right = value(b);
+  if (citySlug !== 'all') {
+    const left = listingPrice(a)?.price;
+    const right = listingPrice(b)?.price;
+    if (left != null && right != null) return descending ? right - left : left - right;
+    if (left != null || right != null) return left != null ? -1 : 1;
+  }
+  // Tiers also work across cities where admission amounts use different currencies.
+  const left = priceTiers[a.price];
+  const right = priceTiers[b.price];
   if (left == null || right == null) return Number(left == null) - Number(right == null);
   return descending ? right - left : left - right;
 }

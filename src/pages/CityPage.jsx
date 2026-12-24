@@ -167,12 +167,13 @@ export default function CityPage() {
     setHoveredId(event.target.closest('[data-sauna-id]')?.dataset.saunaId ?? null);
   };
 
-  const activeFilterCount = Number(singleVisitOnly) + Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
+  const activeFilterCount = Number(sortBy !== 'default') + Number(singleVisitOnly) + Number(Boolean(neighborhood)) + Number(Boolean(price)) + selectedAmenities.length + selectedTypes.length + Number(showFavoritesOnly);
   const quickFilters = [
     ['cold_plunge', 'Cold Plunge'], ['dry_sauna', 'Dry Sauna'],
     ['infrared_sauna', 'Infrared'], ['steam_room', 'Steam Room'], ['private', 'Private'], ['pool', 'Pool'],
   ];
   const clearFilters = () => {
+    setSortBy('default');
     setNeighborhood(''); setPrice(''); setSingleVisitOnly(false);
     selectedAmenities.forEach(toggleAmenity); selectedTypes.forEach(toggleType);
     setShowFavoritesOnly(false);

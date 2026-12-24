@@ -14,6 +14,7 @@ const amenities = [
 ];
 
 export default function Filters({
+  sortByTier,
   hasVisitPrices,
   singleVisitOnly,
   setSingleVisitOnly,
@@ -36,6 +37,7 @@ export default function Filters({
   onClose,
 }) {
   const dialogRef = useRef(null);
+  const priceSortLabel = sortByTier ? 'Price tier' : hasVisitPrices ? 'Single visit' : 'Price';
   useEffect(() => {
     if (!isOpen) return;
     const dialog = dialogRef.current;
@@ -162,8 +164,8 @@ export default function Filters({
             <option value="rating">Top Rated</option>
             <option value="reviews">Most Reviewed</option>
             <option value="name">Name (A–Z)</option>
-            <option value="price_asc">{hasVisitPrices ? 'Single visit (Low to High)' : 'Price (Low to High)'}</option>
-            <option value="price_desc">{hasVisitPrices ? 'Single visit (High to Low)' : 'Price (High to Low)'}</option>
+            <option value="price_asc">{priceSortLabel} (Low to High)</option>
+            <option value="price_desc">{priceSortLabel} (High to Low)</option>
           </select>
           {hasVisitPrices && <label className="mt-4 flex items-center gap-2 text-sm">
             <input type="checkbox" checked={tempSingleVisit} onChange={event => setTempSingleVisit(event.target.checked)} />
@@ -254,7 +256,7 @@ export default function Filters({
                 <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center border border-current rounded-sm text-[10px]">
                   {tempAmenities.includes(amenity.value) ? '✓' : ''}
                 </span>
-                <span>{amenity.label}{amenity.value === 'cold_plunge' && <span className="block text-xs font-normal">Cold-water immersion</span>}{amenity.value === 'pool' && <span className="block text-xs font-normal">Swimming or bathing</span>}</span>
+                <span>{amenity.label}</span>
               </button>
             ))}
           </div>
