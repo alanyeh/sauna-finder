@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 
 import { compareVisitPrices } from '../lib/pricing';
+import { recommendedSaunas } from '../lib/recommendedSaunas';
 
 // Shared category names are also used by cards, admin forms and scrapers.
 export { normalizeCategory as getCategory } from '../lib/saunaQuality';
@@ -82,7 +83,7 @@ export const useFilters = (saunas, citySlug, initialTypes = []) => {
         sorted.sort((a, b) => compareVisitPrices(a, b, citySlug, sortBy === 'price_desc'));
         break;
       default:
-        break;
+        return recommendedSaunas(sorted);
     }
     return sorted;
   }, [citySaunas, neighborhood, price, selectedTypes, selectedAmenities, singleVisitOnly, citySlug, sortBy]);

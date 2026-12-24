@@ -160,7 +160,7 @@ export default function Filters({
             onChange={(e) => setTempSortBy(e.target.value)}
             className="ui-field"
           >
-            <option value="default">Default</option>
+            <option value="default">Recommended</option>
             <option value="rating">Top Rated</option>
             <option value="reviews">Most Reviewed</option>
             <option value="name">Name (A–Z)</option>
