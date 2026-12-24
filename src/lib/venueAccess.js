@@ -7,7 +7,18 @@ const AKARI_PLACE_IDS = new Set([
   'ChIJM1CUCQ5ZwokRmVUE8mzRHJM',
 ]);
 
+const dropInSources = {
+  ChIJtaU9ZvCBhYARsIDABW4hhls: 'https://alchemysprings.com/',
+  'ChIJUXTacPW7woARhdzhtfIF-TY': 'https://www.teddyshothouse.com/pricing',
+};
+
 export function applyVenueAccess(sauna) {
+  const source = dropInSources[sauna.place_id];
+  if (source && (!sauna.access_policy || sauna.access_policy === 'unknown')) {
+    return applySingleVisit({
+      ...sauna, access_policy: 'public', access_source_url: source, access_checked_at: '2026-12-24',
+    });
+  }
   if (!AKARI_PLACE_IDS.has(sauna.place_id)) return applySingleVisit(sauna);
   return {
     ...sauna,

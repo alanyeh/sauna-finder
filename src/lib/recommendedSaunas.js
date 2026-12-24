@@ -1,4 +1,8 @@
 import { listingPrice } from './pricing.js';
+import recommendedCovers from './recommendedCovers.json' with { type: 'json' };
+
+// Use the initial slide displayed by SaunaCard, including legacy single-photo listings.
+const coverPhoto = sauna => sauna.photos ? sauna.photos[0] : sauna.photo_url;
 
 function visitPriority(sauna) {
   if (/^coming\b/i.test(sauna.opening_notice || '')) return 4;
@@ -23,9 +27,14 @@ export function recommendedSaunas(saunas) {
   }).sort((a, b) => a.priority - b.priority || b.score - a.score || b.count - a.count
     || a.sauna.name.localeCompare(b.sauna.name) || a.sauna.id - b.sauna.id);
 
-  // Give the opening cards some variety among the strongest nearby results.
-  const featured = new Set();
-  const categories = new Set();
+  // Match the reviewed cover itself so a gallery change drops its editorial preference.
+  const modern = ranked.filter(({ sauna, priority }) =>
+    priority === ranked[0].priority && priority <= 1 && sauna.types?.includes('Modern Sauna')
+    && coverPhoto(sauna));
+  const reviewedCover = ({ sauna }) => recommendedCovers[sauna.id] === coverPhoto(sauna);
+  modern.sort((a, b) => Number(reviewedCover(b)) - Number(reviewedCover(a)));
+  const featured = new Set(modern.slice(0, 2));
+  const categories = new Set([...featured].flatMap(({ sauna }) => sauna.types));
   for (const entry of ranked.slice(0, 8)) {
     if (entry.priority !== ranked[0].priority || featured.size === 3) break;
     const category = entry.sauna.types?.[0];
