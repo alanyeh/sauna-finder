@@ -1,4 +1,5 @@
 import SaunaImage, { PhotoCredit } from '../components/SaunaImage';
+import GalleryPhoto from '../components/GalleryPhoto';
 import { sharingPhoto } from '../lib/saunaImages';
 import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
 import { formatCheckedDate } from '../lib/localSearch';
@@ -21,7 +22,7 @@ function Gallery({ photos, name }) {
   const [index, setIndex] = useState(0);
   if (!photos.length) return null;
   return <section aria-label={`Photos of ${name}`} className="mb-8 md:mb-10">
-    <SaunaImage widths={[640, 960, 1280]} sizes="(max-width: 1023px) 100vw, 1152px" src={photos[index]} alt={`${name} — photo ${index + 1}`} className="w-full aspect-[3/2] sm:aspect-video max-h-[560px] object-cover rounded-none bg-light-border" fetchPriority="high" />
+    <GalleryPhoto key={photos[index]} src={photos[index]} alt={`${name} — photo ${index + 1}`} />
     <PhotoCredit src={photos[index]} />
     {photos.length > 1 && <div className="flex gap-3 overflow-x-auto pt-4 pb-1">
       {photos.map((photo, i) => <button key={`${photo}-${i}`} onClick={() => setIndex(i)} aria-label={`Show photo ${i + 1}`} aria-pressed={index === i}

@@ -6,6 +6,7 @@ import { isAdmin } from '../lib/admin';
 import { venueCategories, bathingStyles } from '../lib/saunaQuality';
 import { withKoveLocations } from '../lib/koveLocations';
 import { applyVenueAccess } from '../lib/venueAccess';
+import { applyGalleryReview } from '../lib/reviewedGalleries';
 
 import { isDiscoverableSauna } from '../lib/publicSaunas';
 
@@ -16,6 +17,7 @@ function transform(rows) {
     .map(normalizeSaunaCity)
     .map(applyVenueAccess)
     .filter(isDiscoverableSauna)
+    .map(applyGalleryReview)
     .map(sauna => ({
       ...sauna,
       types: venueCategories(sauna.types, sauna.id),

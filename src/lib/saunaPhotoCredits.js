@@ -1,7 +1,10 @@
+import reviewedSources from './reviewedPhotoSources.json' with { type: 'json' };
+
 // Credits follow the individual image when a gallery is reordered.
 const yoraCredit = 'Photo by Jon Kreye, courtesy of Yora Nordic Spa';
 
 export const photoCredits = {
+  ...reviewedSources,
   "https://sauna-photos.kommasauna.com/venues/18fbf90d33d97676c8fbf75fa10e4733.webp": {
     credit: yoraCredit,
     alt: "Wood-lined sauna with two tiers of benches and a central heater at Yora Nordic Spa Brownstone.",

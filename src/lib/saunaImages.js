@@ -1,4 +1,5 @@
 import manifest from './saunaPhotoManifest.json' with { type: 'json' };
+import reviewedSources from './reviewedPhotoSources.json' with { type: 'json' };
 
 const BUCKET = 'https://oqwwxfecnrspcjjwrylx.supabase.co/storage/v1/object/public/sauna-photos/';
 
@@ -9,6 +10,10 @@ export function storageKey(src) {
 }
 
 export function photoVariants(src, catalog = manifest) {
+  if (Object.hasOwn(reviewedSources, src)) {
+    const { asset, widths } = reviewedSources[src];
+    return widths.map(width => ({ width, url: `${asset}-${width}.webp` }));
+  }
   const key = storageKey(src);
   if (!key || !catalog.origin || !Object.hasOwn(catalog.images, key)) return [];
   const entry = catalog.images[key];
@@ -19,7 +24,8 @@ export function photoVariants(src, catalog = manifest) {
 }
 
 export function sharingPhoto(src) {
-  return photoVariants(src).at(-1)?.url || src;
+  const url = photoVariants(src).at(-1)?.url;
+  return url ? new URL(url, 'https://sauna-finder.kommasauna.com').href : src;
 }
 
 export function resizedSaunaImage(src, width) {
