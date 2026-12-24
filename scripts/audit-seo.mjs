@@ -6,6 +6,7 @@ import { CITY_CONFIG } from '../src/lib/cities.js';
 import { saunaPath, saunaRoutes } from '../src/lib/saunaRoutes.js';
 import { isDiscoverableSauna } from '../src/lib/publicSaunas.js';
 import { sharingPhoto } from '../src/lib/saunaImages.js';
+import { applyGalleryReview } from '../src/lib/reviewedGalleries.js';
 import { validSource } from '../src/lib/saunaQuality.js';
 const site = 'https://sauna-finder.kommasauna.com';
 const origin = process.argv[2] || site;
@@ -16,7 +17,8 @@ async function readPage(path) {
   const body = await fs.readFile(new URL(`../dist/${file}`, import.meta.url), 'utf8');
   return { status: 200, text: async () => body };
 }
-const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8')).map(applySingleVisit).filter(isDiscoverableSauna);
+const rows = JSON.parse(await fs.readFile(new URL('../src/data/saunas-prebuilt.json', import.meta.url), 'utf8'))
+  .map(applySingleVisit).filter(isDiscoverableSauna).map(applyGalleryReview);
 const routes = ['/', ...Object.keys(CITY_CONFIG).filter(s => s !== 'all').map(s => `/city/${s}`), ...saunaRoutes(rows), ...guideRoutes(rows)];
 const sitemapResponse = await readPage('/sitemap.xml');
 const sitemap = await sitemapResponse.text();
