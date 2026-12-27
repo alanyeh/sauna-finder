@@ -10,7 +10,6 @@ import { APIProvider, Map, AdvancedMarker, useMap, useMapsLibrary } from '@vis.g
 import PhotoCarousel from './PhotoCarousel';
 
 const MAP_ID = 'sauna_finder_map';
-const VENUE_HOVER_ZOOM = 17;
 
 // Browser key — restricted by HTTP referrer + to the Maps JavaScript / Geocoding
 // APIs in the Google Cloud Console. Set in .env.local (and Vercel env vars).
@@ -49,15 +48,9 @@ function MapController({ selectedSauna, hoverPosition, cityCenter, citySlug }) {
   useEffect(() => {
     if (!map || !hoverPosition) return;
     const { lat, lng } = hoverPosition;
-    // Let the highlight appear immediately without zooming past cards as the pointer moves.
+    // Keep nearby pins in place. Reveal an offscreen pin only after the pointer settles.
     const timer = setTimeout(() => {
-      if (map.getZoom() < VENUE_HOVER_ZOOM) {
-        // Start the zoom at the venue, even if the overview was centered elsewhere.
-        map.setCenter({ lat, lng });
-        map.setZoom(VENUE_HOVER_ZOOM);
-      } else {
-        map.panTo({ lat, lng });
-      }
+      map.panToBounds({ north: lat, south: lat, east: lng, west: lng }, 32);
     }, 250);
     return () => clearTimeout(timer);
   }, [map, hoverPosition]);
@@ -284,7 +277,7 @@ function SaunaMapContent({ saunas, selectedSauna: requestedSelection, hoveredSau
         onZoomChanged={citySlug === 'all' ? event => setShowVenueDots(event.detail.zoom >= 10) : undefined}
         onClick={() => onSaunaSelect(null)}
       >
-        <MapController selectedSauna={selectedSauna} hoverPosition={selectedSauna ? null : hoveredPin} cityCenter={center} citySlug={citySlug} />
+        <MapController selectedSauna={selectedSauna} hoverPosition={selectedSauna || showCities ? null : hoveredPin} cityCenter={center} citySlug={citySlug} />
         {showCities ? (
           Object.entries(cityCounts).map(([slug, count]) => (
             CITY_CENTERS[slug] && (

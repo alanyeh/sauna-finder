@@ -44,7 +44,7 @@ export const CITY_CONFIG = {
   'greenville': { slug: 'greenville', label: 'GVL', fullName: 'Greenville', country: 'US', center: { lat: 34.85468, lng: -82.40934 } },
   vancouver: { slug: 'vancouver', label: 'VAN', fullName: 'Vancouver', country: 'CA', center: { lat: 49.2827, lng: -123.1207 } },
   toronto: { slug: 'toronto', label: 'TOR', fullName: 'Toronto', country: 'CA', center: { lat: 43.6532, lng: -79.3832 } },
-  london: { slug: 'london', label: 'London', fullName: 'London', country: 'GB', currency: 'GBP', center: { lat: 51.5074, lng: -0.1278 } },
+  london: { slug: 'london', label: 'London', fullName: 'London', country: 'GB', currency: 'GBP', center: { lat: 51.5074, lng: -0.1278 }, zoom: 11 },
   miami: { slug: 'miami', label: 'Miami / FTL', fullName: 'Miami & Fort Lauderdale', country: 'US', currency: 'USD', center: { lat: 25.94, lng: -80.15 } },
   'albuquerque': { slug: 'albuquerque', label: 'Albuquerque', fullName: 'Albuquerque', country: 'US', center: { lat: 35.095, lng: -106.642 }, zoom: 12 },
   'asheville': { slug: 'asheville', label: 'Asheville', fullName: 'Asheville', country: 'US', center: { lat: 35.598, lng: -82.57 }, zoom: 11 },
