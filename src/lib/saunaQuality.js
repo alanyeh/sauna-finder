@@ -62,6 +62,15 @@ export function bathingStyles(types = []) {
   if (types.some(type => /Russian|Banya/i.test(type))) styles.push('Russian banya');
   return styles;
 }
+
+export function venueTags(sauna) {
+  const rawTypes = sauna.types || [];
+  const types = venueCategories(rawTypes, sauna.id);
+  const amenities = new Set(sauna.amenities || []);
+  if (rawTypes.includes('Private Sauna Studio')) amenities.add('private');
+  if (types.includes('Infrared Sauna')) amenities.add('infrared_sauna');
+  return { types, bathingStyles: bathingStyles(rawTypes), amenities: [...amenities] };
+}
 // Both discovery entry points use the same normalized, populated categories.
 export function availableCategories(saunas) {
   const present = new Set(saunas.flatMap(sauna => normalizeCategories(sauna.types)));

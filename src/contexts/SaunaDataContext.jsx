@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useEffect, useMemo, useCallback, u
 import { supabase } from '../supabase';
 import { useAuth } from './AuthContext';
 import { isAdmin } from '../lib/admin';
-import { venueCategories, bathingStyles } from '../lib/saunaQuality';
+import { venueTags } from '../lib/saunaQuality';
 import { withKoveLocations } from '../lib/koveLocations';
 import { applyVenueAccess } from '../lib/venueAccess';
 import { applyGalleryReview } from '../lib/reviewedGalleries';
@@ -20,9 +20,7 @@ function transform(rows) {
     .map(applyGalleryReview)
     .map(sauna => ({
       ...sauna,
-      types: venueCategories(sauna.types, sauna.id),
-      bathingStyles: bathingStyles(sauna.types),
-      amenities: [...new Set([...(sauna.amenities || []), ...(sauna.types?.includes('Private Sauna Studio') ? ['private'] : [])])],
+      ...venueTags(sauna),
       ratingCount: sauna.rating_count,
       placeId: sauna.place_id,
     }));

@@ -1,10 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isPublicSauna, publicationIssue, normalizeCategories, availableCategories, distanceKm, isHotelSauna, venueCategories, bathingStyles } from '../../src/lib/saunaQuality.js';
+import { isPublicSauna, publicationIssue, normalizeCategories, availableCategories, distanceKm, isHotelSauna, venueCategories, bathingStyles, venueTags } from '../../src/lib/saunaQuality.js';
 import { discoveryLocationIssue, hasSpecificSaunaName, classifySaunaTypes } from '../lib/discovery-quality.js';
 import { inferAmenityEvidence } from '../lib/amenities.js';
 const venue = { name:'Example',city_slug:'nyc',lat:40.7,lng:-74,types:['Modern Bathhouse'],listing_status:'active' };
 const checked = { sauna_source_url:'https://venue.test/sauna',sauna_checked_at:'2026-10-02',access_source_url:'https://venue.test/access',access_checked_at:'2026-10-02',access_policy:'day_pass' };
+
+test('every resolved infrared category supplies exactly one infrared amenity', () => {
+  assert.deepEqual(venueTags({ types: ['Private Sauna Studio', 'Infrared Studio'], amenities: ['cold_plunge'] }), {
+    types: ['Infrared Sauna'], bathingStyles: [], amenities: ['cold_plunge', 'private', 'infrared_sauna'],
+  });
+  assert.deepEqual(venueTags({ types: ['Modern Bathhouse', 'Infrared Sauna'] }).amenities, ['infrared_sauna']);
+  assert.deepEqual(venueTags({ types: ['Infrared Sauna'], amenities: ['infrared_sauna'] }).amenities, ['infrared_sauna']);
+  assert.deepEqual(venueTags({ id: 568, types: ['Infrared Sauna'] }).amenities, []);
+  assert.deepEqual(venueTags({ types: ['Modern Sauna'], amenities: ['infrared_sauna'] }).amenities, ['infrared_sauna']);
+});
 
 test('hotels remain hidden without source-backed public sauna access',()=>{
   const hotel={...venue,types:['Hotel Spa']};
