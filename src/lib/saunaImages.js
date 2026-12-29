@@ -23,16 +23,17 @@ export function photoVariants(src, catalog = manifest) {
   }));
 }
 
+export const placeholder = '/sauna-placeholder.svg';
+
 export function sharingPhoto(src) {
   const url = photoVariants(src).at(-1)?.url;
-  return url ? new URL(url, 'https://sauna-finder.kommasauna.com').href : src;
+  if (url) return new URL(url, 'https://sauna-finder.kommasauna.com').href;
+  if (typeof src === 'string' && /^https?:\/\/[^/]*\.supabase\.co\/storage\//i.test(src))
+    return 'https://sauna-finder.kommasauna.com' + placeholder;
+  return src;
 }
 
 export function resizedSaunaImage(src, width) {
-  if (!storageKey(src)) return src;
-  const url = new URL(src);
-  url.pathname = url.pathname.replace('/object/public/', '/render/image/public/');
-  url.searchParams.set('width', String(width));
-  url.searchParams.set('quality', '75');
-  return url.href;
+  const variants = photoVariants(src);
+  return variants.find(v => v.width >= width)?.url || sharingPhoto(src);
 }
