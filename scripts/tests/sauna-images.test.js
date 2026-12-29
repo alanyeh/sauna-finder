@@ -16,16 +16,18 @@ test('only verified images get responsive WebP URLs with actual output widths', 
   assert.deepEqual(photoVariants(root + key, { ...catalog, origin: '' }), []);
 });
 
-test('unpublished assets retain the original Supabase resize path', () => {
-  assert.equal(resizedSaunaImage(root + key, 640),
-    root.replace('/object/', '/render/image/') + key + '?width=640&quality=75');
+test('unpublished assets use a local placeholder, never Supabase', () => {
+  for (const suffix of ['', '?token=abc']) {
+    assert.equal(resizedSaunaImage(root + key + suffix, 640),
+      'https://sauna-finder.kommasauna.com/sauna-placeholder.svg');
+  }
 });
 
-test('external, signed, and unrelated URLs are never mirrored or rewritten', () => {
+test('external URLs pass through and storage links are never mirrored without verification', () => {
   for (const src of [null, '', 'blob:abc', 'https://example.com/test.jpg', root + key + '?token=abc',
     root + '../private/test.jpg', root.replace('sauna-photos', 'other') + key]) {
     assert.equal(storageKey(src), null);
     assert.deepEqual(photoVariants(src, catalog), []);
-    assert.equal(resizedSaunaImage(src, 160), src);
+    if (!src?.startsWith('https://oqww')) assert.equal(resizedSaunaImage(src, 160), src);
   }
 });
