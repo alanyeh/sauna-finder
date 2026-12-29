@@ -1,3 +1,4 @@
+import { publicPhoto, uploadPhoto } from '../lib/uploadPhoto';
 import { classifySaunaTypes } from '../../scripts/lib/discovery-quality.js';
 import { inferAmenityEvidence, placeTextSources } from '../../scripts/lib/amenities.js';
 import { SAUNA_CATEGORIES, normalizeCategories } from '../lib/saunaQuality';
@@ -192,20 +193,18 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
     setFormLoading(true);
 
     try {
-      // The Edge Function fetches the Google photos and re-hosts them in the
-      // sauna-photos Storage bucket, returning the public URLs.
-      const data = await invokePlacesProxy({
-        action: 'photos',
-        placeId: selectedPlace.id,
-      });
-      const uploadedUrls = data.photos || [];
+      const details = await invokePlacesProxy({ action: 'details', placeId: selectedPlace.id });
+      const uploadedUrls = [];
+      for (const ref of (details.photos || []).slice(0, 5)) {
+        uploadedUrls.push(await uploadPhoto(ref.name));
+      }
 
       if (uploadedUrls.length === 0) {
         setFormError('No photos found for this place');
         return;
       }
 
-      setPhotos(uploadedUrls);
+      setPhotos(list => [...new Set([...list, ...uploadedUrls])]);
     } catch (err) {
       setFormError(err.message || 'Failed to fetch photos');
     } finally {
@@ -707,13 +706,21 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
                 />
               </div>
 
-              {/* Photos — fetch from Google only available in URL tab */}
-              {activeTab === 'url' && (
+              {(
                 <div>
                   <label className="block text-[11px] uppercase tracking-wider text-warm-gray font-medium mb-2">
                     Photos
                   </label>
 
+                  <button type="button" className="mb-2 mr-3 text-xs underline" onClick={() => {
+                  const value = window.prompt('Public photo URL on sauna-photos.kommasauna.com');
+                  if (!value) return;
+                  try {
+                    const url = publicPhoto(value.trim());
+                    setPhotos(list => [...new Set([...list, url])]);
+                    setFormError('');
+                  } catch (err) { setFormError(err.message); }
+                }}>Add R2 photo URL</button>
                   {photos.length > 0 && (
                     <div className="grid grid-cols-4 gap-2 mb-3">
                       {photos.map((photoUrl) => (
@@ -739,7 +746,7 @@ export default function AdminAddSaunaModal({ onClose, onSaunaAdded }) {
 
                   {photos.length > 0 && (
                     <p className="text-[11px] text-warm-gray mt-2">
-                      {photos.length} photo{photos.length !== 1 ? 's' : ''} ready to upload
+                      {photos.length} photo{photos.length !== 1 ? 's' : ''} ready to save
                     </p>
                   )}
                 </div>
