@@ -1,9 +1,22 @@
+import { S3Client, PutObjectCommand } from '@aws-sdk/client-s3';
+import sharp from 'sharp';
+import { randomUUID } from 'node:crypto';
 import { createClient } from '@supabase/supabase-js';
 import fetch from 'node-fetch';
 import * as dotenv from 'dotenv';
 import { fetchPlacesJSON, PlacesQuotaError } from './lib/places.js';
 
 dotenv.config({ path: '.env.local' });
+
+const { R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY } = process.env;
+if (!R2_ACCOUNT_ID || !R2_ACCESS_KEY_ID || !R2_SECRET_ACCESS_KEY) {
+  throw new Error('Configure R2_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY before importing photos.');
+}
+const bucket = new S3Client({
+  region: 'auto', forcePathStyle: true,
+  endpoint: 'https://' + R2_ACCOUNT_ID + '.r2.cloudflarestorage.com',
+  credentials: { accessKeyId: R2_ACCESS_KEY_ID, secretAccessKey: R2_SECRET_ACCESS_KEY },
+});
 
 const supabase = createClient(
   process.env.VITE_SUPABASE_URL,
@@ -51,23 +64,14 @@ async function downloadAndUploadPhotos(sauna) {
       const buffer = await response.buffer();
       if (buffer.length < 5000) throw new Error('Photo response is too small');
 
-      // Upload to Supabase Storage
-      const ext = contentType.includes('png') ? 'png' : contentType.includes('webp') ? 'webp' : 'jpg';
-      const fileName = `${sauna.id}-${i}-${Date.now()}.${ext}`;
-      const { error } = await supabase.storage
-        .from('sauna-photos')
-        .upload(`public/${fileName}`, buffer, {
-          contentType
-        });
-
-      if (error) throw error;
-
-      // Get public URL
-      const { data: { publicUrl } } = supabase.storage
-        .from('sauna-photos')
-        .getPublicUrl(`public/${fileName}`);
-
-      photoUrls.push(publicUrl);
+      const Key = 'uploads/' + randomUUID() + '.webp';
+      const Body = await sharp(buffer, { limitInputPixels: 40000000 })
+        .rotate().resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 83 }).toBuffer();
+      await bucket.send(new PutObjectCommand({
+        Bucket: 'sauna-finder-photos', Key, Body, ContentType: 'image/webp',
+        CacheControl: 'public, max-age=31536000, immutable',
+      }));
+      photoUrls.push('https://sauna-photos.kommasauna.com/' + Key);
     }
 
     // Update sauna with array of photo URLs
