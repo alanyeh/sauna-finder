@@ -42,6 +42,31 @@ const supabase = createClient(url, key)
 // Supabase caps a single select at 1,000 rows and truncates silently beyond
 // that, so page through with .range() instead of one select.
 const PAGE_SIZE = 1000
+// Only read public assets from our own production origin. Never evaluate bundle code.
+const origin = 'https://sauna-finder.kommasauna.com'
+async function productionSnapshot(request = fetch) {
+  async function read(path) {
+    const response = await request(origin + path, { redirect: 'error', signal: AbortSignal.timeout(15000) })
+    if (!response.ok) throw new Error('Snapshot request failed: ' + response.status)
+    return response.text()
+  }
+  const html = await read('/')
+  const entry = html.match(/<script\b[^>]*\bsrc=["'](\/assets\/index-[\w-]+\.js)["']/)?.[1]
+  const pattern = /\/assets\/saunas-prebuilt-[\w-]+\.json/
+  const path = html.match(pattern)?.[0] || (entry && (await read(entry)).match(pattern)?.[0])
+  if (!path) throw new Error('No public sauna snapshot found on production')
+  const rows = JSON.parse(await read(path))
+  const ids = new Set()
+  if (!Array.isArray(rows) || rows.length < 100) throw new Error('Incomplete sauna snapshot')
+  for (const row of rows) {
+    if (!row?.name || row.id == null || ids.has(String(row.id)) || 'review_notes' in row)
+      throw new Error('Invalid public sauna snapshot')
+    ids.add(String(row.id))
+  }
+  console.log('[prefetch-saunas] Recovered', rows.length, 'public venues from', path)
+  return rows
+}
+
 const saunas = []
 for (let from = 0; ; from += PAGE_SIZE) {
   const { data, error } = await supabase
@@ -51,8 +76,11 @@ for (let from = 0; ; from += PAGE_SIZE) {
     .range(from, from + PAGE_SIZE - 1)
 
   if (error) {
-    console.error('[prefetch-saunas] Supabase error:', error)
-    process.exit(1)
+    console.warn('[prefetch-saunas] Supabase unavailable. Using the deployed public snapshot.', error.message)
+    const previous = await productionSnapshot()
+    saunas.length = 0
+    for (const row of previous) saunas.push(row)
+    break
   }
   saunas.push(...data)
   if (data.length < PAGE_SIZE) break
@@ -91,6 +119,7 @@ if (errors.length > 0) {
 // access to every column.)
 const slimmed = withKoveLocations(saunas).filter(isPublicSauna).map(({ updated_at, review_notes, ...rest }) => normalizeSaunaCity(rest))
 
+if (slimmed.length < MIN_TOTAL_ROWS) throw new Error('Insufficient public venues')
 const outPath = resolve(__dirname, '..', 'src', 'data', 'saunas-prebuilt.json')
 await mkdir(dirname(outPath), { recursive: true })
 await writeFile(outPath, JSON.stringify(slimmed, null, 2), 'utf8')
