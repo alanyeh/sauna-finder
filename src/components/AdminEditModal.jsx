@@ -1,3 +1,4 @@
+import { publicPhoto, uploadPhoto } from '../lib/uploadPhoto';
 import { SAUNA_CATEGORIES, normalizeCategories, publicationIssue, ACCESS_LABELS } from '../lib/saunaQuality';
 import SaunaImage from './SaunaImage';
 import { useState } from 'react';
@@ -166,29 +167,10 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
       // Upload new photos
       const uploadedUrls = [];
       for (const file of newPhotoFiles) {
-        const fileName = `${sauna.id}/${Date.now()}-${file.name}`;
-        const { error: uploadError } = await supabase.storage
-          .from('sauna-photos')
-          .upload(`public/${fileName}`, file, {
-            cacheControl: '3600',
-            upsert: false,
-          });
-        if (uploadError) throw uploadError;
-
-        const { data: { publicUrl } } = supabase.storage
-          .from('sauna-photos')
-          .getPublicUrl(`public/${fileName}`);
-        uploadedUrls.push(publicUrl);
+        uploadedUrls.push(await uploadPhoto(file));
       }
 
-      // Delete removed photos from storage
-      for (const url of photosToDelete) {
-        const pathMatch = url.match(/sauna-photos\/(.+)$/);
-        if (pathMatch) {
-          await supabase.storage.from('sauna-photos').remove([pathMatch[1]]);
-        }
-      }
-
+      // Detach removed photos without deleting shared objects.
       const { lat, lng } = coords;
 
       const finalPhotos = [...photos, ...uploadedUrls];
@@ -239,16 +221,6 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
     setLoading(true);
 
     try {
-      // Delete all photos from storage
-      if (photos.length > 0) {
-        for (const url of photos) {
-          const pathMatch = url.match(/sauna-photos\/(.+)$/);
-          if (pathMatch) {
-            await supabase.storage.from('sauna-photos').remove([pathMatch[1]]);
-          }
-        }
-      }
-
       // Delete the sauna record
       const { error: deleteError } = await supabase
         .from('saunas')
@@ -607,7 +579,15 @@ export default function AdminEditModal({ sauna, onClose, onSaunaUpdated }) {
                 Photos
               </label>
 
-              {/* Existing photos */}
+              <button type="button" className="mb-2 mr-3 text-xs underline" onClick={() => {
+                  const value = window.prompt('Public photo URL on sauna-photos.kommasauna.com');
+                  if (!value) return;
+                  try {
+                    const url = publicPhoto(value.trim());
+                    setPhotos(list => [...new Set([...list, url])]);
+                    setError('');
+                  } catch (err) { setError(err.message); }
+                }}>Add R2 photo URL</button>
               {photos.length > 0 && (
                 <div className="grid grid-cols-4 gap-2 mb-3">
                   {photos.map((url, i) => (

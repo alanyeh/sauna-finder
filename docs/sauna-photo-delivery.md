@@ -1,11 +1,25 @@
 # Sauna Finder photo delivery
 
-Listing records retain their original Supabase URLs. The public image component,
-sharing metadata, and structured data use verified WebP copies when available.
-New photos continue to use Supabase until the next sync. If a copy fails to load,
-the browser retries the original once. Admin edits still operate on original URLs.
+Existing Supabase URLs identify legacy images in the checked-in manifest. The site
+serves verified variants and uses a local placeholder for missing or failed photos.
+Keep original identifiers intact for credits and gallery review.
 
-## Sync new photos with Wrangler
+## New uploads
+
+Set server-only R2_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY in
+Vercel production and redeploy. Use object read/write access scoped to the
+sauna-finder-photos bucket. Never expose these values through VITE_ variables.
+Use the same names in .env.local for scripts/scrape-photos.js. Set GOOGLE_PLACES_API_KEY
+for server-side Places imports if the browser key is restricted to referrers.
+
+The admin editor posts to /api/sauna-photo. The server verifies Supabase admin
+identity, converts to WebP, and writes unique uploads/ objects. The database
+stores the resulting public R2 URLs directly. Pasting public R2 image URLs
+requires no upload credentials. Removing a photo detaches it from the listing
+without deleting potentially shared files. Avoid the obsolete places-proxy
+photos action, which targets the old bucket.
+
+## Sync legacy photos with Wrangler
 
 Production uses the Standard bucket `sauna-finder-photos` at
 `https://sauna-photos.kommasauna.com`. Old Vercel `/photos/` URLs redirect
