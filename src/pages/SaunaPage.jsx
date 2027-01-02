@@ -1,4 +1,5 @@
-import SaunaImage, { PhotoCredit } from '../components/SaunaImage';
+import SaunaImage from '../components/SaunaImage';
+import { photoCredits } from '../lib/saunaPhotoCredits';
 import GalleryPhoto from '../components/GalleryPhoto';
 import { sharingPhoto } from '../lib/saunaImages';
 import { venueEvent, venueActionProps } from '../lib/finderAnalytics';
@@ -23,7 +24,6 @@ function Gallery({ photos, name }) {
   if (!photos.length) return null;
   return <section aria-label={`Photos of ${name}`} className="mb-8 md:mb-10">
     <GalleryPhoto key={photos[index]} src={photos[index]} alt={`${name} — photo ${index + 1}`} />
-    <PhotoCredit src={photos[index]} />
     {photos.length > 1 && <div className="flex gap-3 overflow-x-auto pt-4 pb-1">
       {photos.map((photo, i) => <button key={`${photo}-${i}`} onClick={() => setIndex(i)} aria-label={`Show photo ${i + 1}`} aria-pressed={index === i}
         className={`shrink-0 border-2 p-1 ${index === i ? 'border-charcoal' : 'border-transparent'}`}>
@@ -60,6 +60,7 @@ export default function SaunaPage() {
   if (location.pathname.replace(/\/$/, '') !== path) return <Navigate to={path} replace />;
   const cityName = getCityFullName(citySlug);
   const photos = (sauna.photos?.length ? sauna.photos : [sauna.photo_url]).filter(validSource);
+  const credits = [...new Set(photos.map(url => photoCredits[url]?.credit).filter(Boolean))];
   const website = validSource(sauna.website_url) ? sauna.website_url : null;
   const description = sauna.description || `Explore ${sauna.name} in ${cityName}. View available amenities, admission information, and directions.`;
   const reviewCount = Number(sauna.rating_count ?? sauna.ratingCount);
@@ -131,7 +132,10 @@ export default function SaunaPage() {
             </p>}
             <p className="text-sm text-warm-gray mt-3">Confirm current pricing and what’s included before booking.</p>
           </section>
-          {checked && <p className="text-sm text-warm-gray border-t border-light-border pt-6">Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
+          {(checked || credits.length > 0) && <div className="text-sm text-warm-gray border-t border-light-border pt-6">
+            {checked && <p>Sauna information checked {checked}.{validSource(sauna.sauna_source_url) && <> <a href={sauna.sauna_source_url} rel="noopener noreferrer" className="underline">View source ↗</a></>}</p>}
+            {credits.map(credit => <p key={credit}>{credit}.</p>)}
+          </div>}
         </div>
         <aside className="border border-light-border bg-white p-6 self-start space-y-6">
           <section><h2 className="content-heading">{mobileRental ? 'Service area' : 'Plan your visit'}</h2>{sauna.address && <p className="body-copy text-warm-gray">{sauna.address}</p>}</section>
